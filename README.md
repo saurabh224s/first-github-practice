@@ -4,8 +4,9 @@ A structured, practical collection of 2,000 software projects: 1,000 in C++ and 
 
 ## Progress
 
-- [x] C++ Project 1 — PulseSearch: local-first document search engine (initial implementation)
-- [ ] C++ Projects 2–1000
+- [x] C++ Project 1 — PulseSearch: local-first C++20 document search engine (source, documentation, and automated tests verified)
+- [ ] C++ Project 2 — next in sequence (not started)
+- [ ] C++ Projects 3–1000
 - [ ] Python Projects 1–1000
 
 See [C++ Project 1](cpp/project%201/) for the first project. Work is developed on the `development/project-series` branch.
