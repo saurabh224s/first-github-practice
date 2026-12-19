@@ -54,7 +54,7 @@ A successful run reports that all tests passed. The test checks recursive discov
 
 ## Step 6 — Make a small searchable folder
 
-Create a folder named `sample-notes` beside the `project` folder (or use any folder path you prefer). Inside it, create `cpp.txt` with:
+Create a folder named `sample-notes` inside the `project` folder (or use any folder path you prefer). Inside it, create `cpp.txt` with:
 
 ```text
 C++ systems programming uses memory management and fast algorithms.
