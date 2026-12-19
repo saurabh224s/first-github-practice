@@ -4,6 +4,7 @@
 #include <cmath>
 #include <fstream>
 #include <iterator>
+#include <utility>
 namespace pulsesearch {
 namespace { constexpr double k1=1.2, b=0.75; constexpr std::size_t preview_size=180; }
 std::vector<std::string> SearchEngine::tokenize(const std::string& text) {
