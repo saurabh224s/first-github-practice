@@ -10,7 +10,8 @@ namespace { constexpr double k1=1.2, b=0.75; constexpr std::size_t preview_size=
 std::vector<std::string> SearchEngine::tokenize(const std::string& text) {
  std::vector<std::string> out; std::string token;
  for(unsigned char c:text) { if(std::isalnum(c)) token.push_back(static_cast<char>(std::tolower(c))); else if(!token.empty()){out.push_back(std::move(token));token.clear();} }
- if(!token.empty()) out.push_back(std::move(token)); return out;
+ if (!token.empty()) out.push_back(std::move(token));
+ return out;
 }
 void SearchEngine::add_document(const std::filesystem::path& path,std::string content) {
  Document d; d.path=path; d.content=std::move(content); auto terms=tokenize(d.content); d.length=terms.size();
@@ -44,7 +45,8 @@ std::vector<SearchResult> SearchEngine::search(const std::string& query,std::siz
   if(score>0){auto preview=d.content.substr(0,preview_size);if(d.content.size()>preview_size)preview+="...";out.push_back({d.path,score,std::move(preview)});}
  }
  std::sort(out.begin(),out.end(),[](const auto& a,const auto& c){if(a.score!=c.score)return a.score>c.score;return a.path.generic_string()<c.path.generic_string();});
- if(out.size()>limit)out.resize(limit);return out;
+ if (out.size() > limit) out.resize(limit);
+ return out;
 }
 std::size_t SearchEngine::document_count() const noexcept{return documents_.size();}
 }
