@@ -28,7 +28,7 @@ jobs:
         working-directory: "cpp/project 13/project"
         shell: bash
         run: |
-          ../../../build/linescout sample.txt alpha
+          ../../../build/linescout sample.txt warning
           if ../../../build/linescout sample.txt absent; then
             echo "Expected no-match exit code 1"
             exit 1
