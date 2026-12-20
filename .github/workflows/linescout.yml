@@ -28,8 +28,7 @@ jobs:
         working-directory: "cpp/project 13/project"
         shell: bash
         run: |
-          .././project-does-not-exist >/dev/null 2>&1 && exit 1 || true
-          ./../../../../build/linescout sample.txt alpha
+          ../../../build/linescout sample.txt alpha
           if ./../../../../build/linescout sample.txt absent; then
             echo "Expected no-match exit code 1"
             exit 1
