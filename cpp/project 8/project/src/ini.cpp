@@ -9,7 +9,7 @@ std::string trim(std::string_view s) {
     if (first >= last) return {};
     return std::string(first, last);
 }
-bool valid_name(const std::string& s) { return !s.empty() && s.find_first_of("[]=\\r\\n") == std::string::npos; }
+bool valid_name(const std::string& s) { return !s.empty() && s.find_first_of("[]=\r\n") == std::string::npos; }
 }
 std::optional<std::string> Document::get(std::string_view section, std::string_view key) const {
     auto sec = sections.find(std::string(section));
@@ -24,10 +24,10 @@ Document parse(std::string_view input) {
     std::size_t line_no = 0, start = 0;
     while (start <= input.size()) {
         ++line_no;
-        auto end = input.find('\\n', start);
+        auto end = input.find('\n', start);
         if (end == std::string_view::npos) end = input.size();
         auto line = trim(input.substr(start, end - start));
-        if (!line.empty() && line.back() == '\\r') line.pop_back();
+        if (!line.empty() && line.back() == '\r') line.pop_back();
         if (!line.empty() && line.front() != ';' && line.front() != '#') {
             if (line.front() == '[') {
                 if (line.size() < 3 || line.back() != ']') doc.diagnostics.push_back({line_no, "malformed section header"});
