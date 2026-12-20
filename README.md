@@ -33,7 +33,7 @@ Project 13 includes CMake configuration with strict GNU/Clang warnings, library 
 
 ### Current work and verification gate
 
-The existing implementation and all four documentation areas are present. This increment makes ASCII case-insensitive matching locale-independent, adds tests for an unterminated final line, long-query/no-match behavior, and result-counter reset, and adds a GitHub Actions workflow for CMake build, CTest, and CLI checks. Tests have not been run in this automation run. Keep Project 13 active until the new workflow or an equivalent local run is confirmed successful.
+The existing implementation and all four documentation areas are present. This increment makes ASCII case-insensitive matching locale-independent, adds tests for an unterminated final line, long-query/no-match behavior, and result-counter reset, and adds a GitHub Actions workflow for CMake build, CTest, and CLI checks. The first hosted run configured, built, and passed CTest, but its CLI smoke step failed because the workflow queried `alpha`, which is absent from the sample file. The workflow query was corrected to `warning`; the rerun is queued and has not yet completed. Keep Project 13 active until the rerun passes.
 
 ## Previous completed project: C++ Project 12 — WordWeaver
 
