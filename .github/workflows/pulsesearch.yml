@@ -1,0 +1,31 @@
+name: PulseSearch CI
+
+on:
+  push:
+    branches:
+      - development/project-series
+  pull_request:
+    branches:
+      - development/project-series
+
+jobs:
+  build-and-test:
+    name: Build and test (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Configure CMake
+        run: cmake -S "cpp/project 1/project" -B build -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build PulseSearch
+        run: cmake --build build --config Release --parallel
+
+      - name: Run automated tests
+        run: ctest --test-dir build --output-on-failure -C Release
