@@ -1,0 +1,3 @@
+TextFlow turns long paragraphs into readable lines while keeping words together whenever possible.
+
+It also handles blank lines between paragraphs and can split exceptionally long tokens.
