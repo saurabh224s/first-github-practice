@@ -23,7 +23,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 15 — TextFlow
 - [x] 16 — RadixKit
 - [x] 17 — HexCodec
-- [ ] 18–1000 — Not started; continue sequentially
+- [ ] 18 — CsvPeek (active; source, tests, documentation, and CI workflow committed; verification pending)
+- [ ] 19–1000 — Not started; continue sequentially
 
 ### Python
 
@@ -118,3 +119,8 @@ Work is maintained on the development/project-series branch.
 - [C++ Project 3 — LogLens](cpp/project%203/)
 - [C++ Project 2 — TaskForge](cpp/project%202/)
 - [C++ Project 1 — PulseSearch](cpp/project%201/)
+
+
+## Active project: C++ Project 18 — CsvPeek
+
+CsvPeek is a C++20 CSV stream parser with quoted-field, embedded-comma, doubled-quote, empty-field, CRLF, and final-record handling. It includes a reusable parsing API, file/stdin CLI, CMake build, sample CSV, automated test executable, summary, architecture notes, beginner-to-advanced explanation, and click-by-click run guide. A GitHub Actions workflow was added at `.github/workflows/csvpeek.yml`. The source and tests have been committed, but no local test run or completed hosted CI result has yet been verified. Project 18 remains active; Project 19 has not started.
