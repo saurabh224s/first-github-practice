@@ -22,7 +22,7 @@ int main() {
     require(run("  alpha   beta\n", 20) == "alpha beta\n", "normalizes whitespace");
     require(run("abcdefghij", 4) == "abcd\nefgh\nij\n", "splits overlong word");
     require(run("first\n\nsecond", 20) == "first\n\nsecond\n", "preserves paragraph break");
-    require(run("\nfirst\n\nsecond\n", 20) == "\nfirst\n\nsecond\n\n", "preserves leading and trailing blank lines");
+    require(run("\nfirst\n\nsecond\n", 20) == "\nfirst\n\nsecond\n", "preserves leading and trailing newline");
     require(run("", 10).empty(), "empty input");
     require(run("x", 1) == "x\n", "width one");
     bool rejected = false;
