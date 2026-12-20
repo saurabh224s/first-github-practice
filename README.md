@@ -88,6 +88,8 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
+- [C++ Project 16 — RadixKit (active)](cpp/project%2016/)
+- [C++ Project 15 — TextFlow](cpp/project%2015/)
 - [C++ Project 14 — DirAtlas](cpp/project%2014/)
 - [C++ Project 13 — LineScout](cpp/project%2013/)
 - [C++ Project 12 — WordWeaver](cpp/project%2012/)
