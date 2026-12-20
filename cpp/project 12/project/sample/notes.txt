@@ -1,0 +1,2 @@
+C++ makes tools. Tools make progress.
+C++ is practical; practical tools help.
