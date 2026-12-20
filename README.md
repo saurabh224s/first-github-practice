@@ -21,16 +21,20 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 13 — LineScout
 - [x] 14 — DirAtlas
 - [x] 15 — TextFlow
-- [ ] 16 — RadixKit (active; source and documentation committed, verification pending)
+- [x] 16 — RadixKit
 - [ ] 17–1000 — Not started; continue sequentially
 
 ### Python
 
 - [ ] 1–1000 — Starts after C++ Project 1000
 
-## Active project: C++ Project 16 — RadixKit
+## Completed project: C++ Project 16 — RadixKit
 
-RadixKit is a C++20 signed 64-bit integer converter for bases 2 through 36. The reusable library handles zero, negative values, and INT64_MIN without signed overflow; the CLI uses strict `std::from_chars` parsing. Source, tests, CMake, sample, summary, architecture, beginner-to-advanced explanation, and click-by-click run guide are committed. A dedicated GitHub Actions workflow has been added; project verification is pending its result.
+RadixKit converts signed 64-bit decimal integers to bases 2 through 36. Its reusable library safely handles zero, negative values, and INT64_MIN without signed overflow; the CLI uses strict `std::from_chars` parsing. Source, tests, CMake, sample, summary, architecture, beginner-to-advanced explanation, and click-by-click run guide are included.
+
+### Verification record
+
+Built locally with GNU C++ 14.2.0 in Release mode using strict warnings; CTest passed 1/1; CLI checks for 255 to hexadecimal and -42 to binary passed. GitHub Actions RadixKit run #1 (run ID `50643090228`, commit `53492dcb41c8a8142defefb0b366ffa69f8217b5`) completed successfully on 2026-12-20. Configure, build, CTest, and both CLI checks passed.
 
 ## Completed project: C++ Project 15 — TextFlow
 
@@ -88,7 +92,7 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
-- [C++ Project 16 — RadixKit (active)](cpp/project%2016/)
+- [C++ Project 16 — RadixKit](cpp/project%2016/)
 - [C++ Project 15 — TextFlow](cpp/project%2015/)
 - [C++ Project 14 — DirAtlas](cpp/project%2014/)
 - [C++ Project 13 — LineScout](cpp/project%2013/)
