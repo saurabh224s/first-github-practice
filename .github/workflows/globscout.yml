@@ -1,0 +1,28 @@
+name: GlobScout
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - 'cpp/project 20/**'
+      - '.github/workflows/globscout.yml'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S "cpp/project 20/project" -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build with warnings as errors
+        run: cmake --build build --parallel
+      - name: Run CTest
+        run: ctest --test-dir build --output-on-failure
+      - name: CLI smoke tests
+        run: |
+          ./build/globscout-cli '*.txt' notes.txt image.png report.txt > output.txt
+          grep -q '^MATCH notes.txt$' output.txt
+          grep -q '^NO_MATCH image.png$' output.txt
+          ./build/globscout-cli 'report-??.csv' report-01.csv report-1.csv > output2.txt
+          grep -q '^MATCH report-01.csv$' output2.txt
+          grep -q '^NO_MATCH report-1.csv$' output2.txt
+          if ./build/globscout-cli 'trailing\' value; then exit 1; else test "$?" -eq 2; fi

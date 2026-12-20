@@ -1,0 +1,4 @@
+Pattern examples (one candidate per line):
+*.txt
+report-??.csv
+file\?.txt
