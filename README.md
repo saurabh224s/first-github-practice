@@ -4,12 +4,12 @@ A structured, practical collection of 2,000 software projects: 1,000 in C++ and 
 
 ## Progress
 
-- [x] C++ Project 1 — PulseSearch: local-first C++20 document search engine (source, documentation, and automated tests verified)
+- [x] C++ Project 1 — PulseSearch: local-first C++20 document search engine (source, documentation, expanded regression tests, and local Release build verified)
 - [ ] C++ Project 2 — next in sequence (not started)
 - [ ] C++ Projects 3–1000
 - [ ] Python Projects 1–1000
 
-See [C++ Project 1](cpp/project%201/) for the first project. Work is developed on the `development/project-series` branch.
+See [C++ Project 1](cpp/project%201/) for the first project. Work is developed on the `development/project-series` branch. PulseSearch was rebuilt locally with GNU C++ 14.2.0; CTest passed 1/1 after the expanded preview and re-indexing checks, and a sample CLI search returned the expected note. A GitHub Actions Ubuntu/macOS/Windows workflow has been added; its hosted runs have not yet been observed.
 
 ## Quality policy
 
