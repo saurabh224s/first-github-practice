@@ -1,0 +1,39 @@
+name: LineScout CI
+
+on:
+  push:
+    branches:
+      - development/project-series
+    paths:
+      - "cpp/project 13/project/**"
+      - ".github/workflows/linescout.yml"
+  pull_request:
+    paths:
+      - "cpp/project 13/project/**"
+      - ".github/workflows/linescout.yml"
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S "cpp/project 13/project" -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build --parallel
+      - name: Run unit tests
+        run: ctest --test-dir build --output-on-failure
+      - name: Check matching and no-match exit codes
+        working-directory: "cpp/project 13/project"
+        shell: bash
+        run: |
+          .././project-does-not-exist >/dev/null 2>&1 && exit 1 || true
+          ./../../../../build/linescout sample.txt alpha
+          if ./../../../../build/linescout sample.txt absent; then
+            echo "Expected no-match exit code 1"
+            exit 1
+          else
+            status=$?
+            test "$status" -eq 1
+          fi
