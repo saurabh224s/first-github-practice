@@ -17,44 +17,46 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 9 — HashTrail
 - [x] 10 — DiffCraft
 - [x] 11 — ByteCount
-- [ ] 12–1000 — Not started; continue sequentially
+- [x] 12 — WordWeaver
+- [ ] 13–1000 — Not started; continue sequentially
 
 ### Python
 
 - [ ] 1–1000 — Starts after C++ Project 1000
 
-## Latest completed project: C++ Project 11 — ByteCount
+## Latest completed project: C++ Project 12 — WordWeaver
 
-ByteCount is a local-first C++20 command-line program that counts bytes, LF newline characters, and words delimited by ASCII whitespace. It streams input in O(n) time and O(1) auxiliary space, accepts a file path or `-` for standard input, and uses only the C++ standard library.
+WordWeaver is a local-first C++20 word-frequency counter. It streams a file or standard input, normalizes ASCII alphanumeric tokens to lowercase, retains apostrophes inside tokens, and prints alphabetically ordered tab-separated counts. It uses only the C++ standard library.
 
-Project 11 includes:
+Project 12 includes:
 - CMake build configuration with strict GNU/Clang warnings.
-- Reusable stream-counting API and CLI.
-- Regression tests for empty input, ordinary text, ASCII whitespace, final newline, and UTF-8 byte semantics.
+- Reusable stream-counting API and command-line interface.
+- Tests for case folding, repeated words, apostrophes, empty input, punctuation/whitespace separators, and a final token without a trailing delimiter.
 - Sample input.
 - Summary, architecture, beginner-to-advanced explanation, and click-by-click run guide.
 
 ### Verification record
 
-Built locally with GNU C++ 14.2.0 in Release mode. Build succeeded with `-Wall -Wextra -Wpedantic -Werror`. CTest passed 1/1. CLI checks returned 14 bytes, 2 newline characters, and 3 words for the sample file; stdin smoke check returned 4 bytes, 1 newline, and 2 words. These results apply to the locally built implementation. Hosted GitHub Actions status for Project 11 has not been verified.
+Built locally with GNU C++ 14.2.0 in Release mode using CMake. Compilation succeeded with -Wall -Wextra -Wpedantic -Werror; CTest passed 1/1. The sample file produced alphabetically ordered counts (including tools = 3 and practical = 2). A standard-input smoke test for Hello hello world produced hello 2 and world 1. The corrected CLI and test files were fetched back from the target branch and checked for proper newline/tab escaping. Hosted GitHub Actions status for Project 12 has not been verified.
 
 ## Project layout
 
 Each numbered project uses:
-- `project/` — source code, build configuration, tests, and sample data
-- `summary of the project/` — purpose, features, scope, and limitations
-- `working and structure/` — architecture, components, data flow, and complexity
-- `explaination/` — learning material from fundamentals to advanced concepts
-- `guide how to run it/` — setup and run instructions
+- project/ — source code, build configuration, tests, and sample data
+- summary of the project/ — purpose, features, scope, and limitations
+- working and structure/ — architecture, components, data flow, and complexity
+- explaination/ — learning material from fundamentals to advanced concepts
+- guide how to run it/ — setup and run instructions
 
 ## Quality policy
 
 A project is marked complete only after its source, documentation, and available tests are present and checked. Test results are reported only when actually run. Planned projects are not represented as completed work. Prefer free/open-source tools and local execution; do not create empty placeholder directories for future projects.
 
-Work is maintained on the `development/project-series` branch.
+Work is maintained on the development/project-series branch.
 
 ## Project links
 
+- [C++ Project 12 — WordWeaver](cpp/project%2012/)
 - [C++ Project 11 — ByteCount](cpp/project%2011/)
 - [C++ Project 10 — DiffCraft](cpp/project%2010/)
 - [C++ Project 9 — HashTrail](cpp/project%209/)
