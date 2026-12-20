@@ -1,0 +1,24 @@
+name: CsvPeek
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - 'cpp/project 18/**'
+      - '.github/workflows/csvpeek.yml'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S "cpp/project 18/project" -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build with warnings as errors
+        run: cmake --build build --parallel
+      - name: Run CTest
+        run: ctest --test-dir build --output-on-failure
+      - name: CLI smoke test
+        run: |
+          ./build/csvpeek-cli "cpp/project 18/project/sample/people.csv" > output.txt
+          grep -q $'3\tname\tcity\tnote' output.txt
+          grep -q $'3\tAda\tLondon\tlikes, logic' output.txt
