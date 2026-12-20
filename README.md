@@ -26,7 +26,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 18 — CsvPeek
 - [x] 19 — CidrCalc
 - [x] 20 — GlobScout
-- [ ] 21–1000 — Not started; continue sequentially
+- [ ] 21 — ByteSketch (active; hosted verification pending)
+- [ ] 22–1000 — Not started; continue sequentially
 
 ### Python
 
@@ -116,6 +117,7 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
+- [C++ Project 21 — ByteSketch](cpp/project%2021/)
 - [C++ Project 20 — GlobScout](cpp/project%2020/)
 - [C++ Project 19 — CidrCalc](cpp/project%2019/)
 - [C++ Project 18 — CsvPeek](cpp/project%2018/)
@@ -154,3 +156,12 @@ GlobScout is a dependency-free C++20 wildcard-pattern matcher for candidate stri
 ### Verification record
 
 Project 20 source, tests, documentation, and GitHub Actions workflow are committed. GitHub Actions GlobScout run #3 (run ID `50682025711`, code commit `89be72c076bb8102dae38f3b8c29c56671dd4e94`) completed successfully on 2026-12-20. The Release CMake configuration, warnings-as-errors build, CTest, and CLI smoke checks all passed. This is hosted CI evidence; no separate local run is claimed. Project 20 is complete; Project 21 has not started.
+
+
+## Active project: C++ Project 21 — ByteSketch
+
+ByteSketch is a C++20 binary-safe byte-stream analyzer. It reports byte totals, printable ASCII and whitespace counts, zero-byte counts, a 256-value histogram through its library API, and Shannon entropy. It includes a reusable stream API, CLI for file/stdin input, CMake configuration, tests for text, binary null bytes, empty input, histogram counts, and entropy edge cases, plus sample data, summary, architecture, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow at `.github/workflows/bytesketch.yml`.
+
+### Verification record
+
+Source, tests, documentation, and workflow have been committed to `development/project-series`. GitHub Actions verification is pending at this checkpoint; no local build or test execution is claimed. Project 21 remains active until the workflow completes successfully and any failures are resolved. Project 22 has not started.
