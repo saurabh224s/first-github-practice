@@ -1,4 +1,5 @@
 #include "csvpeek/csvpeek.hpp"
+#include <utility>
 namespace csvpeek {
 Result parse(std::istream& input) {
     Result result;
@@ -31,6 +32,10 @@ Result parse(std::istream& input) {
         }
         if (ch == '"' && field.empty() && !after_quote) {
             quoted = true;
+        } else if (ch == '"') {
+            result.ok = false;
+            result.error = {line, "quote inside an unquoted field"};
+            return result;
         } else if (ch == ',') {
             row.push_back(field);
             field.clear();
