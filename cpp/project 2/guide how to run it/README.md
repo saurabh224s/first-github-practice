@@ -78,4 +78,4 @@ On Windows, replace the executable path with `.\build\Release\taskforge.exe`.
 - **Database locked:** close other applications currently writing to the same database file.
 
 ## Verification status
-The project source and test suite are being developed. Do not treat Project 2 as complete until its Release build, CTest run, and CLI smoke test have actually succeeded.
+**Local verification (2026-12-20):** configured and built the Release target with GNU C++ 14.2.0, CMake 3.31.6, and SQLite 3.46.1. CTest reported 1/1 tests passed, including in-memory CRUD checks and a file-backed database reopen test. A CLI smoke test added a task, listed it, marked it complete, and confirmed the completed state on a subsequent list. These checks were run locally; hosted CI has not been configured for this project yet.
