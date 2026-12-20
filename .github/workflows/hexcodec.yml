@@ -1,0 +1,28 @@
+name: HexCodec
+on:
+  push:
+    paths:
+      - 'cpp/project 17/**'
+      - '.github/workflows/hexcodec.yml'
+      - 'README.md'
+  pull_request:
+    paths:
+      - 'cpp/project 17/**'
+      - '.github/workflows/hexcodec.yml'
+      - 'README.md'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S "cpp/project 17/project" -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build build --parallel
+      - name: Test
+        run: ctest --test-dir build --output-on-failure
+      - name: Check CLI
+        run: |
+          test "$(./build/hexcodec-cli encode Hello)" = "48656c6c6f"
+          test "$(./build/hexcodec-cli decode 48656c6c6f)" = "Hello"
