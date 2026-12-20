@@ -1,0 +1,3 @@
+LineScout scans one line at a time.
+A warning can be found with a literal query.
+This sample contains another WARNING marker.
