@@ -7,11 +7,12 @@ A structured, practical collection of 2,000 software projects: 1,000 in C++ and 
 - [x] C++ Project 1 — PulseSearch: local-first C++20 document search engine (source, documentation, expanded regression tests, and local Release build verified)
 - [x] C++ Project 2 — TaskForge: local SQLite-backed task manager (source, documentation, Release build, CTest, persistence test, and CLI smoke test verified)
 - [x] C++ Project 3 — LogLens: local C++20 log analyzer with severity and text filters (source, documentation, Release build with warnings-as-errors, CTest, and CLI smoke test verified)
-- [ ] C++ Project 4 — next in sequence (not started)
+- [x] C++ Project 4 — TabularForge: local C++20 CSV inspection and exact-value filtering utility (source, docs, malformed-input tests, Release build, CTest, and CLI smoke checks verified)
+- [ ] C++ Project 5 — next in sequence (not started)
 - [ ] C++ Projects 5–1000
 - [ ] Python Projects 1–1000
 
-See [C++ Project 1](cpp/project%201/), [C++ Project 2](cpp/project%202/), and [C++ Project 3](cpp/project%203/). Work is developed on the `development/project-series` branch. PulseSearch was rebuilt locally with GNU C++ 14.2.0; CTest passed 1/1 after the expanded preview and re-indexing checks, and a sample CLI search returned the expected note. A GitHub Actions Ubuntu/macOS/Windows workflow has been added; its hosted runs have not yet been observed.
+See [C++ Project 1](cpp/project%201/), [C++ Project 2](cpp/project%202/), [C++ Project 3](cpp/project%203/), and [C++ Project 4](cpp/project%204/). Work is developed on the `development/project-series` branch. PulseSearch was rebuilt locally with GNU C++ 14.2.0; CTest passed 1/1 after the expanded preview and re-indexing checks, and a sample CLI search returned the expected note. A GitHub Actions Ubuntu/macOS/Windows workflow has been added; its hosted runs have not yet been observed.
 
 ## Quality policy
 
@@ -28,3 +29,5 @@ Each numbered project uses the requested folders:
 - `guide how to run it/` — setup and run instructions
 
 LogLens was built locally in Release mode with GNU C++ 14.2.0 and warnings treated as errors. CTest passed 1/1; a combined minimum-severity and case-insensitive substring CLI smoke test returned the expected database error record. The test checks use explicit runtime requirements so they remain active in Release builds.
+
+TabularForge was built locally in Release mode with GNU C++ 14.2.0 and warnings treated as errors. CTest passed 1/1 after coverage was expanded for CRLF input, quoted commas, escaped quotes, embedded newlines, malformed field counts, unterminated quotes, invalid post-quote text, quotes in unquoted fields, empty input, filtering, and serialization. CLI smoke checks reported the sample CSV's three columns and three rows, and selected the two Pune records. Hosted CI for this project has not yet been run or verified.
