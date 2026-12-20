@@ -41,12 +41,12 @@ int main() {
         ok &= check(!r.ok, "characters after closing quote");
     }
     {
-        std::istringstream in("a,unquoted\\"quote\\\"\n");
+        std::istringstream in("a,unquoted\"quote\n");
         const auto r = csvpeek::parse(in);
         ok &= check(!r.ok, "quote inside unquoted field");
     }
     {
-        std::istringstream in("a,\\"\\"\n");
+        std::istringstream in("a,\"\"\n");
         const auto r = csvpeek::parse(in);
         ok &= check(r.ok && r.rows[0][1].empty(), "empty quoted field");
     }
