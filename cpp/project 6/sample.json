@@ -1,0 +1,6 @@
+{
+  "project": "JsonScope",
+  "version": 1,
+  "features": ["validation", "clear errors"],
+  "ready": true
+}
