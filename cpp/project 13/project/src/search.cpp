@@ -1,6 +1,5 @@
 #include "linescout/search.hpp"
 
-#include <cctype>
 #include <istream>
 #include <ostream>
 #include <string>
@@ -9,8 +8,11 @@ namespace linescout {
 namespace {
 
 char lower_ascii(char value) {
-    const auto byte = static_cast<unsigned char>(value);
-    return static_cast<char>(std::tolower(byte));
+    // Keep matching deterministic and explicitly ASCII-only on every locale.
+    if (value >= 'A' && value <= 'Z') {
+        return static_cast<char>(value - 'A' + 'a');
+    }
+    return value;
 }
 
 bool contains(std::string_view text, std::string_view query, bool ignore_case) {
