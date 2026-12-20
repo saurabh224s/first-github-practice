@@ -18,14 +18,24 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 10 — DiffCraft
 - [x] 11 — ByteCount
 - [x] 12 — WordWeaver
-- [ ] 13 — LineScout (in progress; initial implementation, tests, and documentation committed; local verification pending)
+- [x] 13 — LineScout
 - [ ] 14–1000 — Not started; continue sequentially
 
 ### Python
 
 - [ ] 1–1000 — Starts after C++ Project 1000
 
-## Latest completed project: C++ Project 12 — WordWeaver
+## Latest completed project: C++ Project 13 — LineScout
+
+LineScout is a local-first C++20 line-oriented literal text search utility. It searches a named file or standard input, prints matching lines with 1-based line numbers, supports optional ASCII case-insensitive matching, and uses a stream-based reusable API. The implementation reads one line at a time and uses only the C++ standard library.
+
+Project 13 includes CMake configuration with strict GNU/Clang warnings, library and CLI source, automated tests for exact matching, line numbering, case-insensitive matching, empty input, and empty queries, sample input, summary, architecture, beginner-to-advanced explanation, and click-by-click run guide.
+
+### Verification record
+
+Built locally with GNU C++ 14.2.0 and CMake 3.31.6 in Release mode using -Wall -Wextra -Wpedantic -Werror. CTest passed 1/1. CLI smoke checks confirmed the expected matching line and exit code 0, no-match exit code 1, and missing-file error exit code 2. Hosted GitHub Actions status for Project 13 has not been verified.
+
+## Previous completed project: C++ Project 12 — WordWeaver
 
 WordWeaver is a local-first C++20 word-frequency counter. It streams a file or standard input, normalizes ASCII alphanumeric tokens to lowercase, retains apostrophes inside tokens, and prints alphabetically ordered tab-separated counts. It uses only the C++ standard library.
 
