@@ -42,7 +42,7 @@ The project includes a reusable library API, CLI, CMake build, tests for /0, /24
 
 ### Verification record
 
-GitHub Actions CidrCalc run #1 (run ID `50668511816`, commit `8ba985bc05dc425904d9b860007722b55c9f7cc4`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`: CMake Release configuration, compilation with warnings treated as errors, CTest, and CLI smoke checks all passed. The job's configure, build, test, and CLI steps each reported success. This is hosted CI evidence; no separate local run is claimed in this update. Project 19 is complete; Project 20 has not started.
+GitHub Actions CidrCalc run #1 (run ID `50668511816`, commit `8ba985bc05dc425904d9b860007722b55c9f7cc4`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`: CMake Release configuration, compilation with warnings treated as errors, CTest, and CLI smoke checks all passed. The job's configure, build, test, and CLI steps each reported success. This is hosted CI evidence; no separate local run is claimed in this update. Project 19 is complete. Project 20 (GlobScout) is now active; its hosted verification is pending.
 
 ## Completed project: C++ Project 17 — HexCodec
 
@@ -116,6 +116,7 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
+- [C++ Project 20 — GlobScout](cpp/project%2020/)
 - [C++ Project 19 — CidrCalc](cpp/project%2019/)
 - [C++ Project 18 — CsvPeek](cpp/project%2018/)
 - [C++ Project 17 — HexCodec](cpp/project%2017/)
