@@ -29,7 +29,7 @@ jobs:
         shell: bash
         run: |
           ../../../build/linescout sample.txt alpha
-          if ./../../../../build/linescout sample.txt absent; then
+          if ../../../build/linescout sample.txt absent; then
             echo "Expected no-match exit code 1"
             exit 1
           else
