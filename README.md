@@ -11,8 +11,9 @@ A structured, practical collection of 2,000 software projects: 1,000 in C++ and 
 - [x] C++ Project 5 — CacheCraft: local C++20 in-memory key/value cache with LRU eviction, TTL expiry, mutex-protected operations, CLI, deterministic fake-clock tests, and complete documentation (Release build, CTest, and CLI smoke test verified)
 - [x] C++ Project 6 — JsonScope: dependency-free C++20 JSON syntax validator (source, documentation, Release build with warnings-as-errors, CTest, and valid/invalid CLI smoke checks verified)
 - [x] C++ Project 7 — HexaView: local-first C++20 binary inspector with metadata, hex/ASCII dump, byte-signature search, bounded reads, tests, and complete documentation (GNU C++ 14.2.0 Release build, CTest, and CLI match/no-match/error smoke checks verified)
-- [ ] C++ Project 8 — next in sequence (not started)
-- [ ] C++ Projects 9–1000
+- [x] C++ Project 8 — IniCraft: dependency-free C++20 INI parser and validator with line-numbered diagnostics, duplicate-key detection, CLI lookup, CMake tests, sample config, and all requested documentation (GNU C++ 14.2.0 Release build with warnings-as-errors, CTest, and CLI validation/lookup verified locally)
+- [ ] C++ Project 9 — next in sequence (not started)
+- [ ] C++ Projects 10–1000
 - [ ] Python Projects 1–1000
 
 See [C++ Project 7](cpp/project%207/), [C++ Project 6](cpp/project%206/), [C++ Project 1](cpp/project%201/), [C++ Project 2](cpp/project%202/), [C++ Project 3](cpp/project%203/), [C++ Project 4](cpp/project%204/), and [C++ Project 5](cpp/project%205/). Work is developed on the `development/project-series` branch. PulseSearch was rebuilt locally with GNU C++ 14.2.0; CTest passed 1/1 after the expanded preview and re-indexing checks, and a sample CLI search returned the expected note. A GitHub Actions Ubuntu/macOS/Windows workflow has been added; its hosted runs have not yet been observed.
@@ -42,3 +43,6 @@ JsonScope was built locally in Release mode with GNU C++ 14.2.0 and strict warni
 
 
 HexaView (Project 7) was built locally with GNU C++ 14.2.0 in Release mode and strict warnings-as-errors. CTest passed 1/1. CLI checks verified file metadata, a hex/ASCII dump, a matching byte pattern (offset 20), a valid no-match exit code (1), and an out-of-range offset error (exit code 2). Content-reading commands are capped at 64 MiB. The new Ubuntu/macOS/Windows GitHub Actions workflow is committed; hosted results have not yet been observed.
+
+
+IniCraft (Project 8) was built locally with GNU C++ 14.2.0 in Release mode and warnings treated as errors. CTest passed 1/1. Tests cover default and named sections, CRLF/LF input, missing keys, duplicate keys with source line, malformed headers, invalid assignments, empty values, whitespace trimming, and values containing additional equals signs. CLI smoke checks validated the sample (3 sections, 5 keys) and retrieved `server.port` as `8080`. Hosted GitHub Actions results for this project have not been verified.
