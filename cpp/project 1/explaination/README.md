@@ -35,7 +35,7 @@ Term-frequency saturation prevents repeated occurrences from increasing a score 
 The CLI validates its arguments, combines query words, indexes the requested directory, invokes the search engine, and prints ranked results. The public header separates the reusable engine API from its implementation. The index is rebuilt each time the program starts.
 
 ## 7. Tests and why they matter
-The test builds a temporary nested corpus and checks supported extensions, recursive indexing, case-insensitive queries, ranking, empty and punctuation-only queries, absent terms, zero/one result limits, and clearing stale state when a later index operation points to a missing directory. Tests use explicit checks rather than `assert`, so checks remain active in Release builds where `NDEBUG` is normally defined.
+The test builds a temporary nested corpus and checks supported extensions, recursive indexing, case-insensitive queries, ranking, result previews and truncation, empty and punctuation-only queries, absent terms, zero/one result limits, replacement of an existing index, and clearing stale state when a later index operation points to a missing directory. Tests use explicit checks rather than `assert`, so checks remain active in Release builds where `NDEBUG` is normally defined.
 
 ## 8. Performance and next-level architecture
 For `T` total tokens, hash-based indexing is approximately `O(T)` expected time plus filesystem I/O. The straightforward query scorer is `O(DQ)` for `D` documents and `Q` query terms, followed by `O(M log M)` sorting for `M` matches. A production-scale extension should use an inverted posting list (term → matching documents) to visit candidate documents only.
