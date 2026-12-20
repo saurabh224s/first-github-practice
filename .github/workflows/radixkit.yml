@@ -1,0 +1,28 @@
+name: RadixKit
+on:
+  push:
+    paths:
+      - 'cpp/project 16/**'
+      - '.github/workflows/radixkit.yml'
+      - 'README.md'
+  pull_request:
+    paths:
+      - 'cpp/project 16/**'
+      - '.github/workflows/radixkit.yml'
+      - 'README.md'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S "cpp/project 16/project" -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build build --parallel
+      - name: Test
+        run: ctest --test-dir build --output-on-failure
+      - name: Check CLI
+        run: |
+          test "$(./build/radixkit-cli 255 16)" = "ff"
+          test "$(./build/radixkit-cli -42 2)" = "-101010"
