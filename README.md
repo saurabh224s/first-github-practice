@@ -22,11 +22,16 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 14 — DirAtlas
 - [x] 15 — TextFlow
 - [x] 16 — RadixKit
-- [ ] 17–1000 — Not started; continue sequentially
+- [ ] 17 — HexCodec (active; source and documentation committed, verification pending)
+- [ ] 18–1000 — Not started; continue sequentially
 
 ### Python
 
 - [ ] 1–1000 — Starts after C++ Project 1000
+
+## Active project: C++ Project 17 — HexCodec
+
+HexCodec is a C++20 byte-to-hexadecimal encoder and hexadecimal decoder. The reusable library is binary-safe, emits lowercase hex, accepts upper/lowercase input, and rejects odd-length or malformed input. Source, CMake, tests, sample, summary, architecture, beginner-to-advanced explanation, and click-by-click run guide are committed. Its GitHub Actions workflow has been added; verification is pending.
 
 ## Completed project: C++ Project 16 — RadixKit
 
@@ -92,6 +97,7 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
+- [C++ Project 17 — HexCodec (active)](cpp/project%2017/)
 - [C++ Project 16 — RadixKit](cpp/project%2016/)
 - [C++ Project 15 — TextFlow](cpp/project%2015/)
 - [C++ Project 14 — DirAtlas](cpp/project%2014/)
