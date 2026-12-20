@@ -20,13 +20,13 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 12 — WordWeaver
 - [x] 13 — LineScout
 - [x] 14 — DirAtlas
-- [ ] 15 — TextFlow (active; source and documentation committed, verification pending)\n- [ ] 16–1000 — Not started; continue sequentially
+- [x] 15 — TextFlow\n- [ ] 16–1000 — Not started; continue sequentially
 
 ### Python
 
 - [ ] 1–1000 — Starts after C++ Project 1000
 
-## Active project: C++ Project 15 — TextFlow\n\nTextFlow is a C++20 text reflow utility for wrapping file or standard-input text to a configurable byte width. It normalizes whitespace, preserves blank-line paragraph breaks, and splits overlong tokens. The initial source and tests contained incorrectly escaped newline literals; these were corrected in follow-up commits, and tests were expanded for leading/trailing blank lines and width boundaries. Summary, architecture, beginner-to-advanced explanation, and run guide have been added. A GitHub Actions workflow was added, but its first run is queued. Project 15 remains active until the build, CTest, and CLI checks have completed successfully. Local compilation has not been performed in this run because the execution environment could not resolve github.com to clone the branch.\n\n## Completed project: C++ Project 14 — DirAtlas
+## Completed project: C++ Project 15 — TextFlow\n\nTextFlow is a local-first C++20 text reflow utility for files or standard input. It normalizes whitespace, wraps output to a configurable byte width (1–100000), preserves blank-line paragraph separators, and splits overlong tokens into width-sized chunks. It includes a reusable stream API, CLI, CMake build, sample input, tests for wrapping boundaries, whitespace, long tokens, paragraph/blank-line behavior, empty input, width one, and zero-width rejection, plus summary, architecture, beginner-to-advanced explanation, and click-by-click run guide.\n\n### Verification record\n\nVerified on 2026-12-20 with GNU C++ 14.2.0 locally: Release configure/build with strict warnings succeeded; CTest passed 1/1; CLI standard-input output, invalid-width exit code 2, and missing-file exit code 2 were checked. GitHub Actions TextFlow run #3 (run ID `50642937922`, commit `fe9102c989a33c57f10f6243c02a14967eea69b6`) completed successfully. Configure, strict-warning build, CTest, CLI output, and invalid-width checks all passed. Width is measured in bytes rather than Unicode terminal display columns.\n\n## Completed project: C++ Project 14 — DirAtlas
 
 DirAtlas is a local-first C++20 directory inventory utility. It reports regular-file and directory counts, aggregate file bytes, and extension frequencies for an immediate directory or recursive traversal. It uses `std::filesystem` and has no third-party runtime dependencies. Local verification on GNU C++ 14.2.0: Release configure/build succeeded with `-Wall -Wextra -Wpedantic -Werror`; CTest passed 1/1; sample CLI inventory and recursive CLI smoke checks ran successfully. Hosted GitHub Actions has not yet been verified.
 
