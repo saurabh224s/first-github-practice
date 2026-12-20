@@ -1,0 +1,4 @@
+2026-12-20T10:00:00Z INFO service started
+2026-12-20T10:01:00Z WARNING cache miss
+2026-12-20T10:02:00Z ERROR database unavailable
+not-a-valid-record
