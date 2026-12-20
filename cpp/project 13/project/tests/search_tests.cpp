@@ -46,5 +46,28 @@ int main() {
         require(linescout::search(input, output, "", {}, result), "empty query succeeds");
         require(result.matching_lines == 2, "empty query matches every line");
     }
+    {
+        std::istringstream input("first\\nsecond\\nlast");
+        std::ostringstream output;
+        linescout::SearchResult result{99, 99};
+        require(linescout::search(input, output, "last", {}, result), "unterminated final line succeeds");
+        require(result.lines_read == 3 && result.matching_lines == 1, "final unterminated line is counted");
+        require(output.str() == "3:last\\n", "final unterminated line is printed with its number");
+    }
+    {
+        std::istringstream input("alpha\\nbeta\\n");
+        std::ostringstream output;
+        linescout::SearchResult result;
+        require(linescout::search(input, output, "longer than every line", {}, result), "long query search succeeds");
+        require(result.lines_read == 2 && result.matching_lines == 0, "long query has no matches");
+        require(output.str().empty(), "no-match search emits no output");
+    }
+    {
+        std::istringstream input("Alpha\\n");
+        std::ostringstream output;
+        linescout::SearchResult result{8, 9};
+        require(linescout::search(input, output, "a", {}, result), "result-reset search succeeds");
+        require(result.lines_read == 1 && result.matching_lines == 1, "search resets result counters");
+    }
     return 0;
 }
