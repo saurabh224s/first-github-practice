@@ -12,7 +12,7 @@ Install a C++20 compiler and CMake 3.20 or newer. Free options include GCC, Clan
 6. Run `cmake --build build --config Release`.
 7. Run `ctest --test-dir build -C Release --output-on-failure`.
 8. Create a text file named `sample.log` with one timestamp, severity, and message per line.
-9. Run `build\\Release\\loglens.exe sample.log --min WARNING --contains database` (for a single-config generator, the executable may be under `build\\loglens.exe`).
+9. Run `build\Release\loglens.exe sample.log --min WARNING --contains database` (for a single-config generator, the executable may be under `build\loglens.exe`).
 
 ## macOS or Linux
 1. Install CMake and a C++20 compiler using your OS package manager or official installer.
