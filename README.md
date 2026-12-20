@@ -20,13 +20,13 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 12 — WordWeaver
 - [x] 13 — LineScout
 - [x] 14 — DirAtlas
-- [ ] 15–1000 — Not started; continue sequentially
+- [ ] 15 — TextFlow (active; source and documentation committed, verification pending)\n- [ ] 16–1000 — Not started; continue sequentially
 
 ### Python
 
 - [ ] 1–1000 — Starts after C++ Project 1000
 
-## Completed project: C++ Project 14 — DirAtlas
+## Active project: C++ Project 15 — TextFlow\n\nTextFlow is a C++20 text reflow utility for wrapping file or standard-input text to a configurable byte width. It normalizes whitespace, preserves blank-line paragraph breaks, and splits overlong tokens. The initial source and tests contained incorrectly escaped newline literals; these were corrected in follow-up commits, and tests were expanded for leading/trailing blank lines and width boundaries. Summary, architecture, beginner-to-advanced explanation, and run guide have been added. A GitHub Actions workflow was added, but its first run is queued. Project 15 remains active until the build, CTest, and CLI checks have completed successfully. Local compilation has not been performed in this run because the execution environment could not resolve github.com to clone the branch.\n\n## Completed project: C++ Project 14 — DirAtlas
 
 DirAtlas is a local-first C++20 directory inventory utility. It reports regular-file and directory counts, aggregate file bytes, and extension frequencies for an immediate directory or recursive traversal. It uses `std::filesystem` and has no third-party runtime dependencies. Local verification on GNU C++ 14.2.0: Release configure/build succeeded with `-Wall -Wextra -Wpedantic -Werror`; CTest passed 1/1; sample CLI inventory and recursive CLI smoke checks ran successfully. Hosted GitHub Actions has not yet been verified.
 
