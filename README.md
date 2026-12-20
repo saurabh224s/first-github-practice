@@ -24,11 +24,24 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 16 — RadixKit
 - [x] 17 — HexCodec
 - [x] 18 — CsvPeek
-- [ ] 19–1000 — Not started; continue sequentially
+- [ ] 19 — CidrCalc (active; source, tests, documentation, and CI workflow committed; verification pending)
+- [ ] 20–1000 — Not started; continue sequentially
 
 ### Python
 
 - [ ] 1–1000 — Starts after C++ Project 1000
+
+
+
+## Active project: C++ Project 19 — CidrCalc
+
+CidrCalc is a dependency-free C++20 IPv4 CIDR calculator. It parses dotted-decimal IPv4/prefix input, calculates network and broadcast addresses, reports total and usable address counts, and optionally checks whether another IPv4 address belongs to the block. It handles /0 without a 32-bit shift overflow, and applies the point-to-point /31 and host-route /32 address-count conventions. IPv6 and live network inspection are out of scope.
+
+The project includes a reusable library API, CLI, CMake build, tests for /0, /24, /31, /32, membership, malformed octets, and invalid prefixes, sample input, project summary, architecture notes, beginner-to-advanced explanation, click-by-click run guide, and a GitHub Actions workflow at `.github/workflows/cidrcalc.yml`.
+
+### Verification record
+
+Source, tests, documentation, and CI workflow are committed. Local compilation and test execution have not been performed in this run. GitHub Actions verification is pending; Project 19 remains active until the workflow completes successfully and any failures are resolved. Project 20 has not started.
 
 ## Completed project: C++ Project 17 — HexCodec
 
@@ -102,6 +115,7 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
+- [C++ Project 19 — CidrCalc](cpp/project%2019/)
 - [C++ Project 18 — CsvPeek](cpp/project%2018/)
 - [C++ Project 17 — HexCodec](cpp/project%2017/)
 - [C++ Project 16 — RadixKit](cpp/project%2016/)
