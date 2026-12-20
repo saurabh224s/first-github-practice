@@ -45,7 +45,7 @@ int main() {
         check(found.front().preview.find("C++ systems") == 0,
               "preview should begin with document content");
 
-        const auto long_result = engine.search(std::string(20, 'x'));
+        const auto long_result = engine.search(std::string(200, 'x'));
         check(!long_result.empty(), "long document should be searchable");
         check(long_result.front().preview.size() == 183,
               "long previews should be limited to 180 characters plus ellipsis");
