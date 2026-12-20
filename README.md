@@ -18,7 +18,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 10 — DiffCraft
 - [x] 11 — ByteCount
 - [x] 12 — WordWeaver
-- [ ] 13–1000 — Not started; continue sequentially
+- [ ] 13 — LineScout (in progress; initial implementation, tests, and documentation committed; local verification pending)
+- [ ] 14–1000 — Not started; continue sequentially
 
 ### Python
 
@@ -38,6 +39,14 @@ Project 12 includes:
 ### Verification record
 
 Built locally with GNU C++ 14.2.0 in Release mode using CMake. Compilation succeeded with -Wall -Wextra -Wpedantic -Werror; CTest passed 1/1. The sample file produced alphabetically ordered counts (including tools = 3 and practical = 2). A standard-input smoke test for Hello hello world produced hello 2 and world 1. The corrected CLI and test files were fetched back from the target branch and checked for proper newline/tab escaping. Hosted GitHub Actions status for Project 12 has not been verified.
+
+## Active project: C++ Project 13 — LineScout
+
+LineScout is a C++20 streaming literal text search utility. Its first increment adds a reusable stream-based search API, a file/stdin CLI, 1-based matching line numbers, optional ASCII case-insensitive matching, CMake configuration, initial automated tests, sample input, and all four requested documentation areas. It is intentionally not marked complete.
+
+### Verification status
+
+The files have been committed to the target branch, but this run did not execute a local compiler, CTest, or CLI smoke tests. No test result is claimed. Before marking Project 13 complete, configure and build with CMake, run CTest, exercise file and stdin modes, check match/no-match/error exit codes, inspect edge cases, and correct any failures. Hosted CI is also unverified.
 
 ## Project layout
 
