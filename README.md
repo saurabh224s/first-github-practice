@@ -18,22 +18,22 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 10 — DiffCraft
 - [x] 11 — ByteCount
 - [x] 12 — WordWeaver
-- [ ] 13 — LineScout (in progress; expanded tests and CI workflow committed; verification pending)
+- [x] 13 — LineScout
 - [ ] 14–1000 — Not started; continue sequentially
 
 ### Python
 
 - [ ] 1–1000 — Starts after C++ Project 1000
 
-## Active project: C++ Project 13 — LineScout
+## Completed project: C++ Project 13 — LineScout
 
-LineScout is a local-first C++20 line-oriented literal text search utility. It searches a named file or standard input, prints matching lines with 1-based line numbers, supports optional ASCII case-insensitive matching, and uses a stream-based reusable API. The implementation reads one line at a time and uses only the C++ standard library.
+LineScout is a local-first C++20 line-oriented literal text search utility. It searches a named file or standard input, prints matching lines with 1-based line numbers, supports optional ASCII case-insensitive matching, and exposes a reusable stream-based API. It reads one line at a time and uses only the C++ standard library.
 
-Project 13 includes CMake configuration with strict GNU/Clang warnings, library and CLI source, automated tests for exact matching, line numbering, case-insensitive matching, empty input, and empty queries, sample input, summary, architecture, beginner-to-advanced explanation, and click-by-click run guide.
+Project 13 includes CMake configuration with strict GNU/Clang warnings, library and CLI source, sample input, automated tests for exact matching, line numbering, case-insensitive matching, empty input, empty queries, unterminated final lines, long-query/no-match behavior, and result-counter reset. The project also includes its summary, architecture, beginner-to-advanced explanation, and click-by-click run guide.
 
-### Current work and verification gate
+### Verification record
 
-The existing implementation and all four documentation areas are present. This increment makes ASCII case-insensitive matching locale-independent, adds tests for an unterminated final line, long-query/no-match behavior, and result-counter reset, and adds a GitHub Actions workflow for CMake build, CTest, and CLI checks. The first hosted run configured, built, and passed CTest, but its CLI smoke step failed because the workflow queried `alpha`, which is absent from the sample file. The workflow query was corrected to `warning`; the rerun is queued and has not yet completed. Keep Project 13 active until the rerun passes.
+The GitHub Actions workflow `.github/workflows/linescout.yml` completed successfully on 2026-12-20. Run #4 (commit `a3c480cb4d00fd6bca05dbd31a5c4eccbd572bc4`) reported conclusion `success`; its workflow configures a Release CMake build, compiles with strict warnings, runs CTest, and checks matching and no-match CLI exit codes. The earlier failed runs were caused by a sample query that did not match; the query was corrected to `warning`, and the subsequent run passed.
 
 ## Previous completed project: C++ Project 12 — WordWeaver
 
@@ -49,10 +49,6 @@ Project 12 includes:
 ### Verification record
 
 Built locally with GNU C++ 14.2.0 in Release mode using CMake. Compilation succeeded with -Wall -Wextra -Wpedantic -Werror; CTest passed 1/1. The sample file produced alphabetically ordered counts (including tools = 3 and practical = 2). A standard-input smoke test for Hello hello world produced hello 2 and world 1. The corrected CLI and test files were fetched back from the target branch and checked for proper newline/tab escaping. Hosted GitHub Actions status for Project 12 has not been verified.
-
-## Project 13 completion gate
-
-Project 13 remains active until a successful CMake configure/build, CTest run, and CLI smoke tests are observed. The new workflow must also be checked for its final commit; no unverified test status is claimed.
 
 ## Project layout
 
@@ -71,6 +67,7 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
+- [C++ Project 13 — LineScout](cpp/project%2013/)
 - [C++ Project 12 — WordWeaver](cpp/project%2012/)
 - [C++ Project 11 — ByteCount](cpp/project%2011/)
 - [C++ Project 10 — DiffCraft](cpp/project%2010/)
