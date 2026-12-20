@@ -24,7 +24,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 16 — RadixKit
 - [x] 17 — HexCodec
 - [x] 18 — CsvPeek
-- [ ] 19 — CidrCalc (active; source, tests, documentation, and CI workflow committed; verification pending)
+- [x] 19 — CidrCalc
 - [ ] 20–1000 — Not started; continue sequentially
 
 ### Python
@@ -33,7 +33,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 
 
 
-## Active project: C++ Project 19 — CidrCalc
+## Completed project: C++ Project 19 — CidrCalc
 
 CidrCalc is a dependency-free C++20 IPv4 CIDR calculator. It parses dotted-decimal IPv4/prefix input, calculates network and broadcast addresses, reports total and usable address counts, and optionally checks whether another IPv4 address belongs to the block. It handles /0 without a 32-bit shift overflow, and applies the point-to-point /31 and host-route /32 address-count conventions. IPv6 and live network inspection are out of scope.
 
@@ -41,7 +41,7 @@ The project includes a reusable library API, CLI, CMake build, tests for /0, /24
 
 ### Verification record
 
-Source, tests, documentation, and CI workflow are committed. Local compilation and test execution have not been performed in this run. GitHub Actions verification is pending; Project 19 remains active until the workflow completes successfully and any failures are resolved. Project 20 has not started.
+GitHub Actions CidrCalc run #1 (run ID `50668511816`, commit `8ba985bc05dc425904d9b860007722b55c9f7cc4`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`: CMake Release configuration, compilation with warnings treated as errors, CTest, and CLI smoke checks all passed. The job's configure, build, test, and CLI steps each reported success. This is hosted CI evidence; no separate local run is claimed in this update. Project 19 is complete; Project 20 has not started.
 
 ## Completed project: C++ Project 17 — HexCodec
 
