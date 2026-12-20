@@ -50,7 +50,7 @@ Wait for the command to finish. The executable and test executable are created i
 ctest --test-dir build --output-on-failure -C Release
 ```
 
-A successful run reports that all tests passed. The test checks recursive discovery, supported file extensions, case-insensitive searching, ranking, empty/punctuation-only queries, missing terms, result limits, and clearing the index after a failed directory scan.
+A successful run reports that all tests passed. The test checks recursive discovery, supported file extensions, case-insensitive searching, ranking, preview truncation, empty/punctuation-only queries, missing terms, result limits, replacement of an existing index, and clearing the index after a failed directory scan. A GitHub Actions workflow also runs the build and CTest suite on Ubuntu, macOS, and Windows for branch pushes and pull requests.
 
 ## Step 6 — Make a small searchable folder
 
