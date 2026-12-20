@@ -1,0 +1,23 @@
+name: DirAtlas CI
+on:
+  push:
+    paths:
+      - 'cpp/project 14/**'
+      - '.github/workflows/diratlas.yml'
+  pull_request:
+    paths:
+      - 'cpp/project 14/**'
+      - '.github/workflows/diratlas.yml'
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S 'cpp/project 14/project' -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build build --parallel
+      - name: Test
+        run: ctest --test-dir build --output-on-failure
+      - name: CLI smoke test
+        run: ./build/diratlas-cli 'cpp/project 14/project/sample'

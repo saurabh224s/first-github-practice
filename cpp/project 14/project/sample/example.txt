@@ -1,0 +1,2 @@
+DirAtlas sample data
+A tiny file used to demonstrate directory inventory.

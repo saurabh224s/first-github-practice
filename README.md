@@ -19,13 +19,20 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 11 — ByteCount
 - [x] 12 — WordWeaver
 - [x] 13 — LineScout
-- [ ] 14–1000 — Not started; continue sequentially
+- [x] 14 — DirAtlas
+- [ ] 15–1000 — Not started; continue sequentially
 
 ### Python
 
 - [ ] 1–1000 — Starts after C++ Project 1000
 
-## Completed project: C++ Project 13 — LineScout
+## Completed project: C++ Project 14 — DirAtlas
+
+DirAtlas is a local-first C++20 directory inventory utility. It reports regular-file and directory counts, aggregate file bytes, and extension frequencies for an immediate directory or recursive traversal. It uses `std::filesystem` and has no third-party runtime dependencies. Local verification on GNU C++ 14.2.0: Release configure/build succeeded with `-Wall -Wextra -Wpedantic -Werror`; CTest passed 1/1; sample CLI inventory and recursive CLI smoke checks ran successfully. Hosted GitHub Actions has not yet been verified.
+
+Project 14 includes source, a reusable API, CLI, CMake, automated tests for shallow and recursive traversal, extensionless files, byte totals, and invalid roots, plus summary, architecture, beginner-to-advanced explanation, and click-by-click run guide.
+
+## Previous completed project: C++ Project 13 — LineScout
 
 LineScout is a local-first C++20 line-oriented literal text search utility. It searches a named file or standard input, prints matching lines with 1-based line numbers, supports optional ASCII case-insensitive matching, and exposes a reusable stream-based API. It reads one line at a time and uses only the C++ standard library.
 
@@ -67,6 +74,7 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
+- [C++ Project 14 — DirAtlas](cpp/project%2014/)
 - [C++ Project 13 — LineScout](cpp/project%2013/)
 - [C++ Project 12 — WordWeaver](cpp/project%2012/)
 - [C++ Project 11 — ByteCount](cpp/project%2011/)
