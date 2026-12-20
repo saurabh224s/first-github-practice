@@ -1,0 +1,2 @@
+ByteSketch inspects bytes, not assumptions about text encoding.
+Repeated letters create a lower entropy than varied symbols.
