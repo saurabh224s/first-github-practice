@@ -43,5 +43,20 @@ int main() {
         require(tabular::write_csv(filtered, output), "write filtered CSV");
         require(output.str() == "team,city\nA,Pune\nB,Pune\n", "round-trip output");
     }
+    {
+        std::istringstream input("a,b\n1,\"bad\"tail\n");
+        const auto result = tabular::parse_csv(input);
+        require(!result && result.error->message == "unexpected character after closing quote", "reject text after closing quote");
+    }
+    {
+        std::istringstream input("a,b\n1,unquoted\"quote\n");
+        const auto result = tabular::parse_csv(input);
+        require(!result && result.error->message == "quote inside an unquoted field", "reject quote inside unquoted field");
+    }
+    {
+        std::istringstream input("");
+        const auto result = tabular::parse_csv(input);
+        require(!result && result.error->message == "CSV input is empty", "reject empty input");
+    }
     std::cout << "All TabularForge tests passed.\n";
 }
