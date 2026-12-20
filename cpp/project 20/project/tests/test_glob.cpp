@@ -3,6 +3,7 @@
 #include <exception>
 #include <iostream>
 #include <stdexcept>
+#include <string>
 #include <string_view>
 
 namespace {
@@ -27,6 +28,9 @@ int main() {
     check(globscout::matches(R"(file\?.txt)", "file?.txt"), "escaped question mark is literal");
     check(globscout::matches(R"(a\*b)", "a*b"), "escaped star is literal");
     check(!globscout::matches(R"(a\*b)", "axxb"), "escaped star does not act as wildcard");
+
+    const std::string control_byte(1, '\x01');
+    check(globscout::matches(control_byte, control_byte), "control bytes remain valid literals");
 
     bool rejected = false;
     try {
