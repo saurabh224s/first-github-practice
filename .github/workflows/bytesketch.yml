@@ -1,0 +1,28 @@
+name: ByteSketch
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - 'cpp/project 21/**'
+      - '.github/workflows/bytesketch.yml'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S "cpp/project 21/project" -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build with warnings as errors
+        run: cmake --build build --parallel
+      - name: Run CTest
+        run: ctest --test-dir build --output-on-failure
+      - name: CLI smoke tests
+        run: |
+          printf 'aaaa' | ./build/bytesketch-cli - > report.txt
+          grep -q '^bytes: 4$' report.txt
+          grep -q '^printable_ascii: 4$' report.txt
+          grep -q '^zero_bytes: 0$' report.txt
+          ./build/bytesketch-cli "cpp/project 21/project/sample/example.txt" > sample-report.txt
+          grep -q '^bytes: ' sample-report.txt
+          if ./build/bytesketch-cli missing-file; then exit 1; else test "$?" -eq 2; fi
