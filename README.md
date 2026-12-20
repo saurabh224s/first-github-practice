@@ -12,8 +12,8 @@ A structured, practical collection of 2,000 software projects: 1,000 in C++ and 
 - [x] C++ Project 6 — JsonScope: dependency-free C++20 JSON syntax validator (source, documentation, Release build with warnings-as-errors, CTest, and valid/invalid CLI smoke checks verified)
 - [x] C++ Project 7 — HexaView: local-first C++20 binary inspector with metadata, hex/ASCII dump, byte-signature search, bounded reads, tests, and complete documentation (GNU C++ 14.2.0 Release build, CTest, and CLI match/no-match/error smoke checks verified)
 - [x] C++ Project 8 — IniCraft: dependency-free C++20 INI parser and validator with line-numbered diagnostics, duplicate-key detection, CLI lookup, CMake tests, sample config, and all requested documentation (GNU C++ 14.2.0 Release build with warnings-as-errors, CTest, and CLI validation/lookup verified locally)
-- [ ] C++ Project 9 — next in sequence (not started)
-- [ ] C++ Projects 10–1000
+- [x] C++ Project 9 — HashTrail: dependency-free C++20 SHA-256 file hashing and checksum verification CLI, reusable API, known-answer and file tests, complete documentation (GNU C++ Release build with warnings-as-errors, CTest, hash and verify CLI checks run locally)
+- [ ] C++ Projects 10–1000 — next in sequence
 - [ ] Python Projects 1–1000
 
 See [C++ Project 7](cpp/project%207/), [C++ Project 6](cpp/project%206/), [C++ Project 1](cpp/project%201/), [C++ Project 2](cpp/project%202/), [C++ Project 3](cpp/project%203/), [C++ Project 4](cpp/project%204/), and [C++ Project 5](cpp/project%205/). Work is developed on the `development/project-series` branch. PulseSearch was rebuilt locally with GNU C++ 14.2.0; CTest passed 1/1 after the expanded preview and re-indexing checks, and a sample CLI search returned the expected note. A GitHub Actions Ubuntu/macOS/Windows workflow has been added; its hosted runs have not yet been observed.
