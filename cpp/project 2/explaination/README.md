@@ -29,7 +29,7 @@ Task titles are user-controlled input. Prepared statements keep SQL structure se
 The CLI joins the title arguments, calls `TaskStore::add_task`, and the store validates the title. It prepares an INSERT statement, binds the title, executes it, and returns SQLite's generated row ID.
 
 ## 7. Testing strategy
-The test suite uses an in-memory database. It checks empty initial state, blank-title rejection, ID generation, insertion, ordering, timestamps, completion state, missing IDs, deletion, and preservation of remaining tasks. This avoids touching a real user's database.
+The test suite uses an in-memory database for CRUD and validation checks, then a temporary file-backed database to verify that a task survives closing and reopening the connection. It checks empty initial state, blank-title rejection, ID generation, insertion, ordering, timestamps, completion state, missing IDs, deletion, and preservation of remaining tasks. Temporary test data is removed after the test.
 
 ## 8. Advanced improvements
 1. Add database transactions for multi-operation workflows.
