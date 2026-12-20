@@ -25,7 +25,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 17 — HexCodec
 - [x] 18 — CsvPeek
 - [x] 19 — CidrCalc
-- [ ] 20 — GlobScout (active; hosted verification pending)
+- [x] 20 — GlobScout
 - [ ] 21–1000 — Not started; continue sequentially
 
 ### Python
@@ -147,10 +147,10 @@ CsvPeek is a C++20 CSV stream parser with quoted-field, embedded-comma, doubled-
 GitHub Actions CsvPeek run #4 (run ID `50656422743`, commit `6ef3aeaa64d7afb2074d55b84eb8ba6fe4497c64`) completed successfully on 2026-12-20. The `build-test` job completed with conclusion `success`: CMake Release configuration, build with warnings as errors, CTest, and CLI smoke test all passed. The run's job and every substantive step reported success. This is hosted CI evidence; no separate local run is claimed in this update. Project 18 is complete; Project 19 has not started.
 
 
-## Active project: C++ Project 20 — GlobScout
+## Completed project: C++ Project 20 — GlobScout
 
 GlobScout is a dependency-free C++20 wildcard-pattern matcher for candidate strings. It supports `*` (zero or more bytes), `?` (exactly one byte), and backslash escaping for literal `*`, `?`, or `\\`. It deliberately matches bytes rather than Unicode code points and does not traverse the filesystem. The project includes a reusable library, CLI, CMake build, tests for empty strings, wildcard boundaries, escaping, malformed trailing escapes, and repeated stars, plus sample input, summary, architecture notes, beginner-to-advanced explanation, and click-by-click run guide.
 
 ### Verification record
 
-Project 20 source, tests, documentation, and GitHub Actions workflow have been committed. Hosted CI has not yet completed, and no local build or test run is claimed. Project 20 remains active until the Release build, strict-warning compilation, CTest, and CLI smoke checks are verified. Project 21 has not started.
+Project 20 source, tests, documentation, and GitHub Actions workflow are committed. GitHub Actions GlobScout run #3 (run ID `50682025711`, code commit `89be72c076bb8102dae38f3b8c29c56671dd4e94`) completed successfully on 2026-12-20. The Release CMake configuration, warnings-as-errors build, CTest, and CLI smoke checks all passed. This is hosted CI evidence; no separate local run is claimed. Project 20 is complete; Project 21 has not started.
