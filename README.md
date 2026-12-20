@@ -23,7 +23,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 15 — TextFlow
 - [x] 16 — RadixKit
 - [x] 17 — HexCodec
-- [ ] 18 — CsvPeek (active; source, tests, documentation, and CI workflow committed; verification pending)
+- [x] 18 — CsvPeek
 - [ ] 19–1000 — Not started; continue sequentially
 
 ### Python
@@ -121,6 +121,8 @@ Work is maintained on the development/project-series branch.
 - [C++ Project 1 — PulseSearch](cpp/project%201/)
 
 
-## Active project: C++ Project 18 — CsvPeek
+## Completed project: C++ Project 18 — CsvPeek
 
-CsvPeek is a C++20 CSV stream parser with quoted-field, embedded-comma, doubled-quote, empty-field, CRLF, and final-record handling. It includes a reusable parsing API, file/stdin CLI, CMake build, sample CSV, automated test executable, summary, architecture notes, beginner-to-advanced explanation, and click-by-click run guide. A GitHub Actions workflow was added at `.github/workflows/csvpeek.yml`. The source and tests have been committed. An earlier hosted run (#1, run ID `50656368010`) completed successfully, but it predates the final test-literal correction. The current final-revision run (#4, run ID `50656422743`) is queued; no local test run is claimed. Project 18 remains active until that run completes successfully; Project 19 has not started.
+CsvPeek is a C++20 CSV stream parser with quoted-field, embedded-comma, doubled-quote, empty-field, CRLF, and final-record handling. It includes a reusable parsing API, file/stdin CLI, CMake build, sample CSV, automated test executable, summary, architecture notes, beginner-to-advanced explanation, and click-by-click run guide. A GitHub Actions workflow was added at `.github/workflows/csvpeek.yml`. The source and tests have been committed. ### Verification record
+
+GitHub Actions CsvPeek run #4 (run ID `50656422743`, commit `6ef3aeaa64d7afb2074d55b84eb8ba6fe4497c64`) completed successfully on 2026-12-20. The `build-test` job completed with conclusion `success`: CMake Release configuration, build with warnings as errors, CTest, and CLI smoke test all passed. The run's job and every substantive step reported success. This is hosted CI evidence; no separate local run is claimed in this update. Project 18 is complete; Project 19 has not started.
