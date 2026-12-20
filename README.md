@@ -9,11 +9,12 @@ A structured, practical collection of 2,000 software projects: 1,000 in C++ and 
 - [x] C++ Project 3 — LogLens: local C++20 log analyzer with severity and text filters (source, documentation, Release build with warnings-as-errors, CTest, and CLI smoke test verified)
 - [x] C++ Project 4 — TabularForge: local C++20 CSV inspection and exact-value filtering utility (source, docs, malformed-input tests, Release build, CTest, and CLI smoke checks verified)
 - [x] C++ Project 5 — CacheCraft: local C++20 in-memory key/value cache with LRU eviction, TTL expiry, mutex-protected operations, CLI, deterministic fake-clock tests, and complete documentation (Release build, CTest, and CLI smoke test verified)
-- [ ] C++ Project 6 — next in sequence (not started)
-- [ ] C++ Projects 7–1000
+- [x] C++ Project 6 — JsonScope: dependency-free C++20 JSON syntax validator (source, documentation, Release build with warnings-as-errors, CTest, and valid/invalid CLI smoke checks verified)
+- [ ] C++ Project 7 — next in sequence (not started)
+- [ ] C++ Projects 8–1000
 - [ ] Python Projects 1–1000
 
-See [C++ Project 1](cpp/project%201/), [C++ Project 2](cpp/project%202/), [C++ Project 3](cpp/project%203/), [C++ Project 4](cpp/project%204/), and [C++ Project 5](cpp/project%205/). Work is developed on the `development/project-series` branch. PulseSearch was rebuilt locally with GNU C++ 14.2.0; CTest passed 1/1 after the expanded preview and re-indexing checks, and a sample CLI search returned the expected note. A GitHub Actions Ubuntu/macOS/Windows workflow has been added; its hosted runs have not yet been observed.
+See [C++ Project 6](cpp/project%206/), [C++ Project 1](cpp/project%201/), [C++ Project 2](cpp/project%202/), [C++ Project 3](cpp/project%203/), [C++ Project 4](cpp/project%204/), and [C++ Project 5](cpp/project%205/). Work is developed on the `development/project-series` branch. PulseSearch was rebuilt locally with GNU C++ 14.2.0; CTest passed 1/1 after the expanded preview and re-indexing checks, and a sample CLI search returned the expected note. A GitHub Actions Ubuntu/macOS/Windows workflow has been added; its hosted runs have not yet been observed.
 
 ## Quality policy
 
@@ -34,3 +35,6 @@ LogLens was built locally in Release mode with GNU C++ 14.2.0 and warnings treat
 TabularForge was built locally in Release mode with GNU C++ 14.2.0 and warnings treated as errors. CTest passed 1/1 after coverage was expanded for CRLF input, quoted commas, escaped quotes, embedded newlines, malformed field counts, unterminated quotes, invalid post-quote text, quotes in unquoted fields, empty input, filtering, and serialization. CLI smoke checks reported the sample CSV's three columns and three rows, and selected the two Pune records. Hosted CI for this project has not yet been run or verified.
 
 CacheCraft was built locally in Release mode with GNU C++ 14.2.0 and warnings treated as errors. CTest passed 1/1, covering LRU eviction, updates, deletion, TTL expiration at its exact deadline using an injected clock, and invalid inputs. A CLI smoke test stored and retrieved a multi-word value and exercised capacity behavior. Hosted CI was not verified in this run.
+
+
+JsonScope was built locally in Release mode with GNU C++ 14.2.0 and strict warnings-as-errors applied to the library, CLI, and tests. CTest passed 1/1 with cases for nested values, whitespace, escaped strings and Unicode escape syntax, malformed separators, invalid number forms, trailing content, raw control characters, truncated input, and excessive nesting. CLI smoke checks accepted the sample document and rejected malformed JSON with exit code 1. Hosted CI has not been verified.
