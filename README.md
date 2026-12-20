@@ -20,13 +20,27 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 12 — WordWeaver
 - [x] 13 — LineScout
 - [x] 14 — DirAtlas
-- [x] 15 — TextFlow\n- [ ] 16 — RadixKit (active; source and documentation committed, verification pending)\n- [ ] 17–1000 — Not started; continue sequentially
+- [x] 15 — TextFlow
+- [ ] 16 — RadixKit (active; source and documentation committed, verification pending)
+- [ ] 17–1000 — Not started; continue sequentially
 
 ### Python
 
 - [ ] 1–1000 — Starts after C++ Project 1000
 
-## Active project: C++ Project 16 — RadixKit\n\nRadixKit is a C++20 signed 64-bit integer converter for bases 2 through 36. The reusable library handles zero, negative values, and INT64_MIN without signed overflow; the CLI uses strict `std::from_chars` parsing. Source, tests, CMake, sample, summary, architecture, beginner-to-advanced explanation, and click-by-click run guide are committed. A dedicated GitHub Actions workflow has been added; project verification is pending its result.\n\n## Completed project: C++ Project 15 — TextFlow\n\nTextFlow is a local-first C++20 text reflow utility for files or standard input. It normalizes whitespace, wraps output to a configurable byte width (1–100000), preserves blank-line paragraph separators, and splits overlong tokens into width-sized chunks. It includes a reusable stream API, CLI, CMake build, sample input, tests for wrapping boundaries, whitespace, long tokens, paragraph/blank-line behavior, empty input, width one, and zero-width rejection, plus summary, architecture, beginner-to-advanced explanation, and click-by-click run guide.\n\n### Verification record\n\nVerified on 2026-12-20 with GNU C++ 14.2.0 locally: Release configure/build with strict warnings succeeded; CTest passed 1/1; CLI standard-input output, invalid-width exit code 2, and missing-file exit code 2 were checked. GitHub Actions TextFlow run #3 (run ID `50642937922`, commit `fe9102c989a33c57f10f6243c02a14967eea69b6`) completed successfully. Configure, strict-warning build, CTest, CLI output, and invalid-width checks all passed. Width is measured in bytes rather than Unicode terminal display columns.\n\n## Completed project: C++ Project 14 — DirAtlas
+## Active project: C++ Project 16 — RadixKit
+
+RadixKit is a C++20 signed 64-bit integer converter for bases 2 through 36. The reusable library handles zero, negative values, and INT64_MIN without signed overflow; the CLI uses strict `std::from_chars` parsing. Source, tests, CMake, sample, summary, architecture, beginner-to-advanced explanation, and click-by-click run guide are committed. A dedicated GitHub Actions workflow has been added; project verification is pending its result.
+
+## Completed project: C++ Project 15 — TextFlow
+
+TextFlow is a local-first C++20 text reflow utility for files or standard input. It normalizes whitespace, wraps output to a configurable byte width (1–100000), preserves blank-line paragraph separators, and splits overlong tokens into width-sized chunks. It includes a reusable stream API, CLI, CMake build, sample input, tests for wrapping boundaries, whitespace, long tokens, paragraph/blank-line behavior, empty input, width one, and zero-width rejection, plus summary, architecture, beginner-to-advanced explanation, and click-by-click run guide.
+
+### Verification record
+
+Verified on 2026-12-20 with GNU C++ 14.2.0 locally: Release configure/build with strict warnings succeeded; CTest passed 1/1; CLI standard-input output, invalid-width exit code 2, and missing-file exit code 2 were checked. GitHub Actions TextFlow run #3 (run ID `50642937922`, commit `fe9102c989a33c57f10f6243c02a14967eea69b6`) completed successfully. Configure, strict-warning build, CTest, CLI output, and invalid-width checks all passed. Width is measured in bytes rather than Unicode terminal display columns.
+
+## Completed project: C++ Project 14 — DirAtlas
 
 DirAtlas is a local-first C++20 directory inventory utility. It reports regular-file and directory counts, aggregate file bytes, and extension frequencies for an immediate directory or recursive traversal. It uses `std::filesystem` and has no third-party runtime dependencies. Local verification on GNU C++ 14.2.0: Release configure/build succeeded with `-Wall -Wextra -Wpedantic -Werror`; CTest passed 1/1; sample CLI inventory and recursive CLI smoke checks ran successfully. Hosted GitHub Actions has not yet been verified.
 
