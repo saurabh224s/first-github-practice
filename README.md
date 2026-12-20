@@ -5,7 +5,7 @@ A structured, practical collection of 2,000 software projects: 1,000 in C++ and 
 ## Progress
 
 - [x] C++ Project 1 — PulseSearch: local-first C++20 document search engine (source, documentation, expanded regression tests, and local Release build verified)
-- [ ] C++ Project 2 — next in sequence (not started)
+- [ ] C++ Project 2 — TaskForge: local SQLite-backed task manager (source, documentation, and local Release/CTest/CLI checks underway; not yet marked complete)
 - [ ] C++ Projects 3–1000
 - [ ] Python Projects 1–1000
 
