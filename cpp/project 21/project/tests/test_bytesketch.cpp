@@ -15,7 +15,7 @@ int main() {
         const auto s = bytesketch::analyze(input);
         check(s.total_bytes == 12U, "counts every byte");
         check(s.printable_ascii == 11U, "counts printable ASCII");
-        check(s.whitespace_ascii == 1U, "counts ASCII whitespace");
+        check(s.whitespace_ascii == 2U, "counts ASCII whitespace");
         check(s.frequencies[static_cast<unsigned char>('l')] == 3U, "histogram");
         check(s.zero_bytes == 0U, "no null bytes");
         check(s.entropy_bits_per_byte > 0.0, "positive entropy");
