@@ -28,7 +28,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 20 — GlobScout
 - [x] 21 — ByteSketch
 - [x] 22 — SemVerKit
-- [ ] 23 — ExprCraft (active; hosted CI verification pending)
+- [x] 23 — ExprCraft
 - [ ] 24–1000 — Not started; continue sequentially
 
 ### Python
@@ -108,11 +108,15 @@ SemVerKit is a C++20 Semantic Versioning 2.0.0 parser and precedence comparator.
 
 ### Verification record
 
-SemVerKit source, tests, documentation, and CI workflow have been committed. GitHub Actions SemVerKit run #1 (run ID `50707384405`, source commit `a992bf21d0661a60e9541b66c6089cb628dbf1b2`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`; Release CMake configuration, strict-warning compilation, CTest, and all CLI smoke checks passed. Each substantive workflow step reported success. This is hosted CI evidence; no separate local run is claimed. Project 22 is complete; Project 23 (ExprCraft) is active pending CI verification.
+SemVerKit source, tests, documentation, and CI workflow have been committed. GitHub Actions SemVerKit run #1 (run ID `50707384405`, source commit `a992bf21d0661a60e9541b66c6089cb628dbf1b2`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`; Release CMake configuration, strict-warning compilation, CTest, and all CLI smoke checks passed. Each substantive workflow step reported success. This is hosted CI evidence; no separate local run is claimed. Project 22 is complete; Project 23 (ExprCraft) is now complete after successful hosted CI verification.
 
-## Active project: C++ Project 23 — ExprCraft
+## Completed project: C++ Project 23 — ExprCraft
 
-ExprCraft is a dependency-free C++20 arithmetic-expression evaluator supporting decimal numbers, unary signs, parentheses, and +, -, *, /. It uses a recursive-descent parser with conventional precedence, a reusable result/error API, CLI, CMake build, tests for precedence, parentheses, unary signs, decimals, whitespace, division by zero, malformed input, empty input, and overflow, plus sample expressions, summary, architecture, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow at `.github/workflows/exprcraft.yml`. Source, tests, and documentation have been committed. The hosted workflow has been added but its result has not yet been verified; no test pass is claimed. Project 23 remains active until CI completes successfully and any failures are resolved.
+ExprCraft is a dependency-free C++20 arithmetic-expression evaluator supporting decimal numbers, unary signs, parentheses, and +, -, *, /. It uses a recursive-descent parser with conventional precedence, a reusable result/error API, CLI, CMake build, tests for precedence, parentheses, unary signs, decimals, whitespace, division by zero, malformed input, empty input, and overflow, plus sample expressions, summary, architecture, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow at `.github/workflows/exprcraft.yml`.
+
+### Verification record
+
+GitHub Actions ExprCraft run #1 (run ID `50720731013`, commit `62d7604b4c59af86efd156d5f0743b41222448d9`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`; Release CMake configuration, strict-warning compilation, CTest, and CLI smoke checks all passed. Each substantive workflow step reported success. This is hosted CI evidence; no separate local run is claimed. Project 23 is complete.
 
 ## Project layout
 
