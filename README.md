@@ -32,7 +32,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 24 — RangeForge (complete; GitHub Actions run #1 succeeded on 2026-12-21)
 - [x] 25 — StreamStats (complete; local and GitHub Actions verification passed 2026-12-21; run #50751081342)
 - [x] 26 — PathWeave (complete; corrected NUL-character check; GitHub Actions run #3 succeeded on 2026-12-21; run `50768728064`)
-- [ ] 27 — DelimCheck (active; local CMake/CTest verified 1/1 on 2026-12-21; GitHub Actions pending)
+- [x] 27 — DelimCheck (complete; local CTest 1/1 and GitHub Actions run #1 succeeded on 2026-12-21; run `50780086468`)
 - [ ] 28–1000 — Not started; continue sequentially
 
 ### Python
@@ -159,6 +159,7 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
+- [C++ Project 27 — DelimCheck](cpp/project%2027/)
 - [C++ Project 26 — PathWeave](cpp/project%2026/)
 - [C++ Project 25 — StreamStats](cpp/project%2025/)
 - [C++ Project 24 — RangeForge](cpp/project%2024/)
@@ -214,7 +215,7 @@ ByteSketch is a dependency-free C++20 command-line utility that analyzes files o
 GitHub Actions ByteSketch run #3 (run ID `50693961668`, commit `16990ecab83ba96026e240e362311baf502827ec`) completed successfully on 2026-12-20. The `build-test` job conclusion was `success`; Release CMake configuration, warnings-as-errors build, CTest, and CLI smoke tests all completed successfully. This is hosted CI evidence; no separate local execution is claimed. Projects 21 (ByteSketch), 22 (SemVerKit), 23 (ExprCraft), 24 (RangeForge), 25 (StreamStats), and 26 (PathWeave) are complete. Project 27 has not started.
 
 
-## Active project: C++ Project 27 — DelimCheck
+## Completed project: C++ Project 27 — DelimCheck
 
 DelimCheck is a dependency-free C++20 delimiter validator for parentheses, square brackets, and braces. It ignores delimiters inside single- and double-quoted strings, honors backslash escapes inside strings, and ignores the remainder after a // comment marker. It reports the first structural error with a zero-based byte offset. It is a lightweight lexical checker, not a full programming-language parser.
 
@@ -222,4 +223,4 @@ The project includes a reusable validation API with structured diagnostics, a fi
 
 ### Verification record
 
-Built locally in Release mode with the available C++ compiler and strict GNU/Clang warnings configured; CTest passed 1/1 on 2026-12-21. The tests cover nested delimiters, quoted content, line comments, empty input, unexpected closers, mismatches, unclosed openers, and unterminated strings. Hosted GitHub Actions verification has been triggered by the project commits and is pending; Project 27 must remain active until that result is inspected.
+Built locally in Release mode with the available C++ compiler and strict GNU/Clang warnings configured; CTest passed 1/1 on 2026-12-21. GitHub Actions DelimCheck run #1 (run ID `50780086468`, source commit `f9d756afe0a34b5f3a93de125b69e165ae7a352b`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`; checkout, CMake configuration, compilation, CTest, and CLI smoke checks all reported success. This is hosted CI evidence; local CTest was also run independently. Project 27 is complete; Project 28 has not started.
