@@ -1,6 +1,8 @@
-name: StreamStats
+name: StreamStats CI
 on:
   push:
+    branches:
+      - development/project-series
     paths:
       - 'cpp/project 25/**'
       - '.github/workflows/streamstats.yml'
@@ -17,7 +19,9 @@ jobs:
       - name: Test
         run: ctest --test-dir build --output-on-failure
       - name: CLI sample check
-        run: test "$(./build/streamstats "cpp/project 25/project/sample/numbers.txt" | grep '^mean:')" = 'mean: 5.000000'
+        run: |
+          ./build/streamstats "cpp/project 25/project/sample/numbers.txt" > /tmp/streamstats-output.txt
+          grep -Fx 'mean: 5.000000' /tmp/streamstats-output.txt
       - name: CLI invalid-input check
         run: |
           printf '1\ninvalid\n' | ./build/streamstats > /tmp/out.txt 2>/tmp/err.txt && exit 1
