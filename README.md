@@ -27,7 +27,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 19 — CidrCalc
 - [x] 20 — GlobScout
 - [x] 21 — ByteSketch
-- [ ] 22 — SemVerKit (active; CI verification pending)
+- [x] 22 — SemVerKit
 - [ ] 23–1000 — Not started; continue sequentially
 
 ### Python
@@ -101,13 +101,13 @@ Project 12 includes:
 
 Built locally with GNU C++ 14.2.0 in Release mode using CMake. Compilation succeeded with -Wall -Wextra -Wpedantic -Werror; CTest passed 1/1. The sample file produced alphabetically ordered counts (including tools = 3 and practical = 2). A standard-input smoke test for Hello hello world produced hello 2 and world 1. The corrected CLI and test files were fetched back from the target branch and checked for proper newline/tab escaping. Hosted GitHub Actions status for Project 12 has not been verified.
 
-## Active project: C++ Project 22 — SemVerKit
+## Completed project: C++ Project 22 — SemVerKit
 
 SemVerKit is a C++20 Semantic Versioning 2.0.0 parser and precedence comparator. It validates numeric core components, prerelease identifiers, and build metadata; rejects leading-zero numeric components and malformed identifiers; compares prerelease numeric identifiers without integer overflow; and ignores build metadata for precedence. It includes a reusable library, CLI, CMake build, parser and ordering tests, sample versions, summary, architecture notes, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow at `.github/workflows/semverkit.yml`.
 
 ### Verification record
 
-SemVerKit source, tests, documentation, and CI workflow have been committed. GitHub Actions run #1 (run ID `50707384405`) was queued when last checked on 2026-12-21. No build or test result is claimed yet. Project 22 remains active until the workflow completes successfully and any failures are resolved.
+SemVerKit source, tests, documentation, and CI workflow have been committed. GitHub Actions SemVerKit run #1 (run ID `50707384405`, source commit `a992bf21d0661a60e9541b66c6089cb628dbf1b2`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`; Release CMake configuration, strict-warning compilation, CTest, and all CLI smoke checks passed. Each substantive workflow step reported success. This is hosted CI evidence; no separate local run is claimed. Project 22 is complete; Project 23 has not started.
 
 ## Project layout
 
