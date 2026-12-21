@@ -1,0 +1,23 @@
+name: RunPack
+on:
+  push:
+    paths:
+      - 'cpp/project 30/**'
+      - '.github/workflows/runpack.yml'
+  pull_request:
+    paths:
+      - 'cpp/project 30/**'
+      - '.github/workflows/runpack.yml'
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S 'cpp/project 30' -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build build --parallel
+      - name: Test
+        run: ctest --test-dir build --output-on-failure
+      - name: CLI round trip
+        run: printf 'aaabcc' | ./build/runpack_cli encode - > packed.bin && ./build/runpack_cli decode packed.bin > decoded.txt && printf 'aaabcc' | cmp - decoded.txt

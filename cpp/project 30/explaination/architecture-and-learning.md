@@ -1,0 +1,3 @@
+# Architecture and beginner-to-advanced explanation
+The library accepts std::span<const std::uint8_t> so callers can pass contiguous byte ranges without transferring ownership. Encoding walks the input, counts adjacent equal bytes, and emits count/value pairs. The one-byte count caps each run at 255; a longer run starts another pair. Decoding reads pairs, rejects an odd encoded length and zero counts, and expands each pair.
+The encoder is O(n) time. Worst-case encoded size is 2n for input with no adjacent repeats. Decoding takes time proportional to encoded length plus expanded output. The CLI reads in binary mode so zero and high-bit bytes are preserved. This version buffers complete input; a future streaming API could bound memory.
