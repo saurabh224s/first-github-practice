@@ -1,0 +1,27 @@
+name: FileStamp
+on:
+  push:
+    paths:
+      - 'cpp/project 29/**'
+      - '.github/workflows/filestamp.yml'
+  pull_request:
+    paths:
+      - 'cpp/project 29/**'
+      - '.github/workflows/filestamp.yml'
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S 'cpp/project 29' -B 'cpp/project 29/build' -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build 'cpp/project 29/build' --parallel
+      - name: Test
+        run: ctest --test-dir 'cpp/project 29/build' --output-on-failure
+      - name: CLI smoke test
+        run: |
+          output=$(printf hello | 'cpp/project 29/build/filestamp' -)
+          echo "$output"
+          echo "$output" | grep -q 'a430d84680aabd0b'
+          echo "$output" | grep -q '5 bytes'

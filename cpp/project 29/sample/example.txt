@@ -1,0 +1,2 @@
+FileStamp computes a streaming, non-cryptographic fingerprint.
+It also reports the number of bytes processed.
