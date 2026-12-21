@@ -101,6 +101,14 @@ Project 12 includes:
 
 Built locally with GNU C++ 14.2.0 in Release mode using CMake. Compilation succeeded with -Wall -Wextra -Wpedantic -Werror; CTest passed 1/1. The sample file produced alphabetically ordered counts (including tools = 3 and practical = 2). A standard-input smoke test for Hello hello world produced hello 2 and world 1. The corrected CLI and test files were fetched back from the target branch and checked for proper newline/tab escaping. Hosted GitHub Actions status for Project 12 has not been verified.
 
+## Active project: C++ Project 22 — SemVerKit
+
+SemVerKit is a C++20 Semantic Versioning 2.0.0 parser and precedence comparator. It validates numeric core components, prerelease identifiers, and build metadata; rejects leading-zero numeric components and malformed identifiers; compares prerelease numeric identifiers without integer overflow; and ignores build metadata for precedence. It includes a reusable library, CLI, CMake build, parser and ordering tests, sample versions, summary, architecture notes, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow at `.github/workflows/semverkit.yml`.
+
+### Verification record
+
+SemVerKit source, tests, documentation, and CI workflow have been committed. GitHub Actions run #1 (run ID `50707384405`) was queued when last checked on 2026-12-21. No build or test result is claimed yet. Project 22 remains active until the workflow completes successfully and any failures are resolved.
+
 ## Project layout
 
 Each numbered project uses:
@@ -118,6 +126,7 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
+- [C++ Project 22 — SemVerKit](cpp/project%2022/)
 - [C++ Project 22 — SemVerKit](cpp/project%2022/)
 - [C++ Project 21 — ByteSketch](cpp/project%2021/)
 - [C++ Project 20 — GlobScout](cpp/project%2020/)
@@ -166,4 +175,4 @@ ByteSketch is a dependency-free C++20 command-line utility that analyzes files o
 
 ### Verification record
 
-GitHub Actions ByteSketch run #3 (run ID `50693961668`, commit `16990ecab83ba96026e240e362311baf502827ec`) completed successfully on 2026-12-20. The `build-test` job conclusion was `success`; Release CMake configuration, warnings-as-errors build, CTest, and CLI smoke tests all completed successfully. This is hosted CI evidence; no separate local execution is claimed. Project 21 is complete; Project 22 has not started.
+GitHub Actions ByteSketch run #3 (run ID `50693961668`, commit `16990ecab83ba96026e240e362311baf502827ec`) completed successfully on 2026-12-20. The `build-test` job conclusion was `success`; Release CMake configuration, warnings-as-errors build, CTest, and CLI smoke tests all completed successfully. This is hosted CI evidence; no separate local execution is claimed. Project 21 is complete; Project 22 (SemVerKit) is active and its verification is pending.
