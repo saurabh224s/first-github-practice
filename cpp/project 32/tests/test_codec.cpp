@@ -19,6 +19,9 @@ int main() {
     check(!uricodec::decode_component("%A", out, error), "short escape rejected");
     check(!uricodec::decode_component("%G0", out, error), "bad hex rejected");
     check(!uricodec::decode_component("%0g", out, error), "bad lowercase hex rejected");
+    out = "keep-this-value";
+    check(!uricodec::decode_component("prefix%Q0", out, error) && out == "keep-this-value", "failed decode leaves output unchanged");
+    check(!error.empty(), "failed decode reports an error");
     check(uricodec::decode_component("plain", out, error) && out == "plain", "plain text round trip");
     if (failures) return 1;
     std::cout << "12 checks passed\n";
