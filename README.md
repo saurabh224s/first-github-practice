@@ -30,7 +30,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 22 — SemVerKit
 - [x] 23 — ExprCraft
 - [x] 24 — RangeForge (complete; GitHub Actions run #1 succeeded on 2026-12-21)
-- [ ] 25–1000 — Not started; continue sequentially
+- [ ] 25 — StreamStats (active; local build, CTest, and CLI checks verified; hosted CI pending)
+- [ ] 26–1000 — Not started; continue sequentially
 
 ### Python
 
@@ -125,7 +126,15 @@ RangeForge is a dependency-free C++20 utility that parses comma-separated unsign
 
 ### Verification record
 
-GitHub Actions RangeForge run #1 (run ID `50735235773`, source commit `d6d3a45a4cfd38024bb4b6b638b923810f0c5d5a`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`; CMake configuration, compilation, CTest, and CLI smoke test all reported success. This is hosted CI evidence; no separate local execution is claimed. Project 24 is complete; Project 25 has not started.
+GitHub Actions RangeForge run #1 (run ID `50735235773`, source commit `d6d3a45a4cfd38024bb4b6b638b923810f0c5d5a`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`; CMake configuration, compilation, CTest, and CLI smoke test all reported success. This is hosted CI evidence; no separate local execution is claimed. Project 24 is complete. Project 25 (StreamStats) is active; its local Release build, CTest, sample-file CLI check, stdin check, and invalid-input check passed on 2026-12-21. Hosted CI is pending.
+
+## Active project: C++ Project 25 — StreamStats
+
+StreamStats is a dependency-free C++20 streaming statistics tool. It reads one finite number per non-empty line from a file or standard input and reports count, mean, minimum, maximum, population variance, and sample variance using Welford's online algorithm. It includes a reusable library, CLI, CMake build, tests, sample input, summary, architecture notes, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow at .github/workflows/streamstats.yml.
+
+### Verification record
+
+On 2026-12-21, built locally with GNU C++ 14.2.0 using a Release CMake configuration and strict warnings-as-errors. CTest passed 1/1. CLI checks passed for the sample file, standard input, and rejection of an invalid second line with a line-numbered diagnostic. Hosted GitHub Actions has been added but its run is pending. Project 25 remains active until hosted verification is inspected and the final README status is updated.
 
 ## Project layout
 
@@ -144,6 +153,7 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
+- [C++ Project 25 — StreamStats](cpp/project%2025/)
 - [C++ Project 24 — RangeForge](cpp/project%2024/)
 - [C++ Project 23 — ExprCraft](cpp/project%2023/)
 - [C++ Project 22 — SemVerKit](cpp/project%2022/)

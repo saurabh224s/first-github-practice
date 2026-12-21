@@ -1,0 +1,24 @@
+name: StreamStats
+on:
+  push:
+    paths:
+      - 'cpp/project 25/**'
+      - '.github/workflows/streamstats.yml'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S "cpp/project 25/project" -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build build --parallel
+      - name: Test
+        run: ctest --test-dir build --output-on-failure
+      - name: CLI sample check
+        run: test "$(./build/streamstats "cpp/project 25/project/sample/numbers.txt" | grep '^mean:')" = 'mean: 5.000000'
+      - name: CLI invalid-input check
+        run: |
+          printf '1\ninvalid\n' | ./build/streamstats > /tmp/out.txt 2>/tmp/err.txt && exit 1
+          grep -q 'line 2: invalid finite number' /tmp/err.txt
