@@ -108,7 +108,7 @@ SemVerKit is a C++20 Semantic Versioning 2.0.0 parser and precedence comparator.
 
 ### Verification record
 
-SemVerKit source, tests, documentation, and CI workflow have been committed. GitHub Actions SemVerKit run #1 (run ID `50707384405`, source commit `a992bf21d0661a60e9541b66c6089cb628dbf1b2`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`; Release CMake configuration, strict-warning compilation, CTest, and all CLI smoke checks passed. Each substantive workflow step reported success. This is hosted CI evidence; no separate local run is claimed. Project 22 is complete; Project 23 has not started.
+SemVerKit source, tests, documentation, and CI workflow have been committed. GitHub Actions SemVerKit run #1 (run ID `50707384405`, source commit `a992bf21d0661a60e9541b66c6089cb628dbf1b2`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`; Release CMake configuration, strict-warning compilation, CTest, and all CLI smoke checks passed. Each substantive workflow step reported success. This is hosted CI evidence; no separate local run is claimed. Project 22 is complete; Project 23 (ExprCraft) is active pending CI verification.
 
 ## Active project: C++ Project 23 — ExprCraft
 
@@ -132,7 +132,6 @@ Work is maintained on the development/project-series branch.
 ## Project links
 
 - [C++ Project 23 — ExprCraft](cpp/project%2023/)
-- [C++ Project 22 — SemVerKit](cpp/project%2022/)
 - [C++ Project 22 — SemVerKit](cpp/project%2022/)
 - [C++ Project 21 — ByteSketch](cpp/project%2021/)
 - [C++ Project 20 — GlobScout](cpp/project%2020/)
