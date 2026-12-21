@@ -1,0 +1,25 @@
+name: ExprCraft
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - 'cpp/project 23/**'
+      - '.github/workflows/exprcraft.yml'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S "cpp/project 23/project" -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build --parallel
+      - name: Run tests
+        run: ctest --test-dir build --output-on-failure
+      - name: CLI smoke checks
+        run: |
+          test "$(./build/exprcraft-cli "2 + 3 * 4")" = "14"
+          test "$(./build/exprcraft-cli "(2 + 3) * 4")" = "20"
+          if ./build/exprcraft-cli "1 / 0"; then exit 1; else test "$?" -eq 2; fi
