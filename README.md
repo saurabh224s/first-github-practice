@@ -31,7 +31,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 23 — ExprCraft
 - [x] 24 — RangeForge (complete; GitHub Actions run #1 succeeded on 2026-12-21)
 - [x] 25 — StreamStats (complete; local and GitHub Actions verification passed 2026-12-21; run #50751081342)
-- [ ] 26 — PathWeave (active; implementation and documentation committed; first hosted CI run failed during strict-warning compilation because the NUL check used a multi-character literal; corrected in commit `571da918a1b774a9cf56e275577fe0fc782b007f`; verification of the corrected revision is pending)
+- [x] 26 — PathWeave (complete; corrected NUL-character check; GitHub Actions run #3 succeeded on 2026-12-21; run `50768728064`)
 - [ ] 27–1000 — Not started; continue sequentially
 
 ### Python
@@ -127,7 +127,7 @@ RangeForge is a dependency-free C++20 utility that parses comma-separated unsign
 
 ### Verification record
 
-GitHub Actions RangeForge run #1 (run ID `50735235773`, source commit `d6d3a45a4cfd38024bb4b6b638b923810f0c5d5a`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`; CMake configuration, compilation, CTest, and CLI smoke test all reported success. This is hosted CI evidence; no separate local execution is claimed. Project 24 is complete. Project 25 (StreamStats) is active; its local Release build, CTest, sample-file CLI check, stdin check, and invalid-input check passed on 2026-12-21. Hosted CI is pending.
+GitHub Actions RangeForge run #1 (run ID `50735235773`, source commit `d6d3a45a4cfd38024bb4b6b638b923810f0c5d5a`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`; CMake configuration, compilation, CTest, and CLI smoke test all reported success. This is hosted CI evidence; no separate local execution is claimed. Project 24 is complete. Project 25 (StreamStats) is complete; its local and hosted CI verification is recorded below.
 
 ## Completed project: C++ Project 25 — StreamStats
 
@@ -137,9 +137,9 @@ StreamStats is a dependency-free C++20 streaming statistics tool. It reads one f
 
 On 2026-12-21, built locally with GNU C++ 14.2.0 using a Release CMake configuration and strict warnings-as-errors. CTest passed 1/1. CLI checks passed for the sample file, standard input, and rejection of an invalid second line with a line-numbered diagnostic. GitHub Actions StreamStats CI run #1 (run ID 50751081342, corrected workflow commit 8fcd5d6df3e621c237b8379563aabfab982c0e2b) completed successfully on 2026-12-21. Configure, build, CTest, sample CLI, and invalid-input CLI steps all reported success. The initial workflow definition failed before creating a job; the workflow was corrected and the subsequent run passed. Project 25 is complete.
 
-## Active project: C++ Project 26 — PathWeave
+## Completed project: C++ Project 26 — PathWeave
 
-PathWeave is a dependency-free C++20 lexical normalizer for portable relative paths. It collapses repeated separators and \. components, resolves parent components, and rejects absolute paths, drive prefixes, NUL bytes, and root escapes. It includes a reusable library, CLI, CMake build, regression tests, sample input, summary, architecture, beginner-to-advanced guide, click-by-click run guide, and GitHub Actions workflow at `.github/workflows/pathweave.yml`. The repository's first hosted GitHub Actions run (#1, run ID `50760080088`, source commit `fe0e4524fbc693b93c73f6ad173217bbc99c3828`) failed at compilation: `input.find('\\\\0')` was interpreted as a multi-character constant and warnings-as-errors stopped the build. The NUL check was corrected to use the single-character literal `\\0` in commit `571da918a1b774a9cf56e275577fe0fc782b007f`. The existing regression test already includes an embedded-NUL input. The corrected revision's hosted build/test result is pending. Project 27 has not started.
+PathWeave is a dependency-free C++20 lexical normalizer for portable relative paths. It collapses repeated separators and \. components, resolves parent components, and rejects absolute paths, drive prefixes, NUL bytes, and root escapes. It includes a reusable library, CLI, CMake build, regression tests, sample input, summary, architecture, beginner-to-advanced guide, click-by-click run guide, and GitHub Actions workflow at `.github/workflows/pathweave.yml`. The first hosted GitHub Actions run (#1, run ID `50760080088`, source commit `fe0e4524fbc693b93c73f6ad173217bbc99c3828`) correctly caught a multi-character literal in the NUL check under warnings-as-errors. The source was fixed to use the single-character `\\0` literal in commit `571da918a1b774a9cf56e275577fe0fc782b007f`; the existing regression suite includes an embedded-NUL case. The corrected source passed GitHub Actions run #3 (run ID `50768728064`, commit `571da918a1b774a9cf56e275577fe0fc782b007f`) on 2026-12-21: Release CMake configure, strict-warning compilation, CTest, CLI normalization, and CLI root-escape rejection all succeeded. I also rebuilt the fetched corrected source and tests locally with GNU C++ 14.2.0; CTest passed 1/1 and both CLI smoke checks passed. Project 26 is complete; Project 27 has not started.
 
 ## Project layout
 
@@ -210,4 +210,4 @@ ByteSketch is a dependency-free C++20 command-line utility that analyzes files o
 
 ### Verification record
 
-GitHub Actions ByteSketch run #3 (run ID `50693961668`, commit `16990ecab83ba96026e240e362311baf502827ec`) completed successfully on 2026-12-20. The `build-test` job conclusion was `success`; Release CMake configuration, warnings-as-errors build, CTest, and CLI smoke tests all completed successfully. This is hosted CI evidence; no separate local execution is claimed. Projects 21 (ByteSketch), 22 (SemVerKit), 23 (ExprCraft), 24 (RangeForge), and 25 (StreamStats) are complete. Project 26 (PathWeave) is active.
+GitHub Actions ByteSketch run #3 (run ID `50693961668`, commit `16990ecab83ba96026e240e362311baf502827ec`) completed successfully on 2026-12-20. The `build-test` job conclusion was `success`; Release CMake configuration, warnings-as-errors build, CTest, and CLI smoke tests all completed successfully. This is hosted CI evidence; no separate local execution is claimed. Projects 21 (ByteSketch), 22 (SemVerKit), 23 (ExprCraft), 24 (RangeForge), 25 (StreamStats), and 26 (PathWeave) are complete. Project 27 has not started.
