@@ -33,7 +33,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 25 — StreamStats (complete; local and GitHub Actions verification passed 2026-12-21; run #50751081342)
 - [x] 26 — PathWeave (complete; corrected NUL-character check; GitHub Actions run #3 succeeded on 2026-12-21; run `50768728064`)
 - [x] 27 — DelimCheck (complete; local CTest 1/1 and GitHub Actions run #1 succeeded on 2026-12-21; run `50780086468`)
-- [ ] 28–1000 — Not started; continue sequentially
+- [ ] 28 — ArgCraft (active; initial parser, CLI, tests, CMake, workflow, and starter guide committed; verification pending)
+- [ ] 29–1000 — Not started; continue sequentially
 
 ### Python
 
