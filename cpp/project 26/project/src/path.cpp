@@ -10,7 +10,7 @@ bool is_separator(char ch) noexcept { return ch == '/' || ch == '\\'; }
 }
 
 NormalizeResult normalize_relative_path(std::string_view input) {
-    if (input.find('\\0') != std::string_view::npos) {
+    if (input.find('\0') != std::string_view::npos) {
         return {false, {}, "path contains a NUL byte"};
     }
     if (!input.empty() && is_separator(input.front())) {
