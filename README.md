@@ -31,7 +31,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 23 — ExprCraft
 - [x] 24 — RangeForge (complete; GitHub Actions run #1 succeeded on 2026-12-21)
 - [x] 25 — StreamStats (complete; local and GitHub Actions verification passed 2026-12-21; run #50751081342)
-- [ ] 26–1000 — Not started; continue sequentially
+- [ ] 26 — PathWeave (active; implementation and documentation committed; hosted CI verification pending)
+- [ ] 27–1000 — Not started; continue sequentially
 
 ### Python
 
@@ -136,6 +137,10 @@ StreamStats is a dependency-free C++20 streaming statistics tool. It reads one f
 
 On 2026-12-21, built locally with GNU C++ 14.2.0 using a Release CMake configuration and strict warnings-as-errors. CTest passed 1/1. CLI checks passed for the sample file, standard input, and rejection of an invalid second line with a line-numbered diagnostic. GitHub Actions StreamStats CI run #1 (run ID 50751081342, corrected workflow commit 8fcd5d6df3e621c237b8379563aabfab982c0e2b) completed successfully on 2026-12-21. Configure, build, CTest, sample CLI, and invalid-input CLI steps all reported success. The initial workflow definition failed before creating a job; the workflow was corrected and the subsequent run passed. Project 25 is complete.
 
+## Active project: C++ Project 26 — PathWeave
+
+PathWeave is a dependency-free C++20 lexical normalizer for portable relative paths. It collapses repeated separators and \. components, resolves parent components, and rejects absolute paths, drive prefixes, NUL bytes, and root escapes. It includes a reusable library, CLI, CMake build, regression tests, sample input, summary, architecture, beginner-to-advanced guide, click-by-click run guide, and GitHub Actions workflow at `.github/workflows/pathweave.yml`. The local GNU C++ 14.2.0 Release build, CTest, CLI normalization check, and root-escape rejection check passed on 2026-12-21. Hosted GitHub Actions verification is pending; Project 27 has not started.
+
 ## Project layout
 
 Each numbered project uses:
@@ -153,6 +158,7 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
+- [C++ Project 26 — PathWeave](cpp/project%2026/)
 - [C++ Project 25 — StreamStats](cpp/project%2025/)
 - [C++ Project 24 — RangeForge](cpp/project%2024/)
 - [C++ Project 23 — ExprCraft](cpp/project%2023/)
@@ -204,4 +210,4 @@ ByteSketch is a dependency-free C++20 command-line utility that analyzes files o
 
 ### Verification record
 
-GitHub Actions ByteSketch run #3 (run ID `50693961668`, commit `16990ecab83ba96026e240e362311baf502827ec`) completed successfully on 2026-12-20. The `build-test` job conclusion was `success`; Release CMake configuration, warnings-as-errors build, CTest, and CLI smoke tests all completed successfully. This is hosted CI evidence; no separate local execution is claimed. Projects 21 (ByteSketch), 22 (SemVerKit), 23 (ExprCraft), and 24 (RangeForge) are complete. Project 25 is next.
+GitHub Actions ByteSketch run #3 (run ID `50693961668`, commit `16990ecab83ba96026e240e362311baf502827ec`) completed successfully on 2026-12-20. The `build-test` job conclusion was `success`; Release CMake configuration, warnings-as-errors build, CTest, and CLI smoke tests all completed successfully. This is hosted CI evidence; no separate local execution is claimed. Projects 21 (ByteSketch), 22 (SemVerKit), 23 (ExprCraft), 24 (RangeForge), and 25 (StreamStats) are complete. Project 26 (PathWeave) is active.
