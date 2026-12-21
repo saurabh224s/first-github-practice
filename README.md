@@ -36,7 +36,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 28 — ArgCraft (complete; 15 Release-safe parser regression scenarios; local GNU C++ 14.2.0 CTest 1/1 and CLI checks passed; GitHub Actions run #2 succeeded on 2026-12-21; run `50809369782`)
 - [x] 29 — FileStamp (complete; local Release build and CTest 1/1 passed; GitHub Actions run #1 `50820914095` succeeded on 2026-12-21)
 - [x] 30 — RunPack (complete; local Release CTest 1/1 and byte-for-byte CLI round trip passed; GitHub Actions run #1 `50845691043` succeeded on 2026-12-21)
-- [ ] 31–1000 — Not started; continue sequentially
+- [ ] 31 — Base64Kit (active; C++20 library, CLI, regression tests, documentation, and CI workflow committed; local Release build and CTest verified; hosted CI pending)\n- [ ] 32–1000 — Not started; continue sequentially
 
 ### Python
 
@@ -256,3 +256,14 @@ RunPack is a C++20 binary-safe run-length encoding (RLE) utility. It encodes arb
 Built locally with GNU C++ 14.2.0 in Release mode with strict warnings-as-errors; CTest passed 1/1. A CLI encode/decode round trip for `aaabcc` was checked byte-for-byte. Tests cover empty input, repeated bytes, binary values (including zero and 255), 256-byte run splitting, and malformed odd-length/zero-count streams. GitHub Actions RunPack run #1 (run ID `50845691043`, source commit `099db03470971388f02d8fa7a01390a8d1436ef0`) completed successfully on 2026-12-21. The `build-test` job conclusion was `success`; checkout, CMake configuration, build, CTest, CLI round trip, and job completion all reported success. Project 30 is complete; Project 31 has not started.
 
 - [C++ Project 30 — RunPack](cpp/project%2030/)
+
+
+## Active project: C++ Project 31 — Base64Kit
+
+Base64Kit is a dependency-free C++20 RFC 4648 Base64 encoder and decoder for binary data from files or standard input. It includes a reusable library, CLI, CMake build, known-vector and binary round-trip tests, malformed-input and canonical-padding checks, sample data, summary, architecture, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow at `.github/workflows/base64kit.yml`. The decoder rejects whitespace, URL-safe symbols, invalid padding, and non-zero unused pad bits. Base64 is encoding, not encryption.
+
+### Verification record
+
+Built locally with GNU C++ 14.2.0 in Release mode using `-Wall -Wextra -Wpedantic -Werror`. CTest passed 1/1 after fixing a decoder validation defect found by the RFC test vectors; the CLI encoded `hello` to `aGVsbG8=` and decoded that value back to `hello`. Regression tests cover RFC vectors, empty input, one/two/three-byte groups, binary NUL/high-bit bytes, malformed lengths, invalid characters, invalid padding, and canonical pad bits. GitHub Actions hosted verification is pending. Project 31 remains active; Project 32 has not started.
+
+- [C++ Project 31 — Base64Kit](cpp/project%2031/)

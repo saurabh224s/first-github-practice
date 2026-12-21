@@ -1,0 +1,23 @@
+name: Base64Kit
+on:
+  push:
+    paths:
+      - 'cpp/project 31/**'
+      - '.github/workflows/base64kit.yml'
+  pull_request:
+    paths:
+      - 'cpp/project 31/**'
+      - '.github/workflows/base64kit.yml'
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S 'cpp/project 31' -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build --parallel
+      - name: Run regression tests
+        run: ctest --test-dir build --output-on-failure
+      - name: CLI encode/decode round trip
+        run: printf 'hello' | ./build/base64kit_cli encode - > encoded.txt && ./build/base64kit_cli decode encoded.txt > decoded.bin && printf 'hello' | cmp - decoded.bin
