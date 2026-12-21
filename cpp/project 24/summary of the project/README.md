@@ -1,0 +1,3 @@
+# RangeForge — Project Summary
+RangeForge is a dependency-free C++20 command-line utility and reusable library that parses comma-separated unsigned 64-bit integers and inclusive ranges, sorts them, and merges overlapping or adjacent intervals. Example: `9-12, 1-3, 3-5, 20, 18-19` becomes `1-5, 9-12, 18-20`.
+It rejects empty items, malformed numbers, overflow, multiple separators, and reversed ranges. It uses only the C++ standard library. Input is one expression supplied as a command-line argument or one line on standard input. Values are unsigned decimal integers; negative values and open-ended ranges are intentionally unsupported.
