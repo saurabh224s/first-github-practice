@@ -264,6 +264,6 @@ Base64Kit is a dependency-free C++20 RFC 4648 Base64 encoder and decoder for bin
 
 ### Verification record
 
-Built locally with GNU C++ 14.2.0 in Release mode using `-Wall -Wextra -Wpedantic -Werror`. CTest passed 1/1 after fixing a decoder validation defect found by the RFC test vectors; the CLI encoded `hello` to `aGVsbG8=` and decoded that value back to `hello`. Regression tests cover RFC vectors, empty input, one/two/three-byte groups, binary NUL/high-bit bytes, malformed lengths, invalid characters, invalid padding, and canonical pad bits. GitHub Actions hosted verification is pending. Project 31 remains active; Project 32 has not started.
+Built locally with GNU C++ 14.2.0 in Release mode using `-Wall -Wextra -Wpedantic -Werror`. CTest passed 1/1 after fixing a decoder validation defect found by the RFC test vectors; the CLI encoded `hello` to `aGVsbG8=` and decoded that value back to `hello`. Regression tests cover RFC vectors, empty input, one/two/three-byte groups, binary NUL/high-bit bytes, malformed lengths, invalid characters, invalid padding, and canonical pad bits. GitHub Actions workflow has been added; the first push created the workflow registration after the event, so a follow-up test-only commit is being used to trigger it. Project 31 remains active; Project 32 has not started.
 
 - [C++ Project 31 — Base64Kit](cpp/project%2031/)
