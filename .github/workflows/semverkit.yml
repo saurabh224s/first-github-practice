@@ -1,0 +1,25 @@
+name: SemVerKit
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - 'cpp/project 22/**'
+      - '.github/workflows/semverkit.yml'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S "cpp/project 22/project" -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build --parallel
+      - name: Run tests
+        run: ctest --test-dir build --output-on-failure
+      - name: CLI smoke checks
+        run: |
+          test "$(./build/semverkit-cli 1.2.3-alpha 1.2.3)" = "less"
+          test "$(./build/semverkit-cli 1.2.3+first 1.2.3+second)" = "equal"
+          if ./build/semverkit-cli 01.2.3 1.2.3; then exit 1; else test "$?" -eq 2; fi
