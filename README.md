@@ -27,7 +27,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 19 — CidrCalc
 - [x] 20 — GlobScout
 - [x] 21 — ByteSketch
-- [ ] 22–1000 — Not started; continue sequentially
+- [ ] 22 — SemVerKit (active; CI verification pending)
+- [ ] 23–1000 — Not started; continue sequentially
 
 ### Python
 
@@ -117,6 +118,7 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
+- [C++ Project 22 — SemVerKit](cpp/project%2022/)
 - [C++ Project 21 — ByteSketch](cpp/project%2021/)
 - [C++ Project 20 — GlobScout](cpp/project%2020/)
 - [C++ Project 19 — CidrCalc](cpp/project%2019/)
