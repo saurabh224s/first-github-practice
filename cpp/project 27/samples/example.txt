@@ -1,0 +1,1 @@
+{"items": [1, {"label": "ignore ) and ] inside text"}], "ok": true} // trailing comment
