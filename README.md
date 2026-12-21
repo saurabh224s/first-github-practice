@@ -31,7 +31,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 23 — ExprCraft
 - [x] 24 — RangeForge (complete; GitHub Actions run #1 succeeded on 2026-12-21)
 - [x] 25 — StreamStats (complete; local and GitHub Actions verification passed 2026-12-21; run #50751081342)
-- [ ] 26 — PathWeave (active; implementation and documentation committed; hosted CI verification pending)
+- [ ] 26 — PathWeave (active; implementation and documentation committed; first hosted CI run failed during strict-warning compilation because the NUL check used a multi-character literal; corrected in commit `571da918a1b774a9cf56e275577fe0fc782b007f`; verification of the corrected revision is pending)
 - [ ] 27–1000 — Not started; continue sequentially
 
 ### Python
@@ -139,7 +139,7 @@ On 2026-12-21, built locally with GNU C++ 14.2.0 using a Release CMake configura
 
 ## Active project: C++ Project 26 — PathWeave
 
-PathWeave is a dependency-free C++20 lexical normalizer for portable relative paths. It collapses repeated separators and \. components, resolves parent components, and rejects absolute paths, drive prefixes, NUL bytes, and root escapes. It includes a reusable library, CLI, CMake build, regression tests, sample input, summary, architecture, beginner-to-advanced guide, click-by-click run guide, and GitHub Actions workflow at `.github/workflows/pathweave.yml`. The local GNU C++ 14.2.0 Release build, CTest, CLI normalization check, and root-escape rejection check passed on 2026-12-21. Hosted GitHub Actions verification is pending; Project 27 has not started.
+PathWeave is a dependency-free C++20 lexical normalizer for portable relative paths. It collapses repeated separators and \. components, resolves parent components, and rejects absolute paths, drive prefixes, NUL bytes, and root escapes. It includes a reusable library, CLI, CMake build, regression tests, sample input, summary, architecture, beginner-to-advanced guide, click-by-click run guide, and GitHub Actions workflow at `.github/workflows/pathweave.yml`. The repository's first hosted GitHub Actions run (#1, run ID `50760080088`, source commit `fe0e4524fbc693b93c73f6ad173217bbc99c3828`) failed at compilation: `input.find('\\\\0')` was interpreted as a multi-character constant and warnings-as-errors stopped the build. The NUL check was corrected to use the single-character literal `\\0` in commit `571da918a1b774a9cf56e275577fe0fc782b007f`. The existing regression test already includes an embedded-NUL input. The corrected revision's hosted build/test result is pending. Project 27 has not started.
 
 ## Project layout
 
