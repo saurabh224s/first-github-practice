@@ -1,0 +1,25 @@
+name: DelimCheck
+on:
+  push:
+    paths:
+      - 'cpp/project 27/**'
+      - '.github/workflows/delimcheck.yml'
+  pull_request:
+    paths:
+      - 'cpp/project 27/**'
+      - '.github/workflows/delimcheck.yml'
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S "cpp/project 27" -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build build --parallel
+      - name: Test
+        run: ctest --test-dir build --output-on-failure
+      - name: CLI smoke test
+        run: |
+          build/delimcheck_cli "cpp/project 27/samples/example.txt"
+          printf '([)]' | build/delimcheck_cli && exit 1 || test "$?" -eq 1
