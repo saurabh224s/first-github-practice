@@ -21,3 +21,7 @@ printf '%s' 'hello%20world' | ./build/uricodec_cli decode -
 ```
 
 Decoded output is binary-safe. The CLI returns exit code 2 for usage, file, or malformed-escape errors.
+
+## Verification record
+
+GitHub Actions UriCodec run #3 (run ID `50902173524`, associated with the follow-up regression-test commit `2db5aa6a7493e71add58e680d29491bb8007ff6b`) completed successfully on 2026-12-22. The `build-test` job concluded `success`: Release CMake configuration, strict-warning compilation, CTest regression suite, and CLI encode/decode round trip all passed. The regression executable contains 14 always-active checks, including the guarantee that malformed decoding leaves the caller's existing output unchanged and reports an error. Hosted CI is verified; no separate local run is claimed in this update.
