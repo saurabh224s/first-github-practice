@@ -36,7 +36,9 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 28 — ArgCraft (complete; 15 Release-safe parser regression scenarios; local GNU C++ 14.2.0 CTest 1/1 and CLI checks passed; GitHub Actions run #2 succeeded on 2026-12-21; run `50809369782`)
 - [x] 29 — FileStamp (complete; local Release build and CTest 1/1 passed; GitHub Actions run #1 `50820914095` succeeded on 2026-12-21)
 - [x] 30 — RunPack (complete; local Release CTest 1/1 and byte-for-byte CLI round trip passed; GitHub Actions run #1 `50845691043` succeeded on 2026-12-21)
-- [x] 31 — Base64Kit (complete; local Release build and CTest 1/1 passed; GitHub Actions run #2 `50869083036` succeeded on 2026-12-22 after follow-up regression hardening)\n- [ ] 32–1000 — Not started; continue sequentially
+- [x] 31 — Base64Kit (complete; local Release build and CTest 1/1 passed; GitHub Actions run #2 `50869083036` succeeded on 2026-12-22 after follow-up regression hardening)
+- [ ] 32 — UriCodec (active; source, tests, CMake, summary, architecture, learning explanation, and run guide committed; local CTest 1/1 and CLI checks passed; hosted CI pending)
+- [ ] 33–1000 — Not started; continue sequentially
 
 ### Python
 
@@ -258,12 +260,23 @@ Built locally with GNU C++ 14.2.0 in Release mode with strict warnings-as-errors
 - [C++ Project 30 — RunPack](cpp/project%2030/)
 
 
-## Active project: C++ Project 31 — Base64Kit
+## Completed project: C++ Project 31 — Base64Kit
 
 Base64Kit is a dependency-free C++20 RFC 4648 Base64 encoder and decoder for binary data from files or standard input. It includes a reusable library, CLI, CMake build, known-vector and binary round-trip tests, malformed-input and canonical-padding checks, sample data, summary, architecture, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow at `.github/workflows/base64kit.yml`. The decoder rejects whitespace, URL-safe symbols, invalid padding, and non-zero unused pad bits. Base64 is encoding, not encryption.
 
 ### Verification record
 
-Built locally with GNU C++ 14.2.0 in Release mode using `-Wall -Wextra -Wpedantic -Werror`. CTest passed 1/1 after fixing a decoder validation defect found by the RFC test vectors; the CLI encoded `hello` to `aGVsbG8=` and decoded that value back to `hello`. Regression tests cover RFC vectors, empty input, one/two/three-byte groups, binary NUL/high-bit bytes, malformed lengths, invalid characters, invalid padding, and canonical pad bits. GitHub Actions Base64Kit run #1 (run ID `50869000300`, source commit `d5f542642ad03905bf8458842e692a8010184de7`) completed successfully: Release configure, strict-warning build, CTest, and CLI round trip all passed. A follow-up test-hardening commit `350575f686290d5873a032068de7b36b7709c4e4` adds checks for output cleanup and padding in non-final blocks; GitHub Actions run #2 (run ID `50869083036`) completed successfully on 2026-12-22. The build-test job, strict-warning compilation, regression tests, and CLI encode/decode round trip all passed. Project 31 is complete; Project 32 has not started.
+Built locally with GNU C++ 14.2.0 in Release mode using `-Wall -Wextra -Wpedantic -Werror`. CTest passed 1/1 after fixing a decoder validation defect found by the RFC test vectors; the CLI encoded `hello` to `aGVsbG8=` and decoded that value back to `hello`. Regression tests cover RFC vectors, empty input, one/two/three-byte groups, binary NUL/high-bit bytes, malformed lengths, invalid characters, invalid padding, and canonical pad bits. GitHub Actions Base64Kit run #1 (run ID `50869000300`, source commit `d5f542642ad03905bf8458842e692a8010184de7`) completed successfully: Release configure, strict-warning build, CTest, and CLI round trip all passed. A follow-up test-hardening commit `350575f686290d5873a032068de7b36b7709c4e4` adds checks for output cleanup and padding in non-final blocks; GitHub Actions run #2 (run ID `50869083036`) completed successfully on 2026-12-22. The build-test job, strict-warning compilation, regression tests, and CLI encode/decode round trip all passed. Project 31 is complete; Project 32 (UriCodec) is active.
 
 - [C++ Project 31 — Base64Kit](cpp/project%2031/)
+
+
+## Active project: C++ Project 32 — UriCodec
+
+UriCodec is a dependency-free C++20 percent-encoding utility for individual URI components. It preserves RFC 3986 unreserved bytes and encodes all other bytes as uppercase %HH escapes. Its decoder accepts upper/lowercase hexadecimal, rejects incomplete or malformed escapes, and preserves literal plus signs (it is not form-urlencoded decoding). The project includes a reusable library, binary-safe file/stdin CLI, CMake build, 12 regression checks, sample data, project summary, architecture/working structure, beginner-to-advanced explanation, click-by-click Linux/Windows run guide, and GitHub Actions workflow at `.github/workflows/uricodec.yml`.
+
+### Verification record
+
+Built locally in Release mode with GNU C++ 14.2.0 and `-Wall -Wextra -Wpedantic -Werror`; CTest passed 1/1 (12 internal checks). CLI encode/decode round trip for `hello world` passed, and malformed `%G0` input was rejected with exit code 2. GitHub Actions has not yet been verified. Project 32 remains active until hosted CI and final repository verification succeed.
+
+- [C++ Project 32 — UriCodec](cpp/project%2032/)
