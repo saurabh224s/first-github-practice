@@ -29,7 +29,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 21 — ByteSketch
 - [x] 22 — SemVerKit
 - [x] 23 — ExprCraft
-- [ ] 24–1000 — Not started; continue sequentially
+- [ ] 24 — RangeForge (active; hosted CI verification pending)
+- [ ] 25–1000 — Not started; continue sequentially
 
 ### Python
 
@@ -118,6 +119,14 @@ ExprCraft is a dependency-free C++20 arithmetic-expression evaluator supporting 
 
 GitHub Actions ExprCraft run #1 (run ID `50720731013`, commit `62d7604b4c59af86efd156d5f0743b41222448d9`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`; Release CMake configuration, strict-warning compilation, CTest, and CLI smoke checks all passed. Each substantive workflow step reported success. This is hosted CI evidence; no separate local run is claimed. Project 23 is complete.
 
+## Active project: C++ Project 24 — RangeForge
+
+RangeForge is a dependency-free C++20 utility that parses comma-separated unsigned 64-bit integer values and inclusive ranges, sorts them, and merges overlapping or adjacent intervals. It includes a reusable library API, CLI, CMake build, regression tests for parsing, malformed inputs, overflow, sorting, overlap, adjacency, and UINT64_MAX boundaries, sample input, summary, architecture notes, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow at `.github/workflows/rangeforge.yml`.
+
+### Verification status
+
+Source, tests, sample, documentation, and workflow have been committed. Hosted CI has not yet been inspected for this project; no test pass is claimed. Project 24 remains active until the workflow is confirmed successful and the README is updated with its actual result.
+
 ## Project layout
 
 Each numbered project uses:
@@ -135,6 +144,7 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
+- [C++ Project 24 — RangeForge](cpp/project%2024/)
 - [C++ Project 23 — ExprCraft](cpp/project%2023/)
 - [C++ Project 22 — SemVerKit](cpp/project%2022/)
 - [C++ Project 21 — ByteSketch](cpp/project%2021/)
