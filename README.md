@@ -35,7 +35,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 27 — DelimCheck (complete; local CTest 1/1 and GitHub Actions run #1 succeeded on 2026-12-21; run `50780086468`)
 - [x] 28 — ArgCraft (complete; 15 Release-safe parser regression scenarios; local GNU C++ 14.2.0 CTest 1/1 and CLI checks passed; GitHub Actions run #2 succeeded on 2026-12-21; run `50809369782`)
 - [x] 29 — FileStamp (complete; local Release build and CTest 1/1 passed; GitHub Actions run #1 `50820914095` succeeded on 2026-12-21)
-- [ ] 30 — RunPack (active; source, documentation, and local tests committed; hosted CI pending)\n- [ ] 31–1000 — Not started; continue sequentially
+- [x] 30 — RunPack (complete; local Release CTest 1/1 and byte-for-byte CLI round trip passed; GitHub Actions run #1 `50845691043` succeeded on 2026-12-21)
+- [ ] 31–1000 — Not started; continue sequentially
 
 ### Python
 
@@ -246,12 +247,12 @@ Local GNU C++ 14.2.0 Release build and CTest passed 1/1; the `hello` known-vecto
 - [C++ Project 29 — FileStamp](cpp/project%2029/)
 
 
-## Active project: C++ Project 30 — RunPack
+## Completed project: C++ Project 30 — RunPack
 
 RunPack is a C++20 binary-safe run-length encoding (RLE) utility. It encodes arbitrary bytes as count/value pairs with counts from 1 to 255, splitting longer runs. The reusable library, binary file/stdin CLI, CMake build, regression tests, sample input, project summary, architecture and beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow are committed.
 
 ### Verification record
 
-Built locally with GNU C++ 14.2.0 in Release mode with strict warnings-as-errors; CTest passed 1/1. A CLI encode/decode round trip for `aaabcc` was checked byte-for-byte. Tests cover empty input, repeated bytes, binary values (including zero and 255), 256-byte run splitting, and malformed odd-length/zero-count streams. GitHub Actions has been configured but hosted CI has not yet been verified. RunPack remains active until hosted CI is confirmed. RLE may expand data without repeated adjacent bytes and this educational format is not compatible with other RLE standards.
+Built locally with GNU C++ 14.2.0 in Release mode with strict warnings-as-errors; CTest passed 1/1. A CLI encode/decode round trip for `aaabcc` was checked byte-for-byte. Tests cover empty input, repeated bytes, binary values (including zero and 255), 256-byte run splitting, and malformed odd-length/zero-count streams. GitHub Actions RunPack run #1 (run ID `50845691043`, source commit `099db03470971388f02d8fa7a01390a8d1436ef0`) completed successfully on 2026-12-21. The `build-test` job conclusion was `success`; checkout, CMake configuration, build, CTest, CLI round trip, and job completion all reported success. Project 30 is complete; Project 31 has not started.
 
 - [C++ Project 30 — RunPack](cpp/project%2030/)
