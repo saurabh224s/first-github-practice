@@ -24,6 +24,6 @@ int main() {
     check(!error.empty(), "failed decode reports an error");
     check(uricodec::decode_component("plain", out, error) && out == "plain", "plain text round trip");
     if (failures) return 1;
-    std::cout << "12 checks passed\n";
+    std::cout << "14 checks passed\n";
     return 0;
 }
