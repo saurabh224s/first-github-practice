@@ -33,7 +33,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 25 — StreamStats (complete; local and GitHub Actions verification passed 2026-12-21; run #50751081342)
 - [x] 26 — PathWeave (complete; corrected NUL-character check; GitHub Actions run #3 succeeded on 2026-12-21; run `50768728064`)
 - [x] 27 — DelimCheck (complete; local CTest 1/1 and GitHub Actions run #1 succeeded on 2026-12-21; run `50780086468`)
-- [ ] 28 — ArgCraft (active; parser expanded with equals-form options and duplicate checks; 15 Release-safe regression scenarios; full project guides committed; local CTest and CLI checks passed; hosted CI pending)
+- [x] 28 — ArgCraft (complete; 15 Release-safe parser regression scenarios; local GNU C++ 14.2.0 CTest 1/1 and CLI checks passed; GitHub Actions run #2 succeeded on 2026-12-21; run `50809369782`)
 - [ ] 29–1000 — Not started; continue sequentially
 
 ### Python
@@ -224,11 +224,11 @@ The project includes a reusable validation API with structured diagnostics, a fi
 
 ### Verification record
 
-Built locally in Release mode with the available C++ compiler and strict GNU/Clang warnings configured; CTest passed 1/1 on 2026-12-21. GitHub Actions DelimCheck run #1 (run ID `50780086468`, source commit `f9d756afe0a34b5f3a93de125b69e165ae7a352b`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`; checkout, CMake configuration, compilation, CTest, and CLI smoke checks all reported success. This is hosted CI evidence; local CTest was also run independently. Project 27 is complete; Project 28 (ArgCraft) is active.
+Built locally in Release mode with the available C++ compiler and strict GNU/Clang warnings configured; CTest passed 1/1 on 2026-12-21. GitHub Actions DelimCheck run #1 (run ID `50780086468`, source commit `f9d756afe0a34b5f3a93de125b69e165ae7a352b`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`; checkout, CMake configuration, compilation, CTest, and CLI smoke checks all reported success. This is hosted CI evidence; local CTest was also run independently. Projects 27 and 28 (ArgCraft) are complete.
 
 
-## Active project: C++ Project 28 — ArgCraft
+## Completed project: C++ Project 28 — ArgCraft
 
-ArgCraft is a dependency-free C++20 command-line argument parser. This increment adds separate and equals-form long/short value options, consistent duplicate detection for name/times/loud, strict 1–100 repeat-count validation with std::from_chars, positional argument handling, and the -- end-of-options marker. Tests use an always-active CHECK helper rather than assert, so checks remain enabled in Release builds. The project includes the reusable parser, CLI, CMake, 15 parser regression scenarios, project summary, architecture, beginner-to-advanced guide, and click-by-click Linux/Windows run guide. Local GNU C++ 14.2.0 Release configure/build succeeded, CTest passed 1/1, CLI equals-form output matched, and invalid count returned exit code 2. Hosted GitHub Actions has not yet been verified. Project 28 remains active; Project 29 has not started.
+ArgCraft is a dependency-free C++20 command-line argument parser. This increment adds separate and equals-form long/short value options, consistent duplicate detection for name/times/loud, strict 1–100 repeat-count validation with std::from_chars, positional argument handling, and the -- end-of-options marker. Tests use an always-active CHECK helper rather than assert, so checks remain enabled in Release builds. The project includes the reusable parser, CLI, CMake, 15 parser regression scenarios, project summary, architecture, beginner-to-advanced guide, and click-by-click Linux/Windows run guide. Local GNU C++ 14.2.0 Release configure/build succeeded, CTest passed 1/1, CLI equals-form output matched, and invalid count returned exit code 2. GitHub Actions run #2 (run ID `50809369782`, source commit `67ea13e43d7746e93b2fb1f515d2e9715c649572`) completed successfully on 2026-12-21. Release CMake configure, strict-warning build, CTest, and CLI smoke checks all passed. Local Release configure/build, CTest 1/1, equals-form CLI output, and invalid-input exit-code checks also passed. Project 28 is complete; Project 29 has not started.
 
 - [C++ Project 28 — ArgCraft](cpp/project%2028/)
