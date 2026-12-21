@@ -29,7 +29,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 21 — ByteSketch
 - [x] 22 — SemVerKit
 - [x] 23 — ExprCraft
-- [ ] 24 — RangeForge (active; hosted CI verification pending)
+- [x] 24 — RangeForge (complete; GitHub Actions run #1 succeeded on 2026-12-21)
 - [ ] 25–1000 — Not started; continue sequentially
 
 ### Python
@@ -119,13 +119,13 @@ ExprCraft is a dependency-free C++20 arithmetic-expression evaluator supporting 
 
 GitHub Actions ExprCraft run #1 (run ID `50720731013`, commit `62d7604b4c59af86efd156d5f0743b41222448d9`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`; Release CMake configuration, strict-warning compilation, CTest, and CLI smoke checks all passed. Each substantive workflow step reported success. This is hosted CI evidence; no separate local run is claimed. Project 23 is complete.
 
-## Active project: C++ Project 24 — RangeForge
+## Completed project: C++ Project 24 — RangeForge
 
 RangeForge is a dependency-free C++20 utility that parses comma-separated unsigned 64-bit integer values and inclusive ranges, sorts them, and merges overlapping or adjacent intervals. It includes a reusable library API, CLI, CMake build, regression tests for parsing, malformed inputs, overflow, sorting, overlap, adjacency, and UINT64_MAX boundaries, sample input, summary, architecture notes, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow at `.github/workflows/rangeforge.yml`.
 
-### Verification status
+### Verification record
 
-Source, tests, sample, documentation, and workflow have been committed. Hosted CI has not yet been inspected for this project; no test pass is claimed. Project 24 remains active until the workflow is confirmed successful and the README is updated with its actual result.
+GitHub Actions RangeForge run #1 (run ID `50735235773`, source commit `d6d3a45a4cfd38024bb4b6b638b923810f0c5d5a`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`; CMake configuration, compilation, CTest, and CLI smoke test all reported success. This is hosted CI evidence; no separate local execution is claimed. Project 24 is complete; Project 25 has not started.
 
 ## Project layout
 
@@ -194,4 +194,4 @@ ByteSketch is a dependency-free C++20 command-line utility that analyzes files o
 
 ### Verification record
 
-GitHub Actions ByteSketch run #3 (run ID `50693961668`, commit `16990ecab83ba96026e240e362311baf502827ec`) completed successfully on 2026-12-20. The `build-test` job conclusion was `success`; Release CMake configuration, warnings-as-errors build, CTest, and CLI smoke tests all completed successfully. This is hosted CI evidence; no separate local execution is claimed. Project 21 is complete; Project 22 (SemVerKit) is active and its verification is pending.
+GitHub Actions ByteSketch run #3 (run ID `50693961668`, commit `16990ecab83ba96026e240e362311baf502827ec`) completed successfully on 2026-12-20. The `build-test` job conclusion was `success`; Release CMake configuration, warnings-as-errors build, CTest, and CLI smoke tests all completed successfully. This is hosted CI evidence; no separate local execution is claimed. Projects 21 (ByteSketch), 22 (SemVerKit), 23 (ExprCraft), and 24 (RangeForge) are complete. Project 25 is next.
