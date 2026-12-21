@@ -1,0 +1,23 @@
+name: ArgCraft
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - 'cpp/project 28/**'
+      - '.github/workflows/argcraft.yml'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S "cpp/project 28" -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build build --parallel
+      - name: Test
+        run: ctest --test-dir build --output-on-failure
+      - name: CLI smoke test
+        run: |
+          output="$(./build/argcraft_cli --name Ada --times 2 --loud)"
+          test "$output" = "$(printf 'HELLO, ADA!\nHELLO, ADA!')"
