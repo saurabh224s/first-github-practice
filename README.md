@@ -34,7 +34,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 26 — PathWeave (complete; corrected NUL-character check; GitHub Actions run #3 succeeded on 2026-12-21; run `50768728064`)
 - [x] 27 — DelimCheck (complete; local CTest 1/1 and GitHub Actions run #1 succeeded on 2026-12-21; run `50780086468`)
 - [x] 28 — ArgCraft (complete; 15 Release-safe parser regression scenarios; local GNU C++ 14.2.0 CTest 1/1 and CLI checks passed; GitHub Actions run #2 succeeded on 2026-12-21; run `50809369782`)
-- [ ] 29 — FileStamp (active; source, tests, and guides committed; hosted CI verification pending)
+- [x] 29 — FileStamp (complete; local Release build and CTest 1/1 passed; GitHub Actions run #1 `50820914095` succeeded on 2026-12-21)
 - [ ] 30–1000 — Not started; continue sequentially
 
 ### Python
@@ -230,13 +230,17 @@ Built locally in Release mode with the available C++ compiler and strict GNU/Cla
 
 ## Completed project: C++ Project 28 — ArgCraft
 
-ArgCraft is a dependency-free C++20 command-line argument parser. This increment adds separate and equals-form long/short value options, consistent duplicate detection for name/times/loud, strict 1–100 repeat-count validation with std::from_chars, positional argument handling, and the -- end-of-options marker. Tests use an always-active CHECK helper rather than assert, so checks remain enabled in Release builds. The project includes the reusable parser, CLI, CMake, 15 parser regression scenarios, project summary, architecture, beginner-to-advanced guide, and click-by-click Linux/Windows run guide. Local GNU C++ 14.2.0 Release configure/build succeeded, CTest passed 1/1, CLI equals-form output matched, and invalid count returned exit code 2. GitHub Actions run #2 (run ID `50809369782`, source commit `67ea13e43d7746e93b2fb1f515d2e9715c649572`) completed successfully on 2026-12-21. Release CMake configure, strict-warning build, CTest, and CLI smoke checks all passed. Local Release configure/build, CTest 1/1, equals-form CLI output, and invalid-input exit-code checks also passed. Project 28 is complete; Project 29 (FileStamp) is active pending hosted CI verification.
+ArgCraft is a dependency-free C++20 command-line argument parser. This increment adds separate and equals-form long/short value options, consistent duplicate detection for name/times/loud, strict 1–100 repeat-count validation with std::from_chars, positional argument handling, and the -- end-of-options marker. Tests use an always-active CHECK helper rather than assert, so checks remain enabled in Release builds. The project includes the reusable parser, CLI, CMake, 15 parser regression scenarios, project summary, architecture, beginner-to-advanced guide, and click-by-click Linux/Windows run guide. Local GNU C++ 14.2.0 Release configure/build succeeded, CTest passed 1/1, CLI equals-form output matched, and invalid count returned exit code 2. GitHub Actions run #2 (run ID `50809369782`, source commit `67ea13e43d7746e93b2fb1f515d2e9715c649572`) completed successfully on 2026-12-21. Release CMake configure, strict-warning build, CTest, and CLI smoke checks all passed. Local Release configure/build, CTest 1/1, equals-form CLI output, and invalid-input exit-code checks also passed. Project 28 is complete; Project 29 (FileStamp) is complete after hosted CI verification.
 
 - [C++ Project 28 — ArgCraft](cpp/project%2028/)
 
 
-## Active project: C++ Project 29 — FileStamp
+## Completed project: C++ Project 29 — FileStamp
 
-FileStamp is a dependency-free C++20 streaming FNV-1a 64-bit fingerprint utility for files and standard input. It reports a fixed-width hexadecimal fingerprint and byte count, processes binary data in fixed 8 KiB chunks, and includes a reusable library, CLI, CMake build, regression tests, sample input, project summary, architecture notes, beginner-to-advanced learning guide, click-by-click run guide, and GitHub Actions workflow. FNV-1a is explicitly documented as non-cryptographic and unsuitable for security-sensitive integrity checks. Local GNU C++ 14.2.0 Release build and CTest passed 1/1; the `hello` known-vector CLI smoke check returned `a430d84680aabd0b` and 5 bytes. GitHub Actions verification is pending; Project 29 remains active until hosted CI completes.
+FileStamp is a dependency-free C++20 streaming FNV-1a 64-bit fingerprint utility for files and standard input. It reports a fixed-width hexadecimal fingerprint and byte count, processes binary data in fixed 8 KiB chunks, and includes a reusable library, CLI, CMake build, regression tests, sample input, project summary, architecture notes, beginner-to-advanced learning guide, click-by-click run guide, and GitHub Actions workflow. FNV-1a is explicitly documented as non-cryptographic and unsuitable for security-sensitive integrity checks.
+
+### Verification record
+
+Local GNU C++ 14.2.0 Release build and CTest passed 1/1; the `hello` known-vector CLI smoke check returned `a430d84680aabd0b` and 5 bytes. GitHub Actions FileStamp run #1 (run ID `50820914095`, source commit `b861776617d7108b8f3335cd5be5a75f3be04bbe`) completed successfully on 2026-12-21. The `build-test` job completed with conclusion `success`; checkout, CMake configuration, build, CTest, CLI smoke test, and job completion all reported success. Project 29 is complete; Project 30 has not started.
 
 - [C++ Project 29 — FileStamp](cpp/project%2029/)
