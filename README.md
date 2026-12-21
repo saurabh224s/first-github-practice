@@ -37,7 +37,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 29 — FileStamp (complete; local Release build and CTest 1/1 passed; GitHub Actions run #1 `50820914095` succeeded on 2026-12-21)
 - [x] 30 — RunPack (complete; local Release CTest 1/1 and byte-for-byte CLI round trip passed; GitHub Actions run #1 `50845691043` succeeded on 2026-12-21)
 - [x] 31 — Base64Kit (complete; local Release build and CTest 1/1 passed; GitHub Actions run #2 `50869083036` succeeded on 2026-12-22 after follow-up regression hardening)
-- [ ] 32 — UriCodec (active; source, tests, CMake, summary, architecture, learning explanation, and run guide committed; local CTest 1/1 and CLI checks passed; hosted CI pending)
+- [ ] 32 — UriCodec (active; source, tests, CMake, summary, architecture, learning explanation, and run guide committed; added regression coverage for preserving caller output on malformed decode; hosted CI/local re-verification of the latest test increment pending)
 - [ ] 33–1000 — Not started; continue sequentially
 
 ### Python
