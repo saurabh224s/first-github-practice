@@ -1,0 +1,28 @@
+name: UriCodec
+on:
+  push:
+    paths:
+      - 'cpp/project 32/**'
+      - '.github/workflows/uricodec.yml'
+  pull_request:
+    paths:
+      - 'cpp/project 32/**'
+      - '.github/workflows/uricodec.yml'
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S 'cpp/project 32' -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build --parallel
+      - name: Run regression tests
+        run: ctest --test-dir build --output-on-failure
+      - name: CLI encode/decode round trip
+        shell: bash
+        run: |
+          encoded="$(printf 'hello world' | ./build/uricodec_cli encode -)"
+          test "$encoded" = 'hello%20world'
+          decoded="$(printf '%s' "$encoded" | ./build/uricodec_cli decode -)"
+          test "$decoded" = 'hello world'
