@@ -1,0 +1,24 @@
+name: BitBounds
+on:
+  push:
+    paths:
+      - 'cpp/project 48/**'
+      - '.github/workflows/bitbounds.yml'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S 'cpp/project 48' -B 'cpp/project 48/build' -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build 'cpp/project 48/build' --parallel
+      - name: Test
+        run: ctest --test-dir 'cpp/project 48/build' --output-on-failure
+      - name: CLI smoke tests
+        shell: bash
+        run: |
+          test "$('cpp/project 48/build/bitbounds' floor 19)" = 16
+          test "$('cpp/project 48/build/bitbounds' ceil 19)" = 32
+          test "$('cpp/project 48/build/bitbounds' is 16)" = yes
