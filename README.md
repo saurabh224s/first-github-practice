@@ -39,7 +39,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 31 — Base64Kit (complete; local Release build and CTest 1/1 passed; GitHub Actions run #2 `50869083036` succeeded on 2026-12-22 after follow-up regression hardening)
 - [x] 32 — UriCodec (complete; 14 regression checks including transactional decode failure behavior; GitHub Actions run #3 `50902173524` succeeded on 2026-12-22; Release configure, strict-warning build, CTest, and CLI round trip passed)
 - [x] 33 — DurationKit (complete; C++20 duration parser/formatter, reusable library, CLI, CMake, 11 regression checks, sample, architecture, beginner-to-advanced explanation, and click-by-click run guide committed; local Release build and CTest 1/1 passed after correcting formatter unit order; GitHub Actions run #2 `50934741345` succeeded on 2026-12-22: Release configure, strict-warning build, CTest, and CLI smoke test all passed)
-- [ ] 34 — TempForge (active; initial C++20 CLI and CMake/CTest scaffold committed; functional test coverage and verification pending)\n- [ ] 35–1000 — Not started; continue sequentially
+- [ ] 34 — TempForge (active; C++20 CLI, strict parsing and absolute-zero checks; 15 functional CLI regression scenarios and expanded learning/run documentation committed; local GNU C++ 14.2.0 Release build and CTest 1/1 passed; hosted CI re-run pending)\n- [ ] 35–1000 — Not started; continue sequentially
 
 ### Python
 
