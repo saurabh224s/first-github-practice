@@ -1,0 +1,23 @@
+name: BitCountKit
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - 'cpp/project 38/**'
+      - '.github/workflows/bitcountkit.yml'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S "cpp/project 38" -B "cpp/project 38/build" -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build "cpp/project 38/build" --parallel
+      - name: Run regression tests
+        run: ctest --test-dir "cpp/project 38/build" --output-on-failure
+      - name: Check CLI population count
+        run: test "$(cpp/project\ 38/build/bitcountkit 15)" = "value=15 set_bits=4 leading_zeros=60 trailing_zeros=0"
+      - name: Check maximum unsigned value
+        run: test "$(cpp/project\ 38/build/bitcountkit 18446744073709551615)" = "value=18446744073709551615 set_bits=64 leading_zeros=0 trailing_zeros=0"
