@@ -65,4 +65,4 @@ Expected masks: `0x000000000000000f` and `0x00000000000000f0`.
 
 ## Verification record
 
-Initial source, tests, documentation, and workflow are committed. Verification is pending until the CMake build, CTest suite, and CLI checks have actually completed in local execution or GitHub Actions. No test pass is claimed yet.
+**Verified:** GitHub Actions BitWindow run #1 (run ID `51159850824`, head commit `55863b4a0b074f878defae4fa33b0fc1ae33b044`) completed successfully on 2026-12-22. The `build-test` job concluded `success`: Release CMake configuration, strict-warning compilation, CTest regression suite, low-mask CLI, range-mask CLI, highest-bit CLI, and invalid-range rejection all passed. Every substantive workflow step and final job cleanup reported success. This is hosted CI evidence; no separate local run is claimed.
