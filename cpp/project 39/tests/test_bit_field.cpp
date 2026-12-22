@@ -16,7 +16,7 @@ int main() {
   check(bitfieldkit::extract(0x8000000000000000ULL, 63, 1, out) && out == 1,
         "extract top bit");
   check(bitfieldkit::insert(0, 4, 4, 0xa, out) && out == 0xa0, "insert field");
-  check(bitfieldkit::insert(0xffff, 4, 4, 0, out) && out == 0xf00f,
+  check(bitfieldkit::insert(0xffff, 4, 4, 0, out) && out == 0xff0f,
         "clear field while preserving neighbors");
   check(bitfieldkit::insert(7, 0, 64, 42, out) && out == 42, "insert full width");
   out = 123;
