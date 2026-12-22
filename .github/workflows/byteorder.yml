@@ -1,0 +1,27 @@
+name: ByteOrder
+on:
+  push:
+    paths:
+      - 'cpp/project 35/**'
+      - '.github/workflows/byteorder.yml'
+  pull_request:
+    paths:
+      - 'cpp/project 35/**'
+      - '.github/workflows/byteorder.yml'
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release
+        run: cmake -S 'cpp/project 35' -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build --parallel
+      - name: Run CTest
+        run: ctest --test-dir build --output-on-failure
+      - name: Verify big-endian CLI
+        run: test "$(./build/byteorder encode 72623859790382856 be)" = '0102030405060708'
+      - name: Verify little-endian CLI
+        run: test "$(./build/byteorder decode 0807060504030201 le)" = '72623859790382856'
+      - name: Reject malformed hexadecimal
+        run: '! ./build/byteorder decode 0xz1 be'
