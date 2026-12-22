@@ -50,7 +50,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 42 — BitParity (complete; C++20 parity library and CLI, 10 regression checks, architecture, beginner-to-advanced explanation, and click-by-click run guide; strict-warning local compile and all 10 checks passed; CLI odd/even and invalid-input checks passed; GitHub Actions run #1 `51094212722` succeeded on 2026-12-22)
 - [x] 43 — BitFlagKit (complete; C++20 set/clear/toggle/test library and CLI, 14 always-active regression checks, summary/architecture/learning/run documentation; GNU C++ 14.2.0 Release build and CTest 1/1 passed locally with CLI and invalid-input checks; GitHub Actions run #3 `51122712086` succeeded on 2026-12-22 with strict-warning build, CTest, all four operation checks, and invalid-input rejection)
 - [x] 44 — BitScanKit (complete; C++20 bit scanning library/CLI, 12 regression checks, summary/architecture/learning/run documentation; GNU C++ 14.2.0 Release build and CTest 1/1 passed locally with CLI checks; GitHub Actions run #1 `51123033408` succeeded on 2026-12-22 with strict-warning build, CTest, bit-scan CLI and invalid-input checks)
-- [ ] 45–1000 — Not started; continue sequentially
+- [ ] 45 — AlignKit (active; C++20 checked power-of-two alignment library/CLI, CMake, 13 regression checks, architecture and beginner-to-advanced/run documentation committed; hosted CI and execution verification pending)
+- [ ] 46–1000 — Not started; continue sequentially
 
 ### Python
 
@@ -176,7 +177,7 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
-- [C++ Project 43 — BitFlagKit](cpp/project%2043/)
+- [C++ Project 45 — AlignKit](cpp/project%2045/)\n- [C++ Project 44 — BitScanKit](cpp/project%2044/)\n- [C++ Project 43 — BitFlagKit](cpp/project%2043/)
 - [C++ Project 42 — BitParity](cpp/project%2042/)
 - [C++ Project 27 — DelimCheck](cpp/project%2027/)
 - [C++ Project 26 — PathWeave](cpp/project%2026/)
