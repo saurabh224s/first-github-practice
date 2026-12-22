@@ -1,0 +1,31 @@
+name: BitHamming
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - "cpp/project 47/**"
+      - ".github/workflows/bithamming.yml"
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S "cpp/project 47" -B build-bithamming -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build-bithamming --parallel
+      - name: Run regression tests
+        run: ctest --test-dir build-bithamming --output-on-failure
+      - name: Check known distance
+        run: test "$(./build-bithamming/bithamming 10 13)" = "3"
+      - name: Check maximum distance
+        run: test "$(./build-bithamming/bithamming 0 18446744073709551615)" = "64"
+      - name: Reject negative input
+        shell: bash
+        run: |
+          set +e
+          ./build-bithamming/bithamming -1 4
+          status=$?
+          set -e
+          test "$status" -eq 2
