@@ -66,6 +66,10 @@ For enumeration, the implementation locates the lowest set bit with `std::countr
 5. Test with `ctest --test-dir build -C Release --output-on-failure`.
 6. Run `build\Release\bitscankit.exe list 13`; expected output is `0,2,3`.
 
-## Verification
+## Verification record
 
-The project remains active until the strict-warning CMake build, all CTest checks, and CLI examples are verified locally or in hosted CI. Results are recorded in the root roadmap only after execution.
+**Local:** Built the fetched source with GNU C++ 14.2.0 in Release mode and strict warnings-as-errors. CMake configuration and compilation succeeded; CTest passed 1/1 (12 always-active checks). CLI checks returned first-set(40) = 3, first-clear(7) = 3, list(13) = 0,2,3, and first-set(0) = none. Malformed input was rejected with exit status 2.
+
+**Hosted:** GitHub Actions workflow has been triggered by the project commits. Its run is pending; hosted success is not claimed.
+
+Project 44 remains active until hosted CI verification is complete.
