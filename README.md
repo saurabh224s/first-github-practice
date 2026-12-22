@@ -271,23 +271,12 @@ Built locally with GNU C++ 14.2.0 in Release mode using `-Wall -Wextra -Wpedanti
 - [C++ Project 31 — Base64Kit](cpp/project%2031/)
 
 
-## Active project: C++ Project 32 — UriCodec
-
-UriCodec is a dependency-free C++20 percent-encoding utility for individual URI components. It preserves RFC 3986 unreserved bytes and encodes all other bytes as uppercase %HH escapes. Its decoder accepts upper/lowercase hexadecimal, rejects incomplete or malformed escapes, and preserves literal plus signs (it is not form-urlencoded decoding). The project includes a reusable library, binary-safe file/stdin CLI, CMake build, 12 regression checks, sample data, project summary, architecture/working structure, beginner-to-advanced explanation, click-by-click Linux/Windows run guide, and GitHub Actions workflow at `.github/workflows/uricodec.yml`.
-
-### Verification record
-
-Built locally in Release mode with GNU C++ 14.2.0 and `-Wall -Wextra -Wpedantic -Werror`; CTest passed 1/1 (12 internal checks). CLI encode/decode round trip for `hello world` passed, and malformed `%G0` input was rejected with exit code 2. GitHub Actions has not yet been verified. Project 32 remains active until hosted CI and final repository verification succeed.
-
-- [C++ Project 32 — UriCodec](cpp/project%2032/)
-
-
 ## Completed project: C++ Project 32 — UriCodec
 
 UriCodec is a dependency-free C++20 percent-encoding utility for individual URI components. It preserves RFC 3986 unreserved bytes and encodes other bytes as uppercase `%HH`; decoding accepts either hex case, rejects incomplete or malformed escapes, and preserves literal `+` rather than applying form-urlencoded semantics. The reusable library, binary-safe file/stdin CLI, CMake build, 14 regression checks, sample input, project summary, architecture notes, beginner-to-advanced explanation, click-by-click Linux/Windows run guide, and GitHub Actions workflow are committed.
 
 ### Verification record
 
-GitHub Actions UriCodec run #3 (run ID `50902173524`, associated with follow-up regression-test commit `2db5aa6a7493e71add58e680d29491bb8007ff6b`) completed successfully on 2026-12-22. The `build-test` job concluded `success`; Release CMake configuration, strict-warning compilation, CTest, and CLI encode/decode round trip all passed. The 14 always-active regression checks include preserving caller output after malformed decode and reporting a diagnostic. This is hosted CI evidence; no separate local execution is claimed in this update. Project 32 is complete; Project 33 has not started.
+GitHub Actions UriCodec run #3 (run ID `50902173524`, associated with follow-up regression-test commit `2db5aa6a7493e71add58e680d29491bb8007ff6b`) completed successfully on 2026-12-22. The `build-test` job concluded `success`; Release CMake configuration, strict-warning compilation, CTest, and CLI encode/decode round trip all passed. The 14 always-active regression checks include preserving caller output after malformed decode and reporting a diagnostic. Hosted CI was verified in run #3. I also independently configured and built the fetched source locally with GNU C++ 14.2.0 in Release mode using the repository's strict warnings; CTest passed 1/1 and the CLI `hello world` encode/decode round trip passed. Project 32 is complete; Project 33 has not started.
 
 - [C++ Project 32 — UriCodec](cpp/project%2032/)
