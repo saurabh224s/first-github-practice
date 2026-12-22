@@ -1,0 +1,35 @@
+name: BitScanKit
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - "cpp/project 44/**"
+      - ".github/workflows/bitscankit.yml"
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S "cpp/project 44" -B build-bitscankit -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build-bitscankit --parallel
+      - name: Run regression tests
+        run: ctest --test-dir build-bitscankit --output-on-failure
+      - name: Check first set bit
+        run: test "$(./build-bitscankit/bitscankit first-set 40)" = "3"
+      - name: Check first clear bit
+        run: test "$(./build-bitscankit/bitscankit first-clear 7)" = "3"
+      - name: Check set-bit enumeration
+        run: test "$(./build-bitscankit/bitscankit list 13)" = "0,2,3"
+      - name: Check zero sentinel
+        run: test "$(./build-bitscankit/bitscankit first-set 0)" = "none"
+      - name: Reject malformed input
+        shell: bash
+        run: |
+          set +e
+          ./build-bitscankit/bitscankit list invalid
+          status=$?
+          set -e
+          test "$status" -eq 2
