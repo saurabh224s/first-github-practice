@@ -70,4 +70,4 @@ TempForge does not support Rankine, localized decimal separators, unit-bearing s
 
 ## Verification record
 
-A GNU C++ 14.2.0 Release build with `-Wall -Wextra -Wpedantic -Werror` completed locally in the development environment. CTest passed 1/1, exercising all 15 CLI regression scenarios. The initial GitHub Actions run #1 (ID `50954077399`) also passed its original scaffold checks; the expanded 15-scenario suite is a subsequent local verification and will be checked by the workflow on the next push.
+A GNU C++ 14.2.0 Release build with `-Wall -Wextra -Wpedantic -Werror` completed locally after the functional test suite was added. CTest passed 1/1, exercising all 15 CLI regression scenarios. The first hosted run of the expanded suite exposed a multi-character newline literal under warnings-as-errors; that source defect was corrected in commit `bf69e09ce5d870d18f713f0a67120b5024d0ed83`. Hosted verification of the corrected commit is pending. The earlier hosted Run #1 (ID `50954077399`) passed only the original scaffold checks and is not being represented as proof of the expanded suite.
