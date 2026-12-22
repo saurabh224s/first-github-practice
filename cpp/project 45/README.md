@@ -56,6 +56,8 @@ For a power-of-two alignment `a`, the remainder is `value & (a - 1)`. Align-down
 8. Run `./build/alignkit down 13 8`; expected output: `8`.
 9. Run `./build/alignkit check 128 64`; expected output: `yes`.
 10. Run `./build/alignkit up 18446744073709551615 2`; it should reject overflow with exit code 2.
+11. Run `./build/alignkit up 13 3`; it should reject a non-power-of-two alignment with exit code 2.
+12. Run `./build/alignkit check 10 0`; it should reject zero alignment with exit code 2.
 
 ### Windows (Visual Studio 2022)
 
