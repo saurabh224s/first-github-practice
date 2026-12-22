@@ -67,4 +67,4 @@ Data flow: parse two decimal values → XOR their 64-bit representations → cou
 
 ## Verification record
 
-Project implementation and regression tests are committed. Hosted CI verification is pending; do not treat the test count in the source as a passing test result until CTest has actually run successfully.
+**Verification record:** Built locally on 2026-12-23 with GNU C++ 14.2.0 in Release mode using strict warnings-as-errors; CTest passed 1/1 (nine always-active checks). CLI checks returned 3 for `10 13`, 64 for `0 18446744073709551615`, and exit code 2 for negative input. GitHub Actions BitHamming run #1 (run ID `51185420370`) completed successfully on 2026-12-23. The `build-test` job concluded `success`; Release CMake configuration, strict-warning compilation, CTest, known-distance CLI, maximum-distance CLI, negative-input rejection, and final job cleanup all passed.
