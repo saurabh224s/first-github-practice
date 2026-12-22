@@ -68,6 +68,6 @@ For a power-of-two alignment `a`, the remainder is `value & (a - 1)`. Align-down
 5. Test: `ctest --test-dir build -C Release --output-on-failure`.
 6. Run `build\Release\alignkit.exe up 13 8`; expected output: `16`.
 
-## Verification status
+## Verification record
 
-Source and tests are committed. Do not treat this project as complete until the C++20 Release build, CTest regression suite, CLI examples, invalid-alignment rejection, and overflow rejection have been run and verified locally or in hosted CI.
+Project 45 is complete. GitHub Actions run #2 (`51134681030`) and run #3 (`51134789367`) both completed successfully on 2026-12-22. In each run, the Release CMake configuration, strict-warning build, CTest regression suite, align-up/down/check CLI examples, overflow rejection, and invalid-alignment rejection all reported success. The final job and checkout cleanup steps also completed successfully. No separate local execution is claimed.
