@@ -58,3 +58,10 @@ The CLI accepts one text argument; the library supports arbitrary binary bytes. 
 
 ## Reference
 Adler-32 parameters and its role in the zlib format are specified in RFC 1950, sections 2.2 and 8.2: https://datatracker.ietf.org/doc/html/rfc1950
+
+
+## Verification record
+
+Verified locally with GNU C++ 14.2.0 in Release mode: CMake configuration and strict-warning compilation succeeded; CTest passed 1/1. CLI checks returned Wikipedia → 11E60398, 123456789 → 091E01DE, hello → 062C0215, and missing arguments returned exit code 2 with usage text.
+
+GitHub Actions Adler32Kit run #1 (run ID 50999870140, workflow commit 8181cf2155a44ebb84a2822ecb824647d529a759) completed successfully on 2026-12-22. The build-test job conclusion was success: Release configuration, strict-warning build, CTest, and both known-vector CLI checks all passed. This hosted run verified the project source and tests.
