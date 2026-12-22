@@ -8,7 +8,7 @@ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build --parallel
 ctest --test-dir build --output-on-failure
 ./build/bitrun 60
-# longest_ones=4 longest_zeros=4 one_runs=1 zero_runs=2
+# longest_ones=4 longest_zeros=60 one_runs=1 zero_runs=1
 ```
 Windows: configure with `cmake -S . -B build`, build with `cmake --build build --config Release`, test with `ctest --test-dir build -C Release --output-on-failure`, and run `build\Release\bitrun.exe 60`.
 
@@ -43,7 +43,7 @@ The scanner visits positions 0 through 63 (least-significant to most-significant
 4. Run `cmake -S . -B build -DCMAKE_BUILD_TYPE=Release`.
 5. Run `cmake --build build --parallel`.
 6. Run `ctest --test-dir build --output-on-failure`.
-7. Run `./build/bitrun 60`; expect longest run lengths of 4 and 4.
+7. Run `./build/bitrun 60`; expect a longest one-run of 4 and a longest zero-run of 60.
 8. Try `./build/bitrun 18446744073709551615`; expect 64 consecutive ones.
 
 ### Windows
