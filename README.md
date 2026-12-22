@@ -38,7 +38,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 30 — RunPack (complete; local Release CTest 1/1 and byte-for-byte CLI round trip passed; GitHub Actions run #1 `50845691043` succeeded on 2026-12-21)
 - [x] 31 — Base64Kit (complete; local Release build and CTest 1/1 passed; GitHub Actions run #2 `50869083036` succeeded on 2026-12-22 after follow-up regression hardening)
 - [x] 32 — UriCodec (complete; 14 regression checks including transactional decode failure behavior; GitHub Actions run #3 `50902173524` succeeded on 2026-12-22; Release configure, strict-warning build, CTest, and CLI round trip passed)
-- [ ] 33–1000 — Not started; continue sequentially
+- [ ] 33 — DurationKit (active; C++20 duration parser/formatter, reusable library, CLI, CMake, 11 regression checks, sample, architecture, learning guide, and run guide committed; local Release build and CTest 1/1 passed after correcting formatter unit order; hosted CI pending)
+- [ ] 34–1000 — Not started; continue sequentially
 
 ### Python
 
@@ -280,3 +281,14 @@ UriCodec is a dependency-free C++20 percent-encoding utility for individual URI 
 GitHub Actions UriCodec run #3 (run ID `50902173524`, associated with follow-up regression-test commit `2db5aa6a7493e71add58e680d29491bb8007ff6b`) completed successfully on 2026-12-22. The `build-test` job concluded `success`; Release CMake configuration, strict-warning compilation, CTest, and CLI encode/decode round trip all passed. The 14 always-active regression checks include preserving caller output after malformed decode and reporting a diagnostic. Hosted CI was verified in run #3. I also independently configured and built the fetched source locally with GNU C++ 14.2.0 in Release mode using the repository's strict warnings; CTest passed 1/1 and the CLI `hello world` encode/decode round trip passed. Project 32 is complete; Project 33 has not started.
 
 - [C++ Project 32 — UriCodec](cpp/project%2032/)
+
+
+## Active project: C++ Project 33 — DurationKit
+
+DurationKit parses compact non-negative duration strings using days, hours, minutes, seconds, and milliseconds, and formats millisecond values into canonical largest-to-smallest units. It includes a C++20 reusable library, CLI, CMake build, 11 regression checks, sample input, summary, architecture/working structure, beginner-to-advanced explanation, click-by-click Linux/Windows run guide, and GitHub Actions workflow at .github/workflows/durationkit.yml.
+
+### Verification record
+
+Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedantic -Werror. The first test run caught a real formatter defect: units were emitted smallest-to-largest. The formatter was corrected to emit days through milliseconds; the rebuilt CTest suite passed 1/1 (11 checks), and the CLI smoke test for 1h30m15s250ms produced 5415250 ms (1h30m15s250ms). Hosted GitHub Actions verification is pending. Project 33 remains active; Project 34 has not started.
+
+- [C++ Project 33 — DurationKit](cpp/project%2033/)
