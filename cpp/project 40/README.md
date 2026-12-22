@@ -10,7 +10,7 @@ ctest --test-dir build --output-on-failure
 ./build/bitrun 60
 # longest_ones=4 longest_zeros=58 one_runs=1 zero_runs=1
 ```
-Windows: configure with `cmake -S . -B build`, build with `cmake --build build --config Release`, test with `ctest --test-dir build -C Release --output-on-failure`, and run `build\Release\bitrun.exe 60`.
+Windows: configure with `cmake -S . -B build`, build with `cmake --build build --config Release`, test with `ctest --test-dir build -C Release --output-on-failure`, and run `build\\Release\\bitrun.exe 60`.
 
 ## Summary and features
 - Analyze all 64 bits of a `std::uint64_t`, including leading zero bits.
@@ -48,11 +48,13 @@ The scanner visits positions 0 through 63 (least-significant to most-significant
 
 ### Windows
 1. Install Visual Studio 2022 with Desktop development with C++ and CMake.
-2. Open PowerShell in `cpp\project 40`.
+2. Open PowerShell in `cpp\\project 40`.
 3. Configure: `cmake -S . -B build`.
 4. Build: `cmake --build build --config Release`.
 5. Test: `ctest --test-dir build -C Release --output-on-failure`.
-6. Run `build\Release\bitrun.exe 60` and check the reported values.
+6. Run `build\\Release\\bitrun.exe 60` and check the reported values.
 
-## Verification status
-Source and regression tests are committed. Hosted CI and a local build have not yet been verified; do not treat the test scenarios as passed until the build and CTest are actually run.
+## Verification record
+GitHub Actions BitRun run #8 (run ID `51055444358`, commit `269d1b5719c34c074910e2dc30f0a73f023ab3c8`) completed successfully on 2026-12-22. The actual `build-test` job concluded `success`; Release CMake configuration, strict-warning compilation, CTest regression suite, known-example CLI output, and invalid-input exit-code check all reported success.
+
+The preceding run #6 (run ID `51055395905`, commit `faa129f83ccbac3d5c135cf029e134ad2359e765`) failed in CTest because expected values for 64-bit leading-zero runs were incorrect. The test expectations were corrected in commit `269d1b5719c34c074910e2dc30f0a73f023ab3c8`; run #8 verifies that correction. This record is based on hosted GitHub Actions evidence; no separate local build is claimed here.
