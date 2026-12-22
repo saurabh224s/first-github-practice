@@ -47,7 +47,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 39 — BitFieldKit (complete; C++20 bit-field extraction/insertion library and CLI, 10 regression checks, sample, architecture, beginner-to-advanced explanation, and run guide; corrected neighbor-preservation expectation to `0xff0f`; fetched source rebuilt locally with GNU C++ 14.2.0 Release and CTest 1/1 passed; GitHub Actions run #6 `51044380400` succeeded on 2026-12-22: Release configuration, strict-warning build, CTest, extraction/insertion CLI, full-width extraction, invalid-range rejection, and oversized-field rejection all passed)
 - [x] 40 — BitRun (complete; C++20 64-bit bit-run analyzer with reusable library, CLI, CMake, six regression scenarios covering leading-zero runs and 64-bit boundaries, project summary, architecture, beginner-to-advanced explanation, and click-by-click run guide; initial CI failure traced to incorrect expected leading-zero run values and corrected in `269d1b5719c34c074910e2dc30f0a73f023ab3c8`; GitHub Actions run #8 `51055444358` succeeded on 2026-12-22: Release configure, strict-warning build, CTest, known-example CLI, and invalid-input exit-code checks all passed)
 - [x] 41 — BitRotateKit (complete; C++20 rotate-left/right, bit reversal, byte swap, CLI, CMake, 12 always-active regression checks, architecture, beginner-to-advanced explanation, and click-by-click run guide; GitHub Actions run #1 `51081179280` succeeded on 2026-12-22: Release configure, strict-warning build, CTest, rotation/reversal CLI checks, and invalid-input rejection passed)
-- [ ] 42–1000 — Not started; continue sequentially
+- [ ] 43–1000 — Not started; continue sequentially
+- [ ] 42 — BitParity (active; source, tests, documentation, and workflow committed; verification pending)
 
 ### Python
 
@@ -173,6 +174,7 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
+- [C++ Project 42 — BitParity](cpp/project%2042/)
 - [C++ Project 27 — DelimCheck](cpp/project%2027/)
 - [C++ Project 26 — PathWeave](cpp/project%2026/)
 - [C++ Project 25 — StreamStats](cpp/project%2025/)
