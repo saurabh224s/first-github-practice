@@ -68,6 +68,10 @@ The CLI validates the integer and position before dispatch. The library checks t
 5. Test: `ctest --test-dir build -C Release --output-on-failure`.
 6. Run `build\Release\bitflagkit.exe set 0 3`; expected output: `8`.
 
-## Verification
+## Verification record
 
-The project is verified only when the CMake build, CTest regression executable, and CLI checks complete successfully. Hosted CI status is recorded in the root roadmap after the workflow finishes.
+**Local:** Reconstructed the fetched branch source, CMake configuration, and test source in a clean temporary directory using GNU C++ 14.2.0. Release CMake configure and strict-warning build succeeded; CTest passed 1/1 (14 always-active checks). CLI outputs verified: set `8`, clear `13`, toggle `0`, test-set `set`, and test-clear `clear`. Invalid bit position 64 and malformed numeric input both returned exit status 2.
+
+**Hosted:** GitHub Actions BitFlagKit run #3 (run ID `51122712086`) completed successfully on 2026-12-22. The `build-test` job concluded `success`; Release configuration, strict-warning build, CTest, set/clear/toggle/test CLI checks, invalid bit-index rejection, and malformed-number rejection all passed. Every substantive workflow step reported success.
+
+Project 43 is complete. Project 44 has not started.
