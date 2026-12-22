@@ -1,0 +1,7 @@
+# Extract bits 1..3 from decimal 218 (binary 11011010)
+extract 218 1 3
+# Expected: 5
+
+# Insert decimal 10 into a four-bit field starting at bit 4
+insert 0 4 4 10
+# Expected: 160
