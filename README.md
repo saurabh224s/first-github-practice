@@ -49,7 +49,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 41 — BitRotateKit (complete; C++20 rotate-left/right, bit reversal, byte swap, CLI, CMake, 12 always-active regression checks, architecture, beginner-to-advanced explanation, and click-by-click run guide; GitHub Actions run #1 `51081179280` succeeded on 2026-12-22: Release configure, strict-warning build, CTest, rotation/reversal CLI checks, and invalid-input rejection passed)
 - [x] 42 — BitParity (complete; C++20 parity library and CLI, 10 regression checks, architecture, beginner-to-advanced explanation, and click-by-click run guide; strict-warning local compile and all 10 checks passed; CLI odd/even and invalid-input checks passed; GitHub Actions run #1 `51094212722` succeeded on 2026-12-22)
 - [x] 43 — BitFlagKit (complete; C++20 set/clear/toggle/test library and CLI, 14 always-active regression checks, summary/architecture/learning/run documentation; GNU C++ 14.2.0 Release build and CTest 1/1 passed locally with CLI and invalid-input checks; GitHub Actions run #3 `51122712086` succeeded on 2026-12-22 with strict-warning build, CTest, all four operation checks, and invalid-input rejection)
-- [ ] 44–1000 — Not started; continue sequentially
+- [ ] 44 — BitScanKit (active; C++20 bit scanning library/CLI, 12 regression checks, architecture and beginner-to-advanced/run documentation, CMake and GitHub Actions workflow committed; verification pending)
+- [ ] 45–1000 — Not started; continue sequentially
 
 ### Python
 
