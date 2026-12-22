@@ -23,4 +23,4 @@ The project is dependency-free C++20. It does not parse calendar dates, fraction
 
 ## Verification record
 
-GitHub Actions DurationKit run #2 (run ID `50934741345`) completed successfully on 2026-12-22. The `build-test` job reported `success`: Release CMake configuration, strict-warning compilation, CTest regression tests, and the CLI smoke test all passed. This is hosted CI evidence; no new local execution is claimed in this verification update.
+GitHub Actions DurationKit run #3 (run ID `50943542475`, head commit `15b8653f32c198a6444e92eb4d93cdd515ad1b31`) completed successfully on 2026-12-22. The `build-test` job reported `success`: Release CMake configuration, strict-warning compilation, CTest regression tests, and the CLI smoke test all passed. This is hosted CI evidence; no new local execution is claimed in this verification update.
