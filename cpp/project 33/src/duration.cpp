@@ -40,7 +40,8 @@ std::string format_duration(std::chrono::milliseconds value) {
     auto remaining = value.count();
     if (remaining <= 0) return "0ms";
     std::string out;
-    for (const auto& unit : units) {
+    for (int i = 4; i >= 0; --i) {
+        const auto& unit = units[i];
         const auto amount = remaining / unit.multiplier;
         if (amount > 0) {
             out += std::to_string(amount);
