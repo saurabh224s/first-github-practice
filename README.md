@@ -283,12 +283,12 @@ GitHub Actions UriCodec run #3 (run ID `50902173524`, associated with follow-up 
 - [C++ Project 32 — UriCodec](cpp/project%2032/)
 
 
-## Active project: C++ Project 33 — DurationKit
+## Completed project: C++ Project 33 — DurationKit
 
 DurationKit parses compact non-negative duration strings using days, hours, minutes, seconds, and milliseconds, and formats millisecond values into canonical largest-to-smallest units. It includes a C++20 reusable library, CLI, CMake build, 11 regression checks, sample input, summary, architecture/working structure, beginner-to-advanced explanation, click-by-click Linux/Windows run guide, and GitHub Actions workflow at .github/workflows/durationkit.yml.
 
 ### Verification record
 
-Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedantic -Werror. The first test run caught a real formatter defect: units were emitted smallest-to-largest. The formatter was corrected to emit days through milliseconds; the rebuilt CTest suite passed 1/1 (11 checks), and the CLI smoke test for 1h30m15s250ms produced 5415250 ms (1h30m15s250ms). Hosted GitHub Actions verification is pending. Project 33 remains active; Project 34 has not started.
+Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedantic -Werror. The first test run caught a real formatter defect: units were emitted smallest-to-largest. The formatter was corrected to emit days through milliseconds; the rebuilt CTest suite passed 1/1 (11 checks), and the CLI smoke test for 1h30m15s250ms produced 5415250 ms (1h30m15s250ms). GitHub Actions DurationKit run #3 (run ID `50943542475`, head commit `15b8653f32c198a6444e92eb4d93cdd515ad1b31`) completed successfully on 2026-12-22. The `build-test` job concluded `success`; Release CMake configuration, strict-warning compilation, CTest regression tests, and the CLI smoke test all passed. This is hosted CI evidence; no new local execution is claimed in this update. Project 33 is complete; Project 34 has not started.
 
 - [C++ Project 33 — DurationKit](cpp/project%2033/)
