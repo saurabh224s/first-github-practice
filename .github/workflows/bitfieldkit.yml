@@ -1,0 +1,23 @@
+name: BitFieldKit
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - 'cpp/project 39/**'
+      - '.github/workflows/bitfieldkit.yml'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S "cpp/project 39" -B "cpp/project 39/build" -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build "cpp/project 39/build" --parallel
+      - name: Run regression tests
+        run: ctest --test-dir "cpp/project 39/build" --output-on-failure
+      - name: Check extraction CLI
+        run: test "$(cpp/project\ 39/build/bitfieldkit extract 218 1 3)" = "5"
+      - name: Check insertion CLI
+        run: test "$(cpp/project\ 39/build/bitfieldkit insert 0 4 4 10)" = "160"
