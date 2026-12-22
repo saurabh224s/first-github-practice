@@ -1,0 +1,31 @@
+name: BitFlagKit
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - "cpp/project 43/**"
+      - ".github/workflows/bitflagkit.yml"
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S "cpp/project 43" -B build-bitflagkit -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build-bitflagkit --parallel
+      - name: Run regression tests
+        run: ctest --test-dir build-bitflagkit --output-on-failure
+      - name: Check set operation
+        run: test "$(./build-bitflagkit/bitflagkit set 0 3)" = "8"
+      - name: Check test operation
+        run: test "$(./build-bitflagkit/bitflagkit test 8 3)" = "set"
+      - name: Reject invalid bit index
+        shell: bash
+        run: |
+          set +e
+          ./build-bitflagkit/bitflagkit set 0 64
+          status=$?
+          set -e
+          test "$status" -eq 2
