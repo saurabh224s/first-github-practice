@@ -8,5 +8,7 @@ if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
 endif()
 add_executable(tempforge tempforge.cpp)
 enable_testing()
-add_test(NAME tempforge_help COMMAND tempforge)
-set_tests_properties(tempforge_help PROPERTIES WILL_FAIL TRUE)
+add_test(NAME tempforge_cli_regressions
+  COMMAND ${CMAKE_COMMAND}
+    -DPROGRAM=$<TARGET_FILE:tempforge>
+    -P ${CMAKE_CURRENT_SOURCE_DIR}/check_cli.cmake)
