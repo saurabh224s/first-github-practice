@@ -1,0 +1,5 @@
+# Big-endian representation of 0x0102030405060708
+byteorder encode 72623859790382856 be
+
+# Decode the little-endian byte sequence 08 07 06 05 04 03 02 01
+byteorder decode 0807060504030201 le
