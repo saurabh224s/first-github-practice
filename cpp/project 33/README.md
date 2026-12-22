@@ -20,3 +20,7 @@ ctest --test-dir build --output-on-failure
 ```
 
 The project is dependency-free C++20. It does not parse calendar dates, fractional units, negative durations, or locale-specific text.
+
+## Verification record
+
+GitHub Actions DurationKit run #2 (run ID `50934741345`) completed successfully on 2026-12-22. The `build-test` job reported `success`: Release CMake configuration, strict-warning compilation, CTest regression tests, and the CLI smoke test all passed. This is hosted CI evidence; no new local execution is claimed in this verification update.
