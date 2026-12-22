@@ -1,0 +1,33 @@
+name: BitParity
+
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - "cpp/project 42/**"
+      - ".github/workflows/bitparity.yml"
+  workflow_dispatch:
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S "cpp/project 42" -B build-bitparity -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build-bitparity --parallel
+      - name: Run regression tests
+        run: ctest --test-dir build-bitparity --output-on-failure
+      - name: Check odd parity
+        run: test "$(./build-bitparity/bitparity 7)" = "odd"
+      - name: Check even parity
+        run: test "$(./build-bitparity/bitparity 15)" = "even"
+      - name: Reject negative input
+        shell: bash
+        run: |
+          set +e
+          ./build-bitparity/bitparity -1
+          status=$?
+          set -e
+          test "$status" -eq 2
