@@ -1,0 +1,33 @@
+name: BitRun
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - 'cpp/project 40/**'
+      - '.github/workflows/bitrun.yml'
+  pull_request:
+    paths:
+      - 'cpp/project 40/**'
+      - '.github/workflows/bitrun.yml'
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S "cpp/project 40" -B build-bitrun -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build-bitrun --parallel
+      - name: Run regression tests
+        run: ctest --test-dir build-bitrun --output-on-failure
+      - name: Check CLI known example
+        run: |
+          output="$(./build-bitrun/bitrun 60)"
+          test "$output" = "longest_ones=4 longest_zeros=4 one_runs=1 zero_runs=2"
+      - name: Check invalid input exit code
+        run: |
+          set +e
+          ./build-bitrun/bitrun 12x
+          code=$?
+          set -e
+          test "$code" -eq 2
