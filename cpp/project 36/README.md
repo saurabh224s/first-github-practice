@@ -62,7 +62,7 @@ The library initializes the register to all ones. For each byte it XORs the byte
 
 ## Tests
 
-The regression executable checks the standard `123456789` vector, empty input, a binary byte sequence containing NUL/high-bit values, and deterministic output. The standard known vector is `0xCBF43926`.
+The regression executable checks two standard known vectors (`123456789` → `0xCBF43926` and `hello` → `0x3610A686`), empty input, and a binary byte sequence containing NUL/high-bit values.
 
 ## Scope and limitations
 
