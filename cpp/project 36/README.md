@@ -70,4 +70,4 @@ The CLI accepts one text argument; shell quoting is needed for spaces. The libra
 
 ## Verification status
 
-Source, CMake, tests, sample, and this guide are committed. Local compilation and test execution have not yet been performed in this work session. Completion is pending an actual successful build and test run, including the hosted workflow.
+Source, CMake, tests, sample, and this guide are committed. In this session, the fetched library and current four-check test source were compiled with GNU C++20 using `-Wall -Wextra -Wpedantic -Werror`; all four checks passed. The CLI was compiled with the same strict flags and the `123456789` smoke check returned `CBF43926`. GitHub Actions run #1 (run ID `50989479742`) completed successfully for the initial project revision, including Release configuration, strict-warning build, CTest, and CLI known-vector check. The second known-vector regression was committed after that run, so the latest revision still needs a fresh hosted workflow result before the project can be marked complete.
