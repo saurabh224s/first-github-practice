@@ -293,6 +293,7 @@ DurationKit parses compact non-negative duration strings using days, hours, minu
 
 Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedantic -Werror. The first test run caught a real formatter defect: units were emitted smallest-to-largest. The formatter was corrected to emit days through milliseconds; the rebuilt CTest suite passed 1/1 (11 checks), and the CLI smoke test for 1h30m15s250ms produced 5415250 ms (1h30m15s250ms). GitHub Actions DurationKit run #3 (run ID `50943542475`, head commit `15b8653f32c198a6444e92eb4d93cdd515ad1b31`) completed successfully on 2026-12-22. The `build-test` job concluded `success`; Release CMake configuration, strict-warning compilation, CTest regression tests, and the CLI smoke test all passed. This is hosted CI evidence; no new local execution is claimed in this update. Project 33 is complete; Project 34 has not started.
 
-- [C++ Project 36 — CRC32Kit](cpp/project%2036/)\n- [C++ Project 35 — ByteOrder](cpp/project%2035/)
+- [C++ Project 36 — CRC32Kit](cpp/project%2036/)
+- [C++ Project 35 — ByteOrder](cpp/project%2035/)
 - [C++ Project 34 — TempForge](cpp/project%2034/)
 - [C++ Project 33 — DurationKit](cpp/project%2033/)
