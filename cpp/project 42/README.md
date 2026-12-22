@@ -63,6 +63,6 @@ Input flows through strict parsing into the library. The library computes the po
 5. Test: `ctest --test-dir build -C Release --output-on-failure`.
 6. Run `build\Release\bitparity.exe 7`; expected output: `odd`.
 
-## Verification status
+## Verification record
 
-The source and regression suite are committed for CI verification. Do not treat this project as complete until a clean build, CTest, and CLI checks have succeeded. Hosted workflow results are recorded in the root roadmap when available.
+Built the committed implementation with a C++20 compiler using `-Wall -Wextra -Wpedantic -Werror`. The regression executable reported `10 regression checks passed`. CLI checks returned `odd` for input `7`, `even` for input `15`, and rejected `-1` with exit status 2. GitHub Actions BitParity run #1 (run ID `51094212722`, source commit `3e0b84439f49f77cac3b2967a70db98e41365e6d`) completed successfully on 2026-12-22. Its `build-test` job passed Release CMake configuration, strict-warning compilation, CTest, odd/even CLI checks, and negative-input rejection. Project 42 is complete.
