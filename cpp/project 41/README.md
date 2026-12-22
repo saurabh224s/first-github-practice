@@ -66,4 +66,4 @@ Rotations use shifts and OR after reducing the count modulo 64. A zero effective
 
 ## Verification record
 
-Source and regression tests have been committed. GitHub Actions BitRotateKit run #1 (run ID `51081179280`) was triggered by the workflow commit on 2026-12-22. At the latest inspection, its `build-test` job was in progress at Release CMake configuration; compilation, CTest, and CLI checks were pending. No local build or CTest run is claimed in this repository update. Mark the project complete only after the hosted run finishes successfully and its steps are checked.
+Source and regression tests have been committed. GitHub Actions BitRotateKit run #1 (run ID `51081179280`) completed successfully on 2026-12-22. The `build-test` job conclusion was `success`; Release CMake configuration, strict-warning compilation, CTest regression suite, CLI rotation, CLI bit reversal, and invalid-input exit-code verification all completed successfully. This is hosted CI evidence; no separate local build is claimed in this update.
