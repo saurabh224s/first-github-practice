@@ -2,6 +2,7 @@
 #include <charconv>
 #include <cstdint>
 #include <iostream>
+#include <optional>
 #include <string_view>
 #include <system_error>
 namespace {
