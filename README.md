@@ -53,7 +53,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 45 — AlignKit (complete; C++20 checked power-of-two alignment library/CLI, CMake, 13 regression checks, architecture and beginner-to-advanced/run documentation; GitHub Actions runs #2 `51134681030` and #3 `51134789367` both succeeded on 2026-12-22: Release configuration, strict-warning build, CTest, align-up/down/check CLI examples, overflow rejection, invalid-alignment rejection, and final job cleanup all passed; no separate local run claimed)
 - [x] 46 — BitWindow (complete; dependency-free C++20 64-bit mask library/CLI, CMake, 14 always-active regression checks, summary, architecture, beginner-to-advanced explanation, and click-by-click run guide; GitHub Actions run #1 `51159850824` succeeded on 2026-12-22: Release configuration, strict-warning build, CTest, low/range/highest-bit CLI checks, invalid-range rejection, and final job cleanup passed)
 - [x] 47 — BitHamming (complete; C++20 Hamming-distance library/CLI, nine regression checks, summary, architecture, beginner-to-advanced explanation, and click-by-click run guide; GNU C++ 14.2.0 Release build and CTest 1/1 passed locally on 2026-12-23; GitHub Actions run #1 `51185420370` succeeded with strict-warning build, CTest, known/max-distance CLI, and invalid-input rejection)
-- [ ] 48–1000 — Not started; continue sequentially
+- [ ] 48 — BitBounds (active; C++20 source, CLI, CMake, 13 regression checks, architecture and run guide committed; local GNU C++ 14.2.0 Release build, CTest 1/1, and three CLI smoke checks passed; hosted GitHub Actions pending)
+- [ ] 49–1000 — Not started; continue sequentially
 
 ### Python
 
@@ -179,6 +180,8 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
+- [C++ Project 48 — BitBounds](cpp/project%2048/)
+- [C++ Project 47 — BitHamming](cpp/project%2047/)
 - [C++ Project 46 — BitWindow](cpp/project%2046/)
 - [C++ Project 45 — AlignKit](cpp/project%2045/)
 - [C++ Project 44 — BitScanKit](cpp/project%2044/)
