@@ -65,3 +65,8 @@ After that correction, I rebuilt the fetched repository source locally with GNU 
 
 ## Scope and limitations
 The utility operates on unsigned 64-bit values and decimal CLI input. Offsets are zero-based from the least-significant bit. It does not define signed bit-field semantics, byte ordering, or serialization formats.
+
+
+### CI hardening increment — 2026-12-22
+
+The BitFieldKit workflow was hardened in commit `358c28d407ebe6fc1cc70bd3a686dbeefbad50d7`: executable paths containing the project-directory space are now quoted, and hosted checks additionally cover full-width 64-bit extraction, invalid-range exit code 2, and oversized-field rejection (exit code 2). The workflow file was fetched back and inspected after the commit. GitHub's commit-to-workflow lookup has not yet returned a BitFieldKit run for this commit, so these new workflow checks are pending and are not reported as passed. The previously recorded local Release/CTest verification remains valid for the corrected source and regression suite.
