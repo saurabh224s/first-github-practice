@@ -59,7 +59,9 @@ Data flow: parse unsigned input → validate offset/width → construct a width-
 7. Confirm output `5`.
 
 ## Verification record
-The first hosted GitHub Actions run (#1, run ID `51021789454`) configured and compiled the Release build with strict warnings, but CTest exposed an incorrect expected value in the neighbor-preservation regression: clearing bits 4–7 of `0xffff` yields `0xff0f`, not `0xf00f`. The implementation was correct; the test expectation was corrected in commit `3b66239e5b70a5668d829671caf57a8dbc2d6eab`. The rerun has not yet been observed, so this project remains active and is not marked complete.
+The first hosted GitHub Actions run (#1, run ID `51021789454`) configured and compiled the Release build with strict warnings, but CTest exposed an incorrect expected value in the neighbor-preservation regression: clearing bits 4–7 of `0xffff` yields `0xff0f`, not `0xf00f`. The implementation was correct; the test expectation was corrected in commit `3b66239e5b70a5668d829671caf57a8dbc2d6eab`.
+
+After that correction, I rebuilt the fetched repository source locally with GNU C++ 14.2.0 in Release mode. Compilation succeeded, CTest passed 1/1 (all 10 checks), and the CLI smoke checks returned `5` for extraction and `160` for insertion. A workflow-triggering commit `2668e39228ca302f34a80b1b671ff4ef83095064` was pushed, but GitHub's workflow-run lookup has not yet returned a run for that commit. Hosted verification therefore remains pending; the project is still active.
 
 ## Scope and limitations
 The utility operates on unsigned 64-bit values and decimal CLI input. Offsets are zero-based from the least-significant bit. It does not define signed bit-field semantics, byte ordering, or serialization formats.
