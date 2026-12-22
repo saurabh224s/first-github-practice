@@ -66,4 +66,4 @@ Rotations use shifts and OR after reducing the count modulo 64. A zero effective
 
 ## Verification record
 
-Source and regression tests have been committed. Verification is pending: no local build or CTest run is claimed in this repository update, and hosted GitHub Actions status has not yet been confirmed.
+Source and regression tests have been committed. GitHub Actions BitRotateKit run #1 (run ID `51081179280`) was triggered by the workflow commit on 2026-12-22. At the latest inspection, its `build-test` job was in progress at Release CMake configuration; compilation, CTest, and CLI checks were pending. No local build or CTest run is claimed in this repository update. Mark the project complete only after the hosted run finishes successfully and its steps are checked.
