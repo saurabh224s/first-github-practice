@@ -1,0 +1,35 @@
+name: BitRotateKit
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - 'cpp/project 41/**'
+      - '.github/workflows/bitrotatekit.yml'
+  pull_request:
+    paths:
+      - 'cpp/project 41/**'
+      - '.github/workflows/bitrotatekit.yml'
+  workflow_dispatch:
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S "cpp/project 41" -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build --parallel
+      - name: Run regression suite
+        run: ctest --test-dir build --output-on-failure
+      - name: Verify CLI rotation
+        run: test "$(./build/bitrotatekit left 1)" = "2"
+      - name: Verify CLI bit reversal
+        run: test "$(./build/bitrotatekit reverse 1)" = "9223372036854775808"
+      - name: Verify invalid input rejection
+        run: |
+          set +e
+          ./build/bitrotatekit left -1
+          code=$?
+          set -e
+          test "$code" -eq 2
