@@ -1,0 +1,33 @@
+name: BitWindow
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - "cpp/project 46/**"
+      - ".github/workflows/bitwindow.yml"
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S "cpp/project 46" -B build-bitwindow -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build-bitwindow --parallel
+      - name: Run regression tests
+        run: ctest --test-dir build-bitwindow --output-on-failure
+      - name: Check low mask
+        run: test "$(./build-bitwindow/bitwindow low 4)" = "0x000000000000000f"
+      - name: Check range mask
+        run: test "$(./build-bitwindow/bitwindow range 4 4)" = "0x00000000000000f0"
+      - name: Check highest bit
+        run: test "$(./build-bitwindow/bitwindow range 63 1)" = "0x8000000000000000"
+      - name: Reject invalid range
+        shell: bash
+        run: |
+          set +e
+          ./build-bitwindow/bitwindow range 63 2
+          status=$?
+          set -e
+          test "$status" -eq 2
