@@ -23,7 +23,7 @@ jobs:
       - name: Check CLI known example
         run: |
           output="$(./build-bitrun/bitrun 60)"
-          test "$output" = "longest_ones=4 longest_zeros=60 one_runs=1 zero_runs=1"
+          test "$output" = "longest_ones=4 longest_zeros=58 one_runs=1 zero_runs=2"
       - name: Check invalid input exit code
         run: |
           set +e
