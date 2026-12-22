@@ -41,7 +41,9 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 33 — DurationKit (complete; C++20 duration parser/formatter, reusable library, CLI, CMake, 11 regression checks, sample, architecture, beginner-to-advanced explanation, and click-by-click run guide committed; local Release build and CTest 1/1 passed after correcting formatter unit order; GitHub Actions run #2 `50934741345` succeeded on 2026-12-22: Release configure, strict-warning build, CTest, and CLI smoke test all passed)
 - [x] 34 — TempForge (complete; C++20 CLI, strict numeric/scale validation, absolute-zero enforcement, 15 CLI regression scenarios, architecture and beginner-to-advanced/run documentation; GNU C++ 14.2.0 Release build and CTest 1/1 passed locally; GitHub Actions run #6 `50962870431` succeeded on 2026-12-22)
 - [x] 35 — ByteOrder (complete; C++20 endian encoder/decoder, CLI, CMake, 10 always-active regression checks, sample, architecture, beginner-to-advanced explanation, and click-by-click run guide; GitHub Actions run #2 `50971869780` succeeded on 2026-12-22: Release configure, strict-warning build, CTest, big/little-endian CLI checks, and malformed-hex rejection passed)
-- [x] 36 — CRC32Kit (complete; C++20 CRC-32/ISO-HDLC library and CLI, CMake, four regression checks, sample, architecture, beginner-to-advanced explanation and click-by-click guide; GNU C++20 strict-warning compile, all four checks and CLI known-vector smoke test passed locally; GitHub Actions run #2 `50989529862` succeeded after the second known-vector regression was committed)\n- [ ] 37–1000 — Not started; continue sequentially
+- [x] 36 — CRC32Kit (complete; C++20 CRC-32/ISO-HDLC library and CLI, CMake, four regression checks, sample, architecture, beginner-to-advanced explanation and click-by-click guide; GNU C++20 strict-warning compile, all four checks and CLI known-vector smoke test passed locally; GitHub Actions run #2 `50989529862` succeeded after the second known-vector regression was committed)
+- [ ] 37 — Adler32Kit (active; C++20 Adler-32 library with incremental binary-safe API, CLI, CMake, seven regression scenarios, sample, summary, architecture, beginner-to-advanced explanation, click-by-click guide, and GitHub Actions workflow committed; local GNU C++ 14.2.0 Release build and CTest 1/1 passed; hosted workflow verification pending)
+- [ ] 38–1000 — Not started; continue sequentially
 
 ### Python
 
@@ -293,6 +295,7 @@ DurationKit parses compact non-negative duration strings using days, hours, minu
 
 Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedantic -Werror. The first test run caught a real formatter defect: units were emitted smallest-to-largest. The formatter was corrected to emit days through milliseconds; the rebuilt CTest suite passed 1/1 (11 checks), and the CLI smoke test for 1h30m15s250ms produced 5415250 ms (1h30m15s250ms). GitHub Actions DurationKit run #3 (run ID `50943542475`, head commit `15b8653f32c198a6444e92eb4d93cdd515ad1b31`) completed successfully on 2026-12-22. The `build-test` job concluded `success`; Release CMake configuration, strict-warning compilation, CTest regression tests, and the CLI smoke test all passed. This is hosted CI evidence; no new local execution is claimed in this update. Project 33 is complete; Project 34 has not started.
 
+- [C++ Project 37 — Adler32Kit](cpp/project%2037/)
 - [C++ Project 36 — CRC32Kit](cpp/project%2036/)
 - [C++ Project 35 — ByteOrder](cpp/project%2035/)
 - [C++ Project 34 — TempForge](cpp/project%2034/)
