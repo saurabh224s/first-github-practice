@@ -1,0 +1,25 @@
+name: TempForge
+on:
+  push:
+    paths:
+      - 'cpp/project 34/**'
+      - '.github/workflows/tempforge.yml'
+  pull_request:
+    paths:
+      - 'cpp/project 34/**'
+      - '.github/workflows/tempforge.yml'
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release
+        run: cmake -S 'cpp/project 34' -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build --parallel
+      - name: Run CTest
+        run: ctest --test-dir build --output-on-failure
+      - name: Verify Celsius to Fahrenheit
+        run: test "$(./build/tempforge 100 C F)" = '100.00 C = 212.00 F'
+      - name: Verify absolute-zero rejection
+        run: '! ./build/tempforge -274 C K'
