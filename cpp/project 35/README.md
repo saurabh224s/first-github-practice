@@ -81,6 +81,6 @@ The CTest executable uses always-active checks for big/little encoding and decod
 
 This project handles unsigned integers only. It does not inspect native memory, signed integer representations, floating-point values, arbitrary-width integers, or network protocols. The CLI accepts decimal integers and hexadecimal byte strings without separators.
 
-## Verification status
+## Verification record
 
-Source, tests, and build instructions are committed. Test results are reported only after the project is built and the CTest and CLI checks have actually run.
+GitHub Actions ByteOrder run #2 (run ID `50971869780`) completed successfully on 2026-12-22. The `build-test` job concluded `success`: Release CMake configuration, strict-warning compilation, CTest, big-endian CLI verification, little-endian CLI verification, and malformed-hexadecimal rejection all passed. The workflow job record reports success for each substantive step. This is hosted CI evidence; no separate local execution is claimed in this record. Project 35 is complete.
