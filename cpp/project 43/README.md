@@ -9,10 +9,12 @@ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build --parallel
 ctest --test-dir build --output-on-failure
 ./build/bitflagkit set 0 3
+./build/bitflagkit clear 15 1
+./build/bitflagkit toggle 8 3
 ./build/bitflagkit test 8 3
 ```
 
-Expected outputs are `8` and `set`.
+Expected outputs are `8`, `13`, `0`, and `set`.
 
 ## Summary and scope
 
@@ -28,7 +30,7 @@ Expected outputs are `8` and `set`.
 - `include/bitflagkit/bit_flag.hpp`: optional-returning public API.
 - `src/bit_flag.cpp`: validated bitwise operations.
 - `src/main.cpp`: CLI parsing, dispatch, and output.
-- `tests/test_bit_flag.cpp`: ten always-active regression checks.
+- `tests/test_bit_flag.cpp`: 14 always-active regression checks.
 - `CMakeLists.txt`: library, CLI, and CTest target.
 
 The CLI validates the integer and position before dispatch. The library checks the bit index before shifting, preventing undefined behavior from shifting a 64-bit value by 64 or more. Set uses OR, clear uses AND with a complemented mask, toggle uses XOR, and test uses AND.
@@ -37,9 +39,9 @@ The CLI validates the integer and position before dispatch. The library checks t
 
 **Beginner:** A bit is one binary digit. Positions start at zero from the right. For value 8 (binary 1000), bit 3 is set.
 
-**Intermediate:** Build a one-bit mask with `uint64_t{1} << position`. OR turns that bit on; AND with the inverse mask turns it off; XOR flips it; AND tests whether it is nonzero.
+**Intermediate:** Build a one-bit mask with `std::uint64_t{1} << position`. OR turns that bit on; AND with the inverse mask turns it off; XOR flips it; AND tests whether it is nonzero.
 
-**Advanced:** Shifting by the width of the promoted operand or more is undefined, so every operation validates `position < 64` before shifting. The API returns `std::optional` to distinguish an invalid index from a valid result of zero or false. The CLI uses `std::from_chars` and requires complete token consumption.
+**Advanced:** Shifting by the width of the promoted operand or more is undefined, so every operation validates `position < 64` before shifting. The API returns `std::optional` to distinguish an invalid index from a valid result of zero or false. The CLI uses `std::from_chars` and requires complete token consumption. Regression checks exercise both valid edge positions (0 and 63) and invalid position 64 for every operation.
 
 ## Click-by-click run guide
 
@@ -52,9 +54,10 @@ The CLI validates the integer and position before dispatch. The library checks t
 5. Build: `cmake --build build --parallel`.
 6. Test: `ctest --test-dir build --output-on-failure`.
 7. Run `./build/bitflagkit set 0 3`; expected output: `8`.
-8. Run `./build/bitflagkit test 8 3`; expected output: `set`.
+8. Run `./build/bitflagkit clear 15 1`; expected output: `13`.
 9. Run `./build/bitflagkit toggle 8 3`; expected output: `0`.
-10. Try position 64; the CLI should reject it with exit status 2.
+10. Run `./build/bitflagkit test 8 3`; expected output: `set`.
+11. Try position 64; the CLI should reject it with exit status 2.
 
 ### Windows (Visual Studio 2022)
 
