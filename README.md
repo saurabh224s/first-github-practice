@@ -48,7 +48,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 40 — BitRun (complete; C++20 64-bit bit-run analyzer with reusable library, CLI, CMake, six regression scenarios covering leading-zero runs and 64-bit boundaries, project summary, architecture, beginner-to-advanced explanation, and click-by-click run guide; initial CI failure traced to incorrect expected leading-zero run values and corrected in `269d1b5719c34c074910e2dc30f0a73f023ab3c8`; GitHub Actions run #8 `51055444358` succeeded on 2026-12-22: Release configure, strict-warning build, CTest, known-example CLI, and invalid-input exit-code checks all passed)
 - [x] 41 — BitRotateKit (complete; C++20 rotate-left/right, bit reversal, byte swap, CLI, CMake, 12 always-active regression checks, architecture, beginner-to-advanced explanation, and click-by-click run guide; GitHub Actions run #1 `51081179280` succeeded on 2026-12-22: Release configure, strict-warning build, CTest, rotation/reversal CLI checks, and invalid-input rejection passed)
 - [x] 42 — BitParity (complete; C++20 parity library and CLI, 10 regression checks, architecture, beginner-to-advanced explanation, and click-by-click run guide; strict-warning local compile and all 10 checks passed; CLI odd/even and invalid-input checks passed; GitHub Actions run #1 `51094212722` succeeded on 2026-12-22)
-- [ ] 43 — BitFlagKit (active; source, tests, documentation, and workflow committed; hosted verification pending)\n- [ ] 44–1000 — Not started; continue sequentially
+- [ ] 43 — BitFlagKit (active; source, tests, documentation, and workflow committed; hosted verification pending)
+- [ ] 44–1000 — Not started; continue sequentially
 
 ### Python
 
@@ -174,7 +175,8 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
-- [C++ Project 43 — BitFlagKit](cpp/project%2043/)\n- [C++ Project 42 — BitParity](cpp/project%2042/)
+- [C++ Project 43 — BitFlagKit](cpp/project%2043/)
+- [C++ Project 42 — BitParity](cpp/project%2042/)
 - [C++ Project 27 — DelimCheck](cpp/project%2027/)
 - [C++ Project 26 — PathWeave](cpp/project%2026/)
 - [C++ Project 25 — StreamStats](cpp/project%2025/)
