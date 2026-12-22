@@ -17,7 +17,7 @@ int main() {
         s.one_runs == 1 && s.zero_runs == 0, "all one bits");
   s = bitrun::analyze(0b00111100);
   check(s.longest_ones == 4 && s.longest_zeros == 4 &&
-        s.one_runs == 1 && s.zero_runs == 2, "single middle run");
+        s.one_runs == 1 && s.zero_runs == 1, "single middle run");
   s = bitrun::analyze(0b01010101);
   check(s.longest_ones == 1 && s.longest_zeros == 1 &&
         s.one_runs == 4 && s.zero_runs == 4, "alternating bits");
