@@ -178,7 +178,8 @@ Work is maintained on the development/project-series branch.
 ## Project links
 
 - [C++ Project 45 — AlignKit](cpp/project%2045/)
-- [C++ Project 44 — BitScanKit](cpp/project%2044/)\n- [C++ Project 43 — BitFlagKit](cpp/project%2043/)
+- [C++ Project 44 — BitScanKit](cpp/project%2044/)
+- [C++ Project 43 — BitFlagKit](cpp/project%2043/)
 - [C++ Project 42 — BitParity](cpp/project%2042/)
 - [C++ Project 27 — DelimCheck](cpp/project%2027/)
 - [C++ Project 26 — PathWeave](cpp/project%2026/)
