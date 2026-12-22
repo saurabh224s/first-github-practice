@@ -70,6 +70,6 @@ For enumeration, the implementation locates the lowest set bit with `std::countr
 
 **Local:** Built the fetched source with GNU C++ 14.2.0 in Release mode and strict warnings-as-errors. CMake configuration and compilation succeeded; CTest passed 1/1 (12 always-active checks). CLI checks returned first-set(40) = 3, first-clear(7) = 3, list(13) = 0,2,3, and first-set(0) = none. Malformed input was rejected with exit status 2.
 
-**Hosted:** GitHub Actions workflow has been triggered by the project commits. Its run is pending; hosted success is not claimed.
+**Hosted:** GitHub Actions BitScanKit run #1 (run ID `51123033408`) completed successfully on 2026-12-22. The `build-test` job concluded `success`; Release configuration, strict-warning build, CTest, first-set, first-clear, set-bit enumeration, zero-sentinel, and malformed-input checks all passed. Every substantive workflow step reported success.
 
-Project 44 remains active until hosted CI verification is complete.
+Project 44 is complete. Project 45 has not started.
