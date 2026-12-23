@@ -25,7 +25,7 @@ Encoding repeatedly emits the low seven bits and shifts the value right by seven
 
 A byte stores seven data bits plus one continuation flag. For 300, the encoded bytes are 0xAC 0x02: the first byte carries seven payload bits and sets its continuation bit; the second byte terminates the value.
 
-The encoder performs O(k) work and uses O(k) output space, where k is at most 10. The decoder performs O(k) time and O(1) auxiliary space. It rejects empty input, unterminated sequences, more than ten bytes, invalid tenth-byte payload/continuation, and trailing bytes. This API decodes one complete uint64 value, not a concatenated stream.
+The encoder performs O(k) work and uses O(k) output space, where k is at most 10. The decoder performs O(k) time and O(1) auxiliary space. It rejects empty input, unterminated sequences, more than ten bytes, invalid tenth-byte payload/continuation, and trailing bytes and non-canonical overlong encodings. This API decodes one complete uint64 value, not a concatenated stream.
 
 ## Build and run — click by click
 
@@ -44,4 +44,4 @@ This is unsigned LEB128, not Protocol Buffers ZigZag signed encoding. The CLI us
 
 ## Verification
 
-Source, CMake, and 12 regression scenarios are committed. Hosted GitHub Actions verification is pending; no passing test result is claimed until the workflow actually completes.
+Source, CMake, and 13 regression scenarios are committed. Hosted GitHub Actions verification is pending; no passing test result is claimed until the workflow actually completes.
