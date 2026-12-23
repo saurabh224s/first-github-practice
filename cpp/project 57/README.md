@@ -43,5 +43,5 @@ Push and pop are O(1); storage is O(capacity). This implementation is single-thr
 5. Test: `ctest --test-dir build -C Release --output-on-failure`.
 6. Run: `build\Release\ringbuffer_demo.exe`.
 
-## Verification status
-Source and regression checks are committed. Test execution and hosted CI are pending; no passing result is claimed.
+## Verification record
+The exact committed header, implementation, demo, tests, and CMake configuration were fetched from `development/project-series` and reproduced in a clean temporary directory. GNU C++ 14.2.0 Release configuration and strict-warning compilation (`-Wall -Wextra -Wpedantic -Werror`) succeeded; CTest passed 1/1, and the regression executable completed successfully. The demo printed `FIFO: 10 20 30` and `size=0 capacity=4`. This is an independent local build of the fetched source. A fresh GitHub Actions run for the RingBufferKit workflow has not yet been located, so hosted CI remains pending.
