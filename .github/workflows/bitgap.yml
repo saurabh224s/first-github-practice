@@ -1,0 +1,26 @@
+name: BitGap
+on:
+  push:
+    paths:
+      - 'cpp/project 50/**'
+      - '.github/workflows/bitgap.yml'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S "cpp/project 50" -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build --parallel
+      - name: Run regression tests
+        run: ctest --test-dir build --output-on-failure
+      - name: Check CLI examples
+        run: |
+          test "$(./build/bitgap 9)" = "2"
+          test "$(./build/bitgap 529)" = "4"
+          test "$(./build/bitgap 20)" = "1"
+      - name: Reject invalid input
+        run: |
+          if ./build/bitgap -1; then exit 1; else test "$?" -eq 2; fi
