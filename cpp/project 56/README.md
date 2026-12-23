@@ -50,3 +50,8 @@ No resize, serialization, complement relative to a universe, sparse representati
 ## Verification record
 
 The BitSetOps GitHub Actions workflow run #1 (run ID `51341655087`) completed successfully on 2026-12-23. Release CMake configuration, strict-warning compilation, CTest, and the demonstration all reported success. The regression executable contains 13 always-active checks covering union, intersection, difference, boundary indices, empty sets, and invalid inputs. The workflow was run against the project implementation; a follow-up commit corrected only the test program's printed check-count label from 12 to 13. A fresh workflow run against that final documentation/test-label commit is still required before marking Project 56 complete.
+
+
+## Final verification refresh
+
+A fresh push-triggered GitHub Actions run is required after the regression executable's output label was corrected to report all 13 checks. The earlier successful run predates that label-only test-source correction.
