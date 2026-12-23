@@ -1,0 +1,47 @@
+# C++ Project 56 — BitSetOps
+
+BitSetOps implements fixed-universe set algebra with packed 64-bit words. It provides union, intersection, difference, membership, insertion, and population count.
+
+## Summary
+Two sets share a universe size. Union keeps elements present in either set; intersection keeps elements in both; difference keeps elements in the left set but not the right. A mismatched universe is rejected rather than silently truncating.
+
+## Architecture
+The public `BitSet` owns a logical size and a vector of 64-bit words. Element i maps to word i/64 and mask 1ULL << (i%64). Each algebra operation allocates a result and combines corresponding words with OR, AND, or AND-NOT. Padding bits remain zero because only valid indices can be inserted.
+
+## Beginner example
+For A={1,3,5,8} and B={3,4,8,9}: union has 6 elements, intersection has 2, and A−B has {1,5}. The demo prints the three result counts.
+
+## Advanced notes
+- Operations take O(ceil(n/64)) time and allocate O(ceil(n/64)) result storage.
+- Membership and insertion are O(1).
+- The API uses value semantics; inputs are not modified.
+- Sets with different universe sizes throw std::invalid_argument.
+- This is not a dynamically growing container and is not thread-safe.
+
+## Click-by-click run guide
+### Linux/macOS
+1. Install GCC 11+ or Clang 14+ and CMake 3.20+.
+2. Clone the repository and check out `development/project-series`.
+3. Open a terminal in `cpp/project 56`.
+4. Configure: `cmake -S . -B build -DCMAKE_BUILD_TYPE=Release`.
+5. Build: `cmake --build build --parallel`.
+6. Test: `ctest --test-dir build --output-on-failure`.
+7. Run: `./build/bitsetops_demo`.
+
+### Windows
+1. Install Visual Studio 2022 with the C++ workload and CMake.
+2. Open Developer PowerShell in `cpp\project 56`.
+3. Configure: `cmake -S . -B build`.
+4. Build: `cmake --build build --config Release`.
+5. Test: `ctest --test-dir build -C Release --output-on-failure`.
+6. Run: `build\Release\bitsetops_demo.exe`.
+
+## Working structure
+- `include/bitsetops/bit_set.hpp`: public API.
+- `src/bit_set.cpp`: storage and set operations.
+- `src/main.cpp`: demonstration.
+- `tests/test_bit_set.cpp`: always-active regression checks.
+- `CMakeLists.txt`: library, demo, and CTest targets.
+
+## Scope
+No resize, serialization, complement relative to a universe, sparse representation, or concurrent mutation.
