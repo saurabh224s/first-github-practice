@@ -15,5 +15,5 @@ int main() {
  CHECK(h.push(8)); CHECK(h.pop(out) && out==8); CHECK(h.pop(out) && out==2);
  CHECK(h.empty()); CHECK(h.push(1)); h.clear();
  CHECK(h.empty() && !h.pop(out) && out==2);
- std::cout << "16 checks passed\n";
+ std::cout << "15 checks passed\n";
 }
