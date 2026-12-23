@@ -1,0 +1,20 @@
+name: BitSetOps
+on:
+  push:
+    branches: [development/project-series]
+    paths: ['cpp/project 56/**', '.github/workflows/bitsetops.yml']
+  pull_request:
+    paths: ['cpp/project 56/**', '.github/workflows/bitsetops.yml']
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S "cpp/project 56" -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build --parallel
+      - name: Run regression tests
+        run: ctest --test-dir build --output-on-failure
+      - name: Run demonstration
+        run: ./build/bitsetops_demo
