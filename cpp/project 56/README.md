@@ -45,3 +45,8 @@ For A={1,3,5,8} and B={3,4,8,9}: union has 6 elements, intersection has 2, and A
 
 ## Scope
 No resize, serialization, complement relative to a universe, sparse representation, or concurrent mutation.
+
+
+## Verification record
+
+The BitSetOps GitHub Actions workflow run #1 (run ID `51341655087`) completed successfully on 2026-12-23. Release CMake configuration, strict-warning compilation, CTest, and the demonstration all reported success. The regression executable contains 13 always-active checks covering union, intersection, difference, boundary indices, empty sets, and invalid inputs. The workflow was run against the project implementation; a follow-up commit corrected only the test program's printed check-count label from 12 to 13. A fresh workflow run against that final documentation/test-label commit is still required before marking Project 56 complete.
