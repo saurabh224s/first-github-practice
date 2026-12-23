@@ -29,3 +29,8 @@ A bitset is a row of zeroes and ones. Rank answers “how many ones have appeare
 
 ## Scope
 The utility operates on one unsigned 64-bit value, not arbitrary-length bit vectors. Rank positions are inclusive and range from 0 to 63. Select ordinals are zero-based. Invalid input exits with status 2.
+
+
+## Verification record
+
+Built locally with GNU C++ 14.2.0 in Release mode using strict warnings. CTest passed 1/1 (ten always-active checks); CLI smoke checks returned rank(53,4)=3 and select(88,2)=6. GitHub Actions BitRank run #1 (run ID `51218329971`) completed successfully on 2026-12-23. The `build-test` job reported success for checkout, Release CMake configuration, build, CTest, CLI smoke tests, post-checkout cleanup, and job completion.
