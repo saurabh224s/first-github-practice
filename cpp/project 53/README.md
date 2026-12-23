@@ -44,4 +44,4 @@ This is unsigned LEB128, not Protocol Buffers ZigZag signed encoding. The CLI us
 
 ## Verification
 
-Source, CMake, and 13 regression scenarios are committed. Hosted GitHub Actions verification is pending; no passing test result is claimed until the workflow actually completes.
+GitHub Actions VarIntKit run #3 (run ID `51285087973`, checked 2026-12-23) completed successfully. The `build-test` job concluded `success`: Release CMake configuration, strict-warning compilation, CTest regression suite, CLI encode/decode checks (`300` ↔ `AC 02`), and malformed/non-canonical input rejection all passed. The 13 regression scenarios ran in the hosted build. This is hosted CI evidence; no separate local execution is claimed.
