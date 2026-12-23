@@ -54,7 +54,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 46 — BitWindow (complete; dependency-free C++20 64-bit mask library/CLI, CMake, 14 always-active regression checks, summary, architecture, beginner-to-advanced explanation, and click-by-click run guide; GitHub Actions run #1 `51159850824` succeeded on 2026-12-22: Release configuration, strict-warning build, CTest, low/range/highest-bit CLI checks, invalid-range rejection, and final job cleanup passed)
 - [x] 47 — BitHamming (complete; C++20 Hamming-distance library/CLI, nine regression checks, summary, architecture, beginner-to-advanced explanation, and click-by-click run guide; GNU C++ 14.2.0 Release build and CTest 1/1 passed locally on 2026-12-23; GitHub Actions run #1 `51185420370` succeeded with strict-warning build, CTest, known/max-distance CLI, and invalid-input rejection)
 - [x] 48 — BitBounds (complete; dependency-free C++20 power-of-two classification/floor/ceiling library and CLI, CMake, 13 always-active regression checks, architecture, beginner-to-advanced explanation, and click-by-click run guide; GitHub Actions run #1 `51196140642` succeeded on 2026-12-23: Release configure, strict-warning build, CTest, CLI smoke tests, and final job cleanup passed; no separate local run claimed)
-- [x] 49 — BitRank (complete; C++20 rank/select library and CLI, CMake, ten always-active regression checks, architecture, beginner-to-advanced explanation, and click-by-click run guide; GNU C++ 14.2.0 Release build and CTest 1/1 passed locally; rank/select CLI smoke checks passed; GitHub Actions run #1 `51218329971` succeeded on 2026-12-23)\n- [x] 50 — BitGap (complete; dependency-free C++20 binary-gap library/CLI, ten always-active regression checks, architecture, beginner-to-advanced explanation, and click-by-click run guide; GitHub Actions run #1 `51227509831` succeeded on 2026-12-23: Release configure, strict-warning build, CTest, three CLI examples, and invalid-input rejection passed; no separate local run claimed)
+- [x] 49 — BitRank (complete; C++20 rank/select library and CLI, CMake, ten always-active regression checks, architecture, beginner-to-advanced explanation, and click-by-click run guide; GNU C++ 14.2.0 Release build and CTest 1/1 passed locally; rank/select CLI smoke checks passed; GitHub Actions run #1 `51218329971` succeeded on 2026-12-23)
+- [x] 50 — BitGap (complete; dependency-free C++20 binary-gap library/CLI, ten always-active regression checks, architecture, beginner-to-advanced explanation, and click-by-click run guide; GitHub Actions run #1 `51227509831` succeeded on 2026-12-23: Release configure, strict-warning build, CTest, three CLI examples, and invalid-input rejection passed; no separate local run claimed)
 - [ ] 51–1000 — Not started; continue sequentially
 
 ### Python
@@ -181,7 +182,9 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
-- [C++ Project 50 — BitGap](cpp/project%2050/)\n- [C++ Project 49 — BitRank](cpp/project%2049/)\n- [C++ Project 48 — BitBounds](cpp/project%2048/)
+- [C++ Project 50 — BitGap](cpp/project%2050/)
+- [C++ Project 49 — BitRank](cpp/project%2049/)
+- [C++ Project 48 — BitBounds](cpp/project%2048/)
 - [C++ Project 47 — BitHamming](cpp/project%2047/)
 - [C++ Project 46 — BitWindow](cpp/project%2046/)
 - [C++ Project 45 — AlignKit](cpp/project%2045/)
@@ -314,7 +317,9 @@ DurationKit parses compact non-negative duration strings using days, hours, minu
 
 Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedantic -Werror. The first test run caught a real formatter defect: units were emitted smallest-to-largest. The formatter was corrected to emit days through milliseconds; the rebuilt CTest suite passed 1/1 (11 checks), and the CLI smoke test for 1h30m15s250ms produced 5415250 ms (1h30m15s250ms). GitHub Actions DurationKit run #3 (run ID `50943542475`, head commit `15b8653f32c198a6444e92eb4d93cdd515ad1b31`) completed successfully on 2026-12-22. The `build-test` job concluded `success`; Release CMake configuration, strict-warning compilation, CTest regression tests, and the CLI smoke test all passed. This is hosted CI evidence; no new local execution is claimed in this update. Project 33 is complete; Project 34 has not started.
 
-- [C++ Project 41 — BitRotateKit](cpp/project%2041/)\n- [C++ Project 38 — BitCountKit](cpp/project%2038/)\n- [C++ Project 37 — Adler32Kit](cpp/project%2037/)
+- [C++ Project 41 — BitRotateKit](cpp/project%2041/)
+- [C++ Project 38 — BitCountKit](cpp/project%2038/)
+- [C++ Project 37 — Adler32Kit](cpp/project%2037/)
 - [C++ Project 36 — CRC32Kit](cpp/project%2036/)
 - [C++ Project 35 — ByteOrder](cpp/project%2035/)
 - [C++ Project 34 — TempForge](cpp/project%2034/)
