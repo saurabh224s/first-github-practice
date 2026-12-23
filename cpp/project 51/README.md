@@ -21,9 +21,17 @@ A 64-bit integer has positions 0 through 63. Reversal maps input bit position i 
 4. Build: `cmake --build build --config Release`.
 5. Test: `ctest --test-dir build --output-on-failure`.
 6. Run: `./build/bitreverse 1`; expected output is `9223372036854775808`.
-7. On Windows, run `build\Release\bitreverse.exe 1`.
+7. On Windows, run `build\\Release\\bitreverse.exe 1`.
 
 Invalid, signed, negative, extra, or out-of-range arguments are rejected with exit status 2. The tool reverses exactly 64 bits; it does not reverse variable-length text.
 
-## Verification
-Tests are committed. Execution results will be recorded only after a real local or hosted run completes.
+## Verification record — 2026-12-23
+
+- Independently fetched the committed CMake configuration, public header, implementation, CLI, and regression test source from `development/project-series` and built that exact source in a clean temporary directory with GNU C++ 14.2.0.
+- Release CMake configure and strict-warning compilation completed successfully.
+- CTest: 1/1 test executable passed; its eight always-active regression checks passed.
+- CLI checks passed for inputs `1`, `9223372036854775808`, and `0`.
+- Negative input `-1` and overflow input `18446744073709551616` were rejected with exit status 2.
+- GitHub Actions run #1, run ID `51245345892`, completed with conclusion `success` on 2026-12-23. The build-test job's Release configure, strict-warning build, regression test, and CLI steps all reported success.
+
+Project 51 is complete. Project 52 has not started.
