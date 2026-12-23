@@ -1,0 +1,25 @@
+name: VarIntKit
+on:
+  push:
+    paths:
+      - 'cpp/project 53/**'
+      - '.github/workflows/varintkit.yml'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release
+        run: cmake -S "cpp/project 53" -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build --parallel
+      - name: Run regression tests
+        run: ctest --test-dir build --output-on-failure
+      - name: Check CLI encode/decode
+        run: |
+          test "$(./build/varintkit encode 300)" = "AC 02"
+          test "$(./build/varintkit decode AC02)" = "300"
+      - name: Reject malformed input
+        run: |
+          if ./build/varintkit decode 8000; then exit 1; else test "$?" -eq 2; fi
