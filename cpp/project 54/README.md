@@ -28,7 +28,7 @@ caller / demo CLI
 
 ## Beginner walkthrough
 
-A width of 3 and value 5 means binary `101`. Writing value 3 at width 2 appends `11`, producing the bit sequence `10111`. The first byte becomes `10111000` (`0xB8`); the remaining bits occupy the high five positions of the next byte. The reader must be given the exact bit count (not the padded byte capacity).
+A width of 3 and value 5 means binary `101`. Writing value 3 at width 2 appends `11`, producing the bit sequence `10111`. The first byte becomes `10111101` (`0xBD`); the remaining five bits are padded with three zero bits to form `00101000` (`0x28`). The reader must be given the exact bit count (not the padded byte capacity).
 
 ## Advanced notes
 
