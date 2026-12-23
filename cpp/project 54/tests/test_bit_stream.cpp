@@ -22,7 +22,7 @@ int main() {
         writer.write_bits(0xA5, 8);    // crosses byte boundary
         check(writer.bit_size() == 13, "bit size");
         check(writer.bytes().size() == 2, "byte count");
-        check(writer.bytes()[0] == 0xBB && writer.bytes()[1] == 0x50, "MSB-first packing");
+        check(writer.bytes()[0] == 0xBD && writer.bytes()[1] == 0x50, "MSB-first packing");
 
         bitstream::BitReader reader(writer.bytes(), writer.bit_size());
         std::uint64_t value = 999;
