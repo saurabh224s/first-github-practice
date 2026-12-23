@@ -24,4 +24,6 @@ A priority queue selects by priority rather than insertion order. Here the byte 
     size=0 capacity=8
 
 ## Scope and verification
-This is a single-threaded bounded byte heap, not a concurrent queue. Zero capacity throws invalid_argument. Implementation and test sources are committed; execution results remain pending until run against this revision.
+This is a single-threaded bounded byte heap, not a concurrent queue. Zero capacity throws `std::invalid_argument`.
+
+GitHub Actions run #1 (`51451223572`, workflow commit `906eb4b3709c7e6940e693b7d73ba68183362ebd`) completed successfully on 2026-12-23. The `build-test` job passed Release CMake configuration, strict-warning compilation, regression tests, demonstration execution, and job completion. This is hosted CI evidence; no separate local run is claimed. Project 60 is complete.
