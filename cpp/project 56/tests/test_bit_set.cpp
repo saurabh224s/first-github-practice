@@ -15,5 +15,5 @@ int main() {
  bool threw=false; try { a.set(130); } catch(const std::out_of_range&) { threw=true; } CHECK(threw);
  threw=false; try { (void)a.unite(BitSet(129)); } catch(const std::invalid_argument&) { threw=true; } CHECK(threw);
  BitSet edge(65); edge.set(64); CHECK(edge.unite(BitSet(65)).count()==1);
- std::cout<<"12 checks passed\n";
+ std::cout<<"13 checks passed\n";
 }
