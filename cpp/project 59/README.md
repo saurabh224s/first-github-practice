@@ -61,5 +61,11 @@ The vector reserves the maximum capacity during construction, so successful inse
 5. Test: `ctest --test-dir build -C Release --output-on-failure`
 6. Run: `build\Release\byteminheap_demo.exe`
 
+## Verification record
+
+GitHub Actions ByteMinHeap run #1 (run ID `51429853973`) completed successfully on 2026-12-24. The `build-test` job concluded `success`: checkout, Release CMake configuration, strict-warning compilation, regression tests, demonstration, and job completion all reported success. The workflow's regression-test step and demonstration step both completed successfully. This is hosted CI evidence. No separate local execution is claimed.
+
 ## Verification status
+
+Project source, regression tests, CMake configuration, and demonstration are committed. Hosted GitHub Actions verification is successful. No separate local run is claimed in this record. Project 59 is complete; Project 60 has not started.
 Source, tests, CMake, and this guide are committed. Execution has not yet been verified in this environment: the local shell could not resolve github.com for cloning, and the newly added GitHub Actions run has not yet been inspected. Do not treat this project as complete until the regression suite and demonstration execute successfully and CI is confirmed.
