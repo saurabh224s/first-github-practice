@@ -20,6 +20,7 @@ bool decode_u64(std::span<const std::uint8_t> bytes, std::uint64_t& value) noexc
     const bool more = (byte & 0x80U) != 0;
     if (!more) {
       if (i + 1 != bytes.size()) return false;
+      if (i != 0 && (byte & 0x7fU) == 0) return false;
       value = decoded;
       return true;
     }
