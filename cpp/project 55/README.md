@@ -56,3 +56,8 @@ A vector of 130 bits uses three 64-bit words. Setting indices 0, 64, and 129 set
 
 ## Scope
 No resizing, serialization, atomic operations, rank/select index, or boolean vector algebra. Those are intentionally separate concerns.
+
+
+## Verification record
+
+GitHub Actions BitVectorKit run #1 (run ID `51331840649`, commit `15582cd934485fad960b239c854e379d10eacd82`) completed successfully on 2026-12-23. The `build-test` job reported `success`: Release CMake configuration, strict-warning compilation, CTest (1/1 test target passed; 17 regression checks reported by the test executable), and the demonstration all succeeded. The demo printed `size=130 count=3`, `set indices: 0 64 129`, and `after flip count=2`. This is hosted CI evidence; no separate local repository build is claimed. Project 55 is complete; Project 56 has not started.
