@@ -61,7 +61,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 53 — VarIntKit (complete; unsigned LEB128 C++20 library/CLI, 13 regression scenarios, canonical/overflow validation, CMake, architecture, beginner-to-advanced explanation, and click-by-click run guide; GitHub Actions run #3 `51285087973` succeeded on 2026-12-23: Release configuration, strict-warning build, CTest, encode/decode CLI checks, and malformed-input rejection passed; no separate local run claimed)
 - [x] 54 — BitStreamKit (complete; C++20 MSB-first fixed-width bit-stream writer/reader, demo CLI, CMake, 14 regression checks, architecture, beginner-to-advanced explanation, and click-by-click run guide; GitHub Actions run #4 `51308898172` succeeded on 2026-12-23: Release configuration, strict-warning build, CTest 1/1, and demo output `bits=13 bytes=BD 28` verified)
 - [x] 55 — BitVectorKit (complete; C++20 dynamic bit vector with checked set/reset/flip/test, population count, and set-bit iteration; 17 regression checks; GitHub Actions run #1 `51331840649` succeeded on 2026-12-23: Release configuration, strict-warning build, CTest 1/1, and demo output verified)
-- [ ] 56–1000 — Not started; continue sequentially
+- [ ] 56 — BitSetOps (active; implementation, tests, documentation, and CI workflow committed; hosted verification pending)\n- [ ] 57–1000 — Not started; continue sequentially
 
 ### Python
 
