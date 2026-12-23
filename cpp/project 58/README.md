@@ -49,5 +49,5 @@ All four mutations are O(1); storage is O(capacity). The container stores bytes 
 5. Test: ctest --test-dir build -C Release --output-on-failure
 6. Run: build\Release\bytedeque_demo.exe
 
-## Verification status
-Initial implementation and regression checks are committed. Build/test results will be recorded only after execution against this exact revision.
+## Verification record
+Built the committed implementation locally with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedantic -Werror. CTest passed 1/1 and the executable reported 38 checks passed. The demonstration printed front-pop values 10 20 30 40 and back-pop values 8 7 6. GitHub Actions ByteDeque run #1 (run ID 51417149342, commit 0897a8364535cd7099241c29cab0d4e9098cc444) completed successfully on 2026-12-23. The build-test job's checkout, Release configure, strict-warning build, regression tests, demonstration, and job completion steps all succeeded.
