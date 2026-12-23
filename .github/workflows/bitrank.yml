@@ -1,0 +1,23 @@
+name: BitRank
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - 'cpp/project 49/**'
+      - '.github/workflows/bitrank.yml'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S "cpp/project 49" -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build build --parallel
+      - name: Test
+        run: ctest --test-dir build --output-on-failure
+      - name: CLI smoke tests
+        run: |
+          test "$(./build/bitrank rank 53 4)" = "3"
+          test "$(./build/bitrank select 88 2)" = "6"
