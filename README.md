@@ -63,7 +63,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 55 — BitVectorKit (complete; C++20 dynamic bit vector with checked set/reset/flip/test, population count, and set-bit iteration; 17 regression checks; GitHub Actions run #1 `51331840649` succeeded on 2026-12-23: Release configuration, strict-warning build, CTest 1/1, and demo output verified)
 - [x] 56 — BitSetOps (complete; fetched branch source independently built with GNU C++ 14.2.0 Release and strict warnings, CTest 1/1 and 13 checks passed; GitHub Actions run #5 `51366630386` succeeded on 2026-12-23 with Release configuration, strict-warning build, regression tests, and demo output `union=6 intersection=2 difference=2`)
 - [x] 57 — RingBufferKit (complete; C++20 fixed-capacity byte ring buffer, API, demo, CMake, regression tests, architecture/learning/run guide; exact committed source independently built with GNU C++ 14.2.0 Release and strict warnings, CTest 1/1 passed and demo output verified; GitHub Actions run #1 `51393166209` succeeded on 2026-12-23: checkout, Release configure, strict-warning build, regression tests, and demonstration all passed)
-- [ ] 58–1000 — Not started; continue sequentially
+- [ ] 58 — ByteDeque (active; implementation, tests, documentation, and CI workflow committed; verification pending)
+- [ ] 59–1000 — Not started; continue sequentially
 
 ### Python
 
