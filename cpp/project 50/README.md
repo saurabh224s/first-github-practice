@@ -24,3 +24,7 @@ A binary gap is a sequence of zeroes with a one on both sides. The algorithm sca
 7. On Windows, run `build\Release\bitgap.exe 529`.
 
 Invalid, signed, negative, or out-of-range input is rejected with exit status 2. The tool measures bits in a single uint64_t; it does not process arbitrary-length binary strings.
+
+## Verification record
+
+GitHub Actions BitGap run #1 (run ID `51227509831`) completed successfully on 2026-12-23. The `build-test` job conclusion was `success`: Release CMake configuration, strict-warning compilation, CTest regression tests, CLI examples for 9, 529, and 20, and negative-input rejection all passed. This is hosted CI evidence. No separate local execution is claimed.
