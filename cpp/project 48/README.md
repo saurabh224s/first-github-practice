@@ -38,3 +38,8 @@ A positive integer is a power of two when exactly one binary bit is set. The ide
 
 ## Scope and limitations
 Inputs are unsigned decimal integers only. The tool does not allocate memory or inspect machine addresses. Exit status is 0 for successful operations and 2 for invalid input, unsupported operations, zero floor/ceil, or ceil overflow.
+
+
+## Verification record
+
+GitHub Actions BitBounds run #1 (run ID `51196140642`) completed successfully on 2026-12-23. The `build-test` job conclusion was `success`. Checkout, Release CMake configuration, compilation, CTest, CLI smoke tests, post-checkout cleanup, and job completion all reported success. The project contains 13 always-active regression checks covering zero/one, powers of two, non-powers, the highest 64-bit power, `UINT64_MAX` floor behavior, and ceiling overflow. This record is based on the completed hosted workflow; no independent local execution is claimed.
