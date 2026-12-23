@@ -23,6 +23,8 @@ int main() {
   check(!varint::decode_u64(overflow,out)&&out==77,"tenth-byte overflow");
   const std::array<std::uint8_t,2> trailing{0x01,0x00};
   check(!varint::decode_u64(trailing,out)&&out==77,"trailing bytes rejected");
+  const std::array<std::uint8_t,2> overlong{0x80,0x00};
+  check(!varint::decode_u64(overlong,out)&&out==77,"non-canonical overlong encoding rejected");
   const std::array<std::uint8_t,10> continuation{0x80,0x80,0x80,0x80,0x80,0x80,0x80,0x80,0x80,0x80};
   check(!varint::decode_u64(continuation,out)&&out==77,"ten continuation bytes rejected");
   if(failures==0) std::cout<<checks<<" checks passed\n";
