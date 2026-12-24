@@ -44,3 +44,7 @@ Invalid ranks (zero or greater than the input size) and empty-input queries retu
 
 ## Verification record
 Implementation, demo, and ten regression checks are included. Verification is pending until the committed source is built and the test executable and CI workflow have actually run. Do not interpret the expected demonstration above as execution evidence.
+
+## Verification record
+
+Verified on 2026-12-24. A local GNU C++20 strict-warning compile (`-O2 -Wall -Wextra -Wpedantic -Werror`) executed the regression binary: **10 checks passed**. The local demo executed and printed `2nd-largest=33`. GitHub Actions run #1 (run ID `51508437435`, commit `bf7ef18d7541d39d611c78e3ca69c6092f39330f`) completed successfully: Release CMake configuration, strict-warning build, regression tests, demonstration, and job cleanup all passed. This combines local compiler/test evidence with hosted CMake/CTest workflow evidence.
