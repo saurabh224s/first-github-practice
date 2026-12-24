@@ -370,8 +370,8 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 
 ## Current roadmap checkpoint — 2026-12-25
 
-- Projects C++ 1–76 are recorded complete.
-- C++ Project 77 — ByteUnion is the active project; Project 78 has not started.
-- ByteUnion's previous hosted workflow run #2 (`51643225202`) succeeded on commit `a1771cb8dec5d0408535a79702b373c4ba3d6ea9`.
-- A fresh local GNU C++ 14.2.0 Release build with `-Wall -Wextra -Wpedantic -Werror` initially exposed misleading-indentation warnings in the equal-run scan. The source was corrected in commit `eeb689abfc4725e443d36c039c9329b3b0cd857e`; the corrected source then built successfully, CTest passed 1/1, all 13 regression checks passed, and the demo output was verified.
-- Hosted CI for the corrected source revision is pending. Do not mark Project 77 complete or begin Project 78 until that run succeeds and the verification record is updated.
+- C++ Projects 1–77 are recorded complete; Python Projects 1–1000 remain not started.
+- C++ Project 77 — ByteUnion is complete. Project 78 is the next project and has not started.
+- ByteUnion's corrected source revision (`eeb689abfc4725e443d36c039c9329b3b0cd857e`) passed a fresh local GNU C++ 14.2.0 Release build with `-Wall -Wextra -Wpedantic -Werror`, CTest 1/1, all 13 regression checks, and the demonstration.
+- GitHub Actions ByteUnion run #3 (`51652345328`, commit `eeb689abfc4725e443d36c039c9329b3b0cd857e)) completed successfully on 2026-12-24. Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed.
+- Project 77's README records the source correction and both local and hosted verification. Project 78 must not begin until Project 77's source, documentation, and available tests are complete; that gate is now satisfied.
