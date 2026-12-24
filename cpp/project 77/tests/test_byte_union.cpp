@@ -7,7 +7,7 @@
 namespace {
 int checks = 0;
 #define CHECK(expr) do { ++checks; if (!(expr)) { \
-    std::cerr << "FAIL: " #expr " at line " << __LINE__ << '\\n'; return 1; \
+    std::cerr << "FAIL: " #expr " at line " << __LINE__ << '\n'; return 1; \
 } } while (false)
 }
 
@@ -38,5 +38,5 @@ int main() {
     catch (const std::invalid_argument&) { rejected = true; }
     CHECK(rejected);
 
-    std::cout << checks << " checks passed\\n";
+    std::cout << checks << " checks passed\n";
 }
