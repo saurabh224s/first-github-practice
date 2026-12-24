@@ -1,0 +1,21 @@
+name: ByteKth
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - 'cpp/project 64/**'
+      - '.github/workflows/bytekth.yml'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release
+        run: cmake -S "cpp/project 64" -B "cpp/project 64/build" -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build "cpp/project 64/build" --config Release --parallel
+      - name: Run regression tests
+        run: ctest --test-dir "cpp/project 64/build" --output-on-failure -C Release
+      - name: Run demonstration
+        run: '"cpp/project 64/build/byte_kth_demo"'
