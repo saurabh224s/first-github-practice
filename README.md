@@ -71,7 +71,9 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 63 — ByteTopK (complete; C++20 top-K byte selection using `std::nth_element`, reusable API, demo, CMake, five regression scenarios, architecture/learning/run guide; GitHub Actions run #2 `51499683861` succeeded on 2026-12-24: Release configure, strict-warning build, CTest, demonstration, and job cleanup all passed; initial demo-path quoting failure corrected in workflow commit `b0d6fce17bd66fc25789d7229d26d7688158ae2e`; no separate local run claimed)
 - [x] 64 — ByteKth (complete; C++20 one-based kth-largest byte selection using `std::nth_element`, reusable API, demo, CMake, ten regression checks, architecture/learning/run guide; local GNU C++20 strict-warning build, 10 checks, and demo passed on 2026-12-24; GitHub Actions run #1 `51508437435` succeeded: Release configuration, strict-warning build, CTest, demonstration, and cleanup all passed)
 - [x] 65 — ByteMedian (complete; C++20 median selection using `std::nth_element`, reusable API, demo, ten regression checks, CMake, architecture/learning/run guide; GNU C++ 14.2.0 Release build, CTest 1/1, ten checks, and demo passed locally; GitHub Actions run #1 `51508605309` succeeded on 2026-12-24: Release configure, strict-warning build, regression tests, demonstration, and cleanup all passed)
-- [ ] 65–1000 — Not started; continue sequentially
+- [x] 65 — ByteMedian (complete; local GNU C++ 14.2.0 Release build, CTest 1/1, 10 checks, demo, and GitHub Actions run #1 `51508605309` passed on 2026-12-24)
+- [ ] 66 — BytePercentile (active; C++20 nearest-rank percentile selection, reusable API, CMake, demo, 11 regression checks, architecture and run guide committed; local GNU C++ 14.2.0 Release build, CTest 1/1, 11 checks, and demo passed on 2026-12-24; hosted CI pending)
+- [ ] 67–1000 — Not started; continue sequentially
 
 ### Python
 
@@ -197,6 +199,9 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
+- [C++ Project 66 — BytePercentile](cpp/project%2066/)
+- [C++ Project 65 — ByteMedian](cpp/project%2065/)
+- [C++ Project 64 — ByteKth](cpp/project%2064/)
 - [C++ Project 63 — ByteTopK](cpp/project%2063/)
 - [C++ Project 62 — ByteHeapSort](cpp/project%2062/)
 - [C++ Project 61 — ByteHeapify](cpp/project%2061/)\n- [C++ Project 60 — ByteMaxHeap](cpp/project%2060/)\n- [C++ Project 57 — RingBufferKit](cpp/project%2057/)\n- [C++ Project 53 — VarIntKit](cpp/project%2053/)
