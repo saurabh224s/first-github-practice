@@ -87,7 +87,7 @@ Thirteen always-active checks cover empty input, a single byte, all-repeated and
 - Regression executable: 13 checks passed.
 - Demo output matched the expected output above.
 
-Hosted GitHub Actions verification is pending for this commit and will be recorded only after the workflow completes successfully.
+**Hosted verification (2026-12-24):** GitHub Actions run #1 (`51584218796`) completed successfully. The `build-test` job reported success for Release configuration, strict-warning compilation, regression tests, demonstration, and job completion. [View the successful workflow](https://github.com/saurabh224s/first-github-practice/actions/runs/51584218796).
 
 ## Scope and limitations
 
