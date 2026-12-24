@@ -52,3 +52,8 @@ Thirteen always-active checks cover empty inputs, either empty side, disjoint an
 This function expects sorted inputs and deliberately does not sort them. It computes multiset union (maximum frequency), not set union (one copy) and not concatenation (sum of frequencies). It works on raw byte values, not text or Unicode characters.
 
 Project 77 is active until local and hosted verification are complete. Project 78 must not begin beforehand.
+
+
+## Verification update — 2026-12-25
+
+A fresh local Release build of the committed implementation was run with GNU C++ 14.2.0 and `-Wall -Wextra -Wpedantic -Werror`. The first compile exposed misleading-indentation diagnostics in the compact equal-run scan. The loops and pointer advances were expanded into explicit blocks in commit `eeb689abfc4725e443d36c039c9329b3b0cd857e`. After that correction, CMake configuration and build succeeded, CTest passed 1/1, the regression executable reported `13 checks passed`, and the demo printed `union=01 02 02 03 04 05 05 08`. The earlier hosted run #2 (`51643225202`) succeeded on the prior source revision; hosted verification of the corrected revision is pending. Project 77 remains active until that new hosted run succeeds.
