@@ -68,8 +68,9 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 60 — ByteMaxHeap (complete; bounded C++20 max-heap with reusable API, demo, CMake, regression tests, architecture/learning/run guide; GitHub Actions run #1 `51451223572` succeeded on 2026-12-23: Release configure, strict-warning build, regression tests, demonstration, and job completion all passed; no separate local run claimed)
 - [x] 61 — ByteHeapify (complete; C++20 min/max heap construction and validation library, demo, CMake, regression tests, architecture/learning/run guide; independently reproduced GNU C++ 14.2.0 Release build with strict warnings and 10 checks passed locally; GitHub Actions run #1 `51471756232` succeeded on 2026-12-24: Release configure, strict-warning build, regression tests, demonstration, and job completion all passed)
 - [x] 62 — ByteHeapSort (complete; C++20 in-place ascending/descending heap sort, reusable API, demo, CMake, regression tests, architecture/learning/run guide; GitHub Actions run #1 `51481040272` succeeded on 2026-12-24: Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed; no separate local run claimed)
-- [ ] 63 — ByteTopK (active; C++20 top-K byte selection using `std::nth_element`, reusable API, demo, CMake, regression tests, architecture/learning/run guide committed. Initial GitHub Actions run #1 `51489934774` passed build and CTest but failed demo because a path containing spaces was unquoted. Fixed workflow in `b0d6fce17bd66fc25789d7229d26d7688158ae2e`; follow-up run #2 `51499683861`: Release configure, strict-warning build, CTest, and demonstration all succeeded; final checkout cleanup/job conclusion still pending at last inspection. No local run claimed.
-- [ ] 64–1000 — Not started; continue sequentially
+- [x] 63 — ByteTopK (complete; C++20 top-K byte selection using `std::nth_element`, reusable API, demo, CMake, five regression scenarios, architecture/learning/run guide; GitHub Actions run #2 `51499683861` succeeded on 2026-12-24: Release configure, strict-warning build, CTest, demonstration, and job cleanup all passed; initial demo-path quoting failure corrected in workflow commit `b0d6fce17bd66fc25789d7229d26d7688158ae2e`; no separate local run claimed)
+- [ ] 64 — Next; not started
+- [ ] 65–1000 — Not started; continue sequentially
 
 ### Python
 
@@ -195,6 +196,8 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
+- [C++ Project 63 — ByteTopK](cpp/project%2063/)
+- [C++ Project 62 — ByteHeapSort](cpp/project%2062/)
 - [C++ Project 61 — ByteHeapify](cpp/project%2061/)\n- [C++ Project 60 — ByteMaxHeap](cpp/project%2060/)\n- [C++ Project 57 — RingBufferKit](cpp/project%2057/)\n- [C++ Project 53 — VarIntKit](cpp/project%2053/)
 - [C++ Project 50 — BitGap](cpp/project%2050/)
 - [C++ Project 49 — BitRank](cpp/project%2049/)
