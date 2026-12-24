@@ -48,3 +48,7 @@ Thirteen always-active checks cover empty inputs, either side empty, disjoint va
 
 ## Scope and limitations
 This API requires nondecreasing inputs and does not sort them. It performs multiset subtraction (one-for-one cancellation), not set difference and not arithmetic subtraction of byte values. Project 75 is active; verification results will be added only after they are actually observed.
+
+## Verification record
+
+GitHub Actions ByteDifference run #2 (run ID `51624086440`, head commit `e4e2429ca82a4ae8c24cfba53aa23a5830cec936`) completed successfully on 2026-12-24. The `build-test` job completed with conclusion `success`: Release CMake configuration, strict-warning compilation, CTest regression suite, and demonstration all passed; all substantive workflow steps and job cleanup reported success. The workflow contained no separate local build run, so no local execution is claimed here. Project 75 is complete; Project 76 has not started.
