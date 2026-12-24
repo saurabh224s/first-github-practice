@@ -4,7 +4,7 @@
 #include <vector>
 namespace {
 int checks = 0;
-#define CHECK(expr) do { ++checks; if (!(expr)) { std::cerr << "FAIL: " #expr << " at " << __LINE__ << '\\n'; return 1; } } while (false)
+#define CHECK(expr) do { ++checks; if (!(expr)) { std::cerr << "FAIL: " #expr << " at " << __LINE__ << '\n'; return 1; } } while (false)
 }
 int main() {
     using byte_intersection::intersect_sorted;
@@ -26,5 +26,5 @@ int main() {
     rejected = false;
     try { (void)intersect_sorted({1, 2}, {2, 1}); } catch (const std::invalid_argument&) { rejected = true; }
     CHECK(rejected);
-    std::cout << checks << " checks passed\\n";
+    std::cout << checks << " checks passed\n";
 }
