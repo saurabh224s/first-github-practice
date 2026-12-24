@@ -27,3 +27,7 @@ largest: 9 9 7
 
 ## Scope
 Values are unsigned bytes; output is sorted descending. The input vector is not modified.
+
+## Verification record
+
+GitHub Actions ByteTopK run #2 (run ID `51499683861`, commit `b0d6fce17bd66fc25789d7229d26d7688158ae2e`) completed successfully on 2026-12-24. Release CMake configuration, strict-warning compilation, CTest regression suite, demonstration execution, and job cleanup all reported success. The initial run #1 failed only because the workflow's demo command did not quote a directory path containing a space; the workflow command was corrected and the follow-up run passed. This is hosted CI evidence; no separate local execution is claimed.
