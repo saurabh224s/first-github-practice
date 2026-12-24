@@ -9,6 +9,5 @@ int main() {
     const auto encoded = byte_run_length::encode(input);
     const auto decoded = byte_run_length::decode(encoded);
     std::cout << "runs=" << encoded.size()
-              << " encoded_bytes=" << encoded.size() * 2
               << " round_trip=" << (decoded == input ? "yes" : "no") << '\n';
 }
