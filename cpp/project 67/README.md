@@ -34,3 +34,10 @@ Expected demonstration: `q1=3 median=7 q3=11`.
 
 ## Scope and limitations
 Values are restricted to 0–255. The estimator is nearest-rank, not an interpolated quartile method. Input is an in-memory vector; this is not a streaming statistics implementation.
+
+
+## Verification record
+
+GitHub Actions ByteQuartiles run #2 (`51525285457`) completed successfully on 2026-12-24. All eight job steps passed, including Release CMake configuration, strict-warning compilation, CTest regression tests, demonstration, and job cleanup. The demo output was `q1=3 median=7 q3=11`. The CTest suite passed in hosted CI. A separate local CMake build of the matching implementation/test snapshot also passed with GNU C++ 14.2.0, strict warnings, CTest 1/1, 12 checks, and the expected demo output; the repository itself could not be cloned in this run because DNS/network access to github.com was unavailable in the local container.
+
+See [GitHub Actions run #2](https://github.com/saurabh224s/first-github-practice/actions/runs/51525285457).
