@@ -45,4 +45,5 @@ On Windows, use Visual Studio Community with **Desktop development with C++**. O
 15 checks cover empty inputs, one-empty cases, disjoint and overlapping sequences, overlap positions, singleton and duplicate overlap, byte boundaries 0/255, unsorted input rejection, and input immutability.
 
 ## Verification status
-Source, test, documentation, CMake, and workflow files are committed. This run did not execute a local C++ build. Hosted CI is pending; no passing test result is claimed until the workflow completes successfully.
+
+Verified locally on 2026-12-25 using the exact source, header, demo, test, and CMake file contents fetched from this branch. Environment: GNU C++ 14.2.0, CMake Release, with `-Wall -Wextra -Wpedantic -Werror`. CMake configure and compilation succeeded; CTest passed 1/1; the regression executable reported `15 checks passed`; the demo printed `disjoint=true`. This local verification does not assert a hosted GitHub Actions result. Hosted CI status was not independently confirmed in this run.
