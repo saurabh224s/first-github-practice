@@ -360,6 +360,7 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 - [C++ Project 34 — TempForge](cpp/project%2034/)
 - [C++ Project 33 — DurationKit](cpp/project%2033/)
 
+- [C++ Project 78 — ByteSubset](cpp/project%2078/)
 - [C++ Project 77 — ByteUnion](cpp/project%2077/)
 - [C++ Project 76 — ByteSymmetricDifference](cpp/project%2076/)
 - [C++ Project 75 — ByteDifference](cpp/project%2075/)
@@ -371,7 +372,8 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 ## Current roadmap checkpoint — 2026-12-25
 
 - C++ Projects 1–77 are recorded complete; Python Projects 1–1000 remain not started.
-- C++ Project 77 — ByteUnion is complete. Project 78 is the next project and has not started.
-- ByteUnion's corrected source revision (`eeb689abfc4725e443d36c039c9329b3b0cd857e`) passed a fresh local GNU C++ 14.2.0 Release build with `-Wall -Wextra -Wpedantic -Werror`, CTest 1/1, all 13 regression checks, and the demonstration.
-- GitHub Actions ByteUnion run #3 (`51652345328`, commit `eeb689abfc4725e443d36c039c9329b3b0cd857e`) completed successfully on 2026-12-24. Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed.
-- Project 77's README records the source correction and both local and hosted verification. Project 78 is next and remains not started.
+- C++ Project 77 — ByteUnion is complete. C++ Project 78 — ByteSubset is the active project; Project 79 has not started.
+- ByteSubset provides a C++20 sorted multiset-subset check using a validated two-pointer scan. The candidate consumes a distinct matching occurrence from the available sequence, so duplicate multiplicities are respected.
+- Project 78 includes a reusable API, demonstration, CMake build, 17 always-active regression checks, architecture and beginner-to-advanced explanation, click-by-click Linux/macOS/Windows run guide, and a GitHub Actions workflow.
+- A local GNU C++ 14.2.0 Release build with `-Wall -Wextra -Wpedantic -Werror`, CTest, and demonstration succeeded in the working copy. The committed regression test's newline escaping was then corrected in commit `2a56e1a082cc9209d51379478948be9b6fb64b7f`; the corrected committed snapshot still needs a fresh local rebuild and hosted CI result before Project 78 can be marked complete.
+- Project 78 is active; no Project 79 files have been created.
