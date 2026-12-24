@@ -51,7 +51,7 @@ Thirteen always-active checks cover empty inputs, either empty side, disjoint an
 ## Scope and limitations
 This function expects sorted inputs and deliberately does not sort them. It computes multiset union (maximum frequency), not set union (one copy) and not concatenation (sum of frequencies). It works on raw byte values, not text or Unicode characters.
 
-Project 77 is active until local and hosted verification are complete. Project 78 must not begin beforehand.
+Project 77 is complete after local and hosted verification. Project 78 is the next sequential project and has not started.
 
 
 ## Verification update — 2026-12-25
