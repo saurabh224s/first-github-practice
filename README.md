@@ -74,7 +74,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 66 — BytePercentile (complete; C++20 nearest-rank percentile selection, reusable API, CMake, demo, 11 regression checks, architecture and run guide committed; local GNU C++ 14.2.0 Release build, CTest 1/1, 11 checks, and demo passed on 2026-12-24; GitHub Actions run #1 `51516802732` succeeded on 2026-12-24: Release configuration, strict-warning build, regression tests, demonstration, and job cleanup all passed)
 - [x] 67 — ByteQuartiles (complete; C++20 nearest-rank Q1/median/Q3 library, demo, CMake, 12 regression checks, architecture and run guide committed; matching implementation snapshot built locally with GNU C++ 14.2.0, strict warnings, CTest 1/1 and demo verified; GitHub Actions run #2 `51525285457` succeeded on 2026-12-24)
 - [x] 68 — ByteFrequency (complete; C++20 256-bin byte histogram library, demo, CMake, eight regression checks, architecture and run guide committed; matching source/test snapshot built with GNU C++ 14.2.0 Release and strict warnings, CTest 1/1 and demo verified locally on 2026-12-24; GitHub Actions run #1 `51525447470` succeeded on 2026-12-24: Release configuration, strict-warning build, regression tests, demonstration, and job cleanup all passed)
-- [ ] 69–1000 — Not started; continue sequentially
+- [ ] 69 — ByteEntropy (active; C++20 Shannon byte-entropy library, demo, CMake, eight regression checks, architecture, beginner-to-advanced explanation, run guide, and GitHub Actions workflow committed; matching source snapshot independently compiled with GNU C++20 strict warnings, all eight checks passed, and demo output verified locally on 2026-12-24; hosted CI pending)
+- [ ] 70–1000 — Not started; continue sequentially
 
 ### Python
 
