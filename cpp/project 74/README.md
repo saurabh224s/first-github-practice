@@ -44,3 +44,7 @@ Twelve always-active checks cover empty inputs, either input empty, disjoint val
 
 ## Scope and limitations
 Inputs must already be sorted in nondecreasing order. This is a multiset intersection (duplicates are retained up to the minimum frequency), not a set intersection, and it does not sort inputs automatically.
+
+## Verification record
+
+GitHub Actions ByteIntersection run #2 (run ID `51614768761`, head commit `fc22596778258500786b339a7aa3fae6f6822406`) completed successfully on 2026-12-24. The Release configuration, strict-warning build, CTest regression suite, demonstration, and job completion all passed. The preceding run #1 (`51614723377`) failed during the regression step; the newline-literal correction was committed in `fc22596778258500786b339a7aa3fae6f6822406`, and run #2 passed against that corrected source. The project is complete; Project 75 has not started.
