@@ -18,7 +18,7 @@ The decoder first validates all lengths and computes the total output size with 
 RLE is lossless but not guaranteed to reduce size. Inputs with long repeated regions compress well; alternating or random bytes may produce one run per input byte and require more storage. This educational format stores a native `size_t` run length and is not a portable on-disk wire format.
 
 ## Complexity
-- Encode: O(n) time and O(r) output space, where n is input bytes and r is number of runs.
+- Encode: O(n) time and O(r) output space, where n is input bytes and r is number of runs; vector growth is proportional to emitted runs rather than preallocating n entries.
 - Decode: O(r + n) time and O(n) output space for r runs expanding to n bytes.
 - Input: both APIs accept const references and do not modify caller data.
 
@@ -30,10 +30,17 @@ RLE is lossless but not guaranteed to reduce size. Inputs with long repeated reg
 5. Run regression tests: `ctest --test-dir build --output-on-failure -C Release`.
 6. Run the example: `./build/byte_run_length_demo` (Windows: `build\\Release\\byte_run_length_demo.exe`).
 
-Expected output: `runs=4 encoded_bytes=8 round_trip=yes`.
+Expected output: `runs=4 round_trip=yes`.
 
 ## Tests
 The test executable covers empty input, empty decoding, a single byte, one long run, mixed runs, alternating values, byte boundaries 0 and 255, round-trip equality, redundant adjacent runs, zero-length rejection, and decoded-size overflow rejection. Assertions remain active in Release builds.
+
+## Local verification
+- Built the implementation with GNU C++ 14.2.0 in Release mode and strict warnings (`-Wall -Wextra -Wpedantic -Werror`).
+- CTest: 1/1 regression target passed.
+- Regression executable: 13 checks passed.
+- Demonstration output verified: `runs=4 round_trip=yes`.
+- Hosted GitHub Actions verification is pending; no hosted success is claimed.
 
 ## Scope and limitations
 This project operates on in-memory byte vectors. It does not define a stable binary file format, add framing/checksums, stream from files, or promise compression for every input. Allocation failure may still propagate as `std::bad_alloc`.
