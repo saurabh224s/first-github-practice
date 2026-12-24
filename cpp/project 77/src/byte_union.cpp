@@ -33,12 +33,18 @@ std::vector<std::uint8_t> union_sorted(
         const auto value = *a;
         auto a_end = a;
         auto b_end = b;
-        while (a_end != left.end() && *a_end == value) ++a_end;
-        while (b_end != right.end() && *b_end == value) ++b_end;
+        while (a_end != left.end() && *a_end == value) {
+            ++a_end;
+        }
+        while (b_end != right.end() && *b_end == value) {
+            ++b_end;
+        }
         const auto left_count = static_cast<std::size_t>(a_end - a);
         const auto right_count = static_cast<std::size_t>(b_end - b);
         const auto count = std::max(left_count, right_count);
-        for (std::size_t i = 0; i < count; ++i) result.push_back(value);
+        for (std::size_t i = 0; i < count; ++i) {
+            result.push_back(value);
+        }
         a = a_end;
         b = b_end;
     }
