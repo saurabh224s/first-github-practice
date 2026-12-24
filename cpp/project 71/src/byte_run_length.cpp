@@ -11,7 +11,6 @@ std::vector<Run> encode(const std::vector<std::uint8_t>& bytes) {
         return runs;
     }
 
-    runs.reserve(bytes.size());
     std::uint8_t current = bytes.front();
     std::size_t length = 1;
 
