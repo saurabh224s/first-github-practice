@@ -1,0 +1,23 @@
+name: ByteDifference
+on:
+  push:
+    paths:
+      - 'cpp/project 75/**'
+      - '.github/workflows/byte-difference.yml'
+  pull_request:
+    paths:
+      - 'cpp/project 75/**'
+      - '.github/workflows/byte-difference.yml'
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S 'cpp/project 75' -B 'cpp/project 75/build' -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build 'cpp/project 75/build' --parallel
+      - name: Run regression tests
+        run: ctest --test-dir 'cpp/project 75/build' --output-on-failure
+      - name: Run demonstration
+        run: '"cpp/project 75/build/byte_difference_demo"'

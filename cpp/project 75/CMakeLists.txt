@@ -1,0 +1,21 @@
+cmake_minimum_required(VERSION 3.20)
+project(ByteDifference LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+add_library(byte_difference src/byte_difference.cpp)
+target_include_directories(byte_difference PUBLIC include)
+add_executable(byte_difference_demo src/main.cpp)
+target_link_libraries(byte_difference_demo PRIVATE byte_difference)
+add_executable(test_byte_difference tests/test_byte_difference.cpp)
+target_link_libraries(test_byte_difference PRIVATE byte_difference)
+
+if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
+  foreach(target byte_difference byte_difference_demo test_byte_difference)
+    target_compile_options(${target} PRIVATE -Wall -Wextra -Wpedantic -Werror)
+  endforeach()
+endif()
+
+enable_testing()
+add_test(NAME byte_difference_regression COMMAND test_byte_difference)
