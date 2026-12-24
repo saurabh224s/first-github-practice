@@ -34,5 +34,12 @@ Expected demo: `runs=4 longest_run=4`.
 ## Tests
 The regression executable covers empty and single-element input, one long run, alternating values, mixed runs, and byte boundaries 0 and 255. Checks remain active in Release builds.
 
+## Verification record
+- Independently fetched the committed source snapshot from `development/project-series` and rebuilt it locally with GNU C++ 14.2.0 in Release mode.
+- CMake configure and strict-warning compilation (`-Wall -Wextra -Wpedantic -Werror`) succeeded.
+- CTest: 1/1 test target passed; the regression executable reported **12 checks passed**.
+- Demonstration output verified: `runs=4 longest_run=4`.
+- GitHub Actions run #1 `51545255339` completed successfully on 2026-12-24. The `build-test` job's Release configure, strict-warning build, regression tests, demonstration, and cleanup steps all succeeded.
+
 ## Scope
 The library analyzes an in-memory byte vector. It does not read files, encode data, or estimate compression ratios.
