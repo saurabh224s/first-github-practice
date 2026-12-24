@@ -66,7 +66,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 58 — ByteDeque (complete; fixed-capacity C++20 double-ended byte deque with O(1) push/pop at both ends, CMake, demo, and regression suite; GNU C++ 14.2.0 Release build with strict warnings passed locally, CTest 1/1 and 38 checks passed, demo output verified; GitHub Actions run #1 `51417149342` succeeded on 2026-12-23: Release configure, strict-warning build, regression tests, and demonstration all passed)
 - [x] 59 — ByteMinHeap (complete; bounded C++20 byte min-heap with reusable API, demo, CMake, regression tests, architecture/learning/run guide; GitHub Actions run #1 `51429853973` succeeded on 2026-12-24: Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed; no separate local run claimed)
 - [x] 60 — ByteMaxHeap (complete; bounded C++20 max-heap with reusable API, demo, CMake, regression tests, architecture/learning/run guide; GitHub Actions run #1 `51451223572` succeeded on 2026-12-23: Release configure, strict-warning build, regression tests, demonstration, and job completion all passed; no separate local run claimed)
-- [ ] 61 — ByteHeapify (active; source, tests, CMake, documentation, and workflow committed; verification pending)
+- [ ] 61 — ByteHeapify (active; source/tests/docs committed; GNU C++ 14.2.0 Release build and 10 checks passed locally; GitHub Actions run #1 `51471756232` queued)
 - [ ] 62–1000 — Not started; continue sequentially
 
 ### Python
