@@ -1,5 +1,6 @@
 #include "select/byte_top_k.hpp"
 #include <algorithm>
+#include <functional>
 namespace byte_top_k {
 std::vector<std::uint8_t> largest(const std::vector<std::uint8_t>& values, std::size_t count) {
     count = std::min(count, values.size());
