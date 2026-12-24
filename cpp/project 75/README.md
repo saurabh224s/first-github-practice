@@ -3,7 +3,7 @@
 ## Summary
 ByteDifference computes the sorted multiset difference A - B. Matching occurrences cancel one-for-one: the output contains each byte as many times as its count in A minus its count in B, floored at zero. Both inputs must be sorted and remain unchanged.
 
-Example: A = `01 02 02 03 05 08`, B = `02 04 05 05` produces `01 02 08`.
+Example: A = `01 02 02 03 05 08`, B = `02 04 05 05` produces `01 02 03 08`.
 
 ## Architecture and working structure
 - `include/codec/byte_difference.hpp`: reusable public API and precondition.
@@ -41,7 +41,7 @@ For input lengths n and m, validation and subtraction take O(n + m) time. Output
 5. Test: `ctest --test-dir build -C Release --output-on-failure`.
 6. Run: `build\\Release\\byte_difference_demo.exe`.
 
-Expected demonstration output: `difference=01 02 08 `.
+Expected demonstration output: `difference=01 02 03 08 `.
 
 ## Tests
 Thirteen always-active checks cover empty inputs, either side empty, disjoint values, complete cancellation, duplicate-frequency subtraction, right-side excess duplicates, byte boundaries 0/255, partial overlap, repeated values, input immutability, and rejection of unsorted left and right inputs.
