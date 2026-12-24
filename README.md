@@ -82,6 +82,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 74 — ByteIntersection (complete; C++20 sorted multiset-intersection library with duplicate multiplicity capped at the minimum input frequency, two-pointer implementation, demo, CMake, 12 regression scenarios, architecture, beginner-to-advanced explanation, and Linux/macOS/Windows run guide committed; local GNU C++ 14.2.0 Release verification recorded with strict warnings, CTest 1/1 and demo `intersection=02 02 05`; GitHub Actions run #2 `51614768761` succeeded on 2026-12-24: Release configuration, strict-warning build, regression tests, demonstration, and job completion passed)
 - [x] 75 — ByteDifference (complete; C++20 sorted multiset-difference library with one-for-one duplicate cancellation, validated two-pointer implementation, demo, CMake, 13 always-active regression checks, architecture, beginner-to-advanced explanation, and Linux/macOS/Windows click-by-click run guide; GitHub Actions ByteDifference run #2 `51624086440` succeeded on 2026-12-24: Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed; no separate local execution claimed)
 - [x] 76 — ByteSymmetricDifference (complete; C++20 sorted multiset symmetric-difference API, duplicate-frequency comparison, demo, CMake, 12 always-active regression checks, architecture, beginner-to-advanced explanation, and Linux/macOS/Windows run guide; matching source/test snapshot compiled with GNU C++ 14.2.0 and strict warnings, all 12 checks and demo passed; GitHub Actions run #2 `51633783542` succeeded on 2026-12-24: Release configure, strict-warning build, regression tests, demonstration, and job cleanup all passed)
+- [ ] 77 — ByteUnion (active; C++20 sorted multiset union using maximum per-value frequency, two-pointer implementation, reusable API, demo, CMake, 13 regression checks, architecture, beginner-to-advanced explanation, and cross-platform click-by-click run guide committed; GNU C++ 14.2.0 Release build, CTest 1/1 and demo verified locally on 2026-12-24; hosted CI pending)
 - [ ] 77–1000 — Not started; continue sequentially after Project 76 is complete
 
 ### Python
@@ -359,4 +360,9 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 - [C++ Project 34 — TempForge](cpp/project%2034/)
 - [C++ Project 33 — DurationKit](cpp/project%2033/)
 
+- [C++ Project 77 — ByteUnion](cpp/project%2077/)
+- [C++ Project 76 — ByteSymmetricDifference](cpp/project%2076/)
+- [C++ Project 75 — ByteDifference](cpp/project%2075/)
+- [C++ Project 74 — ByteIntersection](cpp/project%2074/)
+- [C++ Project 73 — ByteMerge](cpp/project%2073/)
 - [C++ Project 72 — ByteUnique](cpp/project%2072/)
