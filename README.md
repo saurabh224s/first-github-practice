@@ -372,9 +372,7 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 ## Current roadmap checkpoint — 2026-12-25
 
 - C++ Projects 1–78 are recorded complete; Python Projects 1–1000 remain not started.
-- C++ Project 78 — ByteSubset is complete after local and hosted verification. C++ Project 79 is the next project and has not started.
-- ByteSubset provides a C++20 sorted multiset-subset check using a validated two-pointer scan. The candidate consumes a distinct matching occurrence from the available sequence, so duplicate multiplicities are respected.
-- Project 78 includes a reusable API, demonstration, CMake build, 17 always-active regression checks, architecture and beginner-to-advanced explanation, click-by-click Linux/macOS/Windows run guide, and a GitHub Actions workflow.
-- The committed ByteSubset source and corrected regression test were verified with GNU C++ 14.2.0 Release, `-Wall -Wextra -Wpedantic -Werror`, CTest 1/1, 17 regression checks, and demo output `subset=true`.
-- GitHub Actions ByteSubset run #2 (`51669565028`, commit `2a56e1a082cc9209d51379478948be9b6fb64b7f`) succeeded on 2026-12-25: Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed.
-- Project 78 is complete; Project 79 is next and no Project 79 files have been created.
+- C++ Project 78 — ByteSubset is complete after local and hosted verification. C++ Project 79 — ByteDisjoint is active; Project 80 has not started.
+- ByteDisjoint checks whether two sorted byte sequences share no value, using a validated two-pointer scan.
+- Project 79 includes a reusable C++20 API, demo, CMake build, 15 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow.
+- Local and hosted verification for Project 79 are pending. No test success is claimed.
