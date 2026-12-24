@@ -76,7 +76,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 68 — ByteFrequency (complete; C++20 256-bin byte histogram library, demo, CMake, eight regression checks, architecture and run guide committed; matching source/test snapshot built with GNU C++ 14.2.0 Release and strict warnings, CTest 1/1 and demo verified locally on 2026-12-24; GitHub Actions run #1 `51525447470` succeeded on 2026-12-24: Release configuration, strict-warning build, regression tests, demonstration, and job cleanup all passed)
 - [x] 69 — ByteEntropy (complete; C++20 Shannon byte-entropy library, demo, CMake, eight regression checks, architecture, beginner-to-advanced explanation and run guide; matching source snapshot independently compiled with GNU C++20 strict warnings, all eight checks passed, demo output verified, and GitHub Actions run #1 `51534374001` succeeded on 2026-12-24)
 - [x] 70 — ByteRuns (complete; C++20 consecutive-byte-run analyzer with reusable API, demo, CMake, six regression scenarios, architecture, beginner-to-advanced explanation, and click-by-click run guide; independently fetched branch source rebuilt locally with GNU C++ 14.2.0 Release and strict warnings, CTest 1/1 and 12 regression checks passed, demo output `runs=4 longest_run=4` verified; GitHub Actions run #1 `51545255339` succeeded on 2026-12-24)
-- [ ] 71–1000 — Not started; Project 71 is next; continue sequentially
+- [ ] 71 — ByteRunLength (active; C++20 RLE encoder/decoder, validation, demo, 13 regression checks, CMake, architecture and run guide committed; GNU C++ 14.2.0 Release build with strict warnings, CTest 1/1, 13 checks and round-trip demo passed locally on 2026-12-24; hosted GitHub Actions verification pending)
+- [ ] 72–1000 — Not started; continue sequentially after Project 71 is complete
 
 ### Python
 
