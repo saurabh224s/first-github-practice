@@ -67,7 +67,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 59 — ByteMinHeap (complete; bounded C++20 byte min-heap with reusable API, demo, CMake, regression tests, architecture/learning/run guide; GitHub Actions run #1 `51429853973` succeeded on 2026-12-24: Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed; no separate local run claimed)
 - [x] 60 — ByteMaxHeap (complete; bounded C++20 max-heap with reusable API, demo, CMake, regression tests, architecture/learning/run guide; GitHub Actions run #1 `51451223572` succeeded on 2026-12-23: Release configure, strict-warning build, regression tests, demonstration, and job completion all passed; no separate local run claimed)
 - [x] 61 — ByteHeapify (complete; C++20 min/max heap construction and validation library, demo, CMake, regression tests, architecture/learning/run guide; independently reproduced GNU C++ 14.2.0 Release build with strict warnings and 10 checks passed locally; GitHub Actions run #1 `51471756232` succeeded on 2026-12-24: Release configure, strict-warning build, regression tests, demonstration, and job completion all passed)
-- [ ] 62–1000 — Not started; continue sequentially
+- [ ] 62 — ByteHeapSort (active; C++20 in-place ascending/descending heap sort, reusable API, demo, CMake, regression tests, architecture/learning/run guide, and GitHub Actions workflow committed; verification pending)
+- [ ] 63–1000 — Not started; continue sequentially
 
 ### Python
 
