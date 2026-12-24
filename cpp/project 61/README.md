@@ -30,3 +30,8 @@ valid=yes
 
 ## Scope
 This project operates on unsigned bytes and mutates the supplied vector in place. It does not provide a dynamic priority-queue interface.
+
+
+## Verification record
+
+The committed source was independently reproduced in a clean temporary directory and built with GNU C++ 14.2.0 in Release mode using `-Wall -Wextra -Wpedantic -Werror`. CTest passed 1/1; the test executable reported 10 checks passed; the demonstration printed the expected min-heap and `valid=yes`. This verifies the implementation source and tests. GitHub Actions run #1 (run ID `51471756232`) was queued at the latest hosted inspection; hosted CI completion is still pending. Project 61 remains active until that run is confirmed successful.
