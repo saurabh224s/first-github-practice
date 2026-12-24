@@ -31,3 +31,7 @@ Project is active. Source, ten regression checks, CMake, demo, architecture, lea
 ## Local verification record
 
 Verified locally on 2026-12-24 using GNU C++ 14.2.0 and CMake Release with `-Wall -Wextra -Wpedantic -Werror`. CMake configure and build succeeded, CTest reported 1/1 test passed, the regression executable reported **10 checks passed**, and the demo printed `median=7.0`. Hosted GitHub Actions verification is pending.
+
+## Hosted CI verification
+
+GitHub Actions ByteMedian run #1 (run ID `51508605309`, commit `42059096f4affd338ff4be02e1c4d67b595ff75c`) completed successfully on 2026-12-24. Release CMake configuration, strict-warning compilation, regression tests, demonstration, and job cleanup all succeeded. Combined with the local GNU C++ 14.2.0 Release build, CTest 1/1, ten checks, and demo verification recorded above, Project 65 is complete.
