@@ -25,7 +25,7 @@ int main() {
     }
     {
         const auto r = summarize({8, 1, 7, 3, 5});
-        CHECK(r->q1 == 1);
+        CHECK(r->q1 == 3);
         CHECK(r->median == 5);
         CHECK(r->q3 == 7);
     }
