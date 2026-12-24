@@ -35,12 +35,21 @@ Expected output: `runs=4 round_trip=yes`.
 ## Tests
 The test executable covers empty input, empty decoding, a single byte, one long run, mixed runs, alternating values, byte boundaries 0 and 255, round-trip equality, redundant adjacent runs, zero-length rejection, and decoded-size overflow rejection. Assertions remain active in Release builds.
 
-## Local verification
-- Built the implementation with GNU C++ 14.2.0 in Release mode and strict warnings (`-Wall -Wextra -Wpedantic -Werror`).
+## Verification record
+
+**Local verification (2026-12-24):**
+- GNU C++ 14.2.0 Release build with `-Wall -Wextra -Wpedantic -Werror`.
 - CTest: 1/1 regression target passed.
 - Regression executable: 13 checks passed.
 - Demonstration output verified: `runs=4 round_trip=yes`.
-- Hosted GitHub Actions verification is pending; no hosted success is claimed.
+
+**Hosted verification (2026-12-24):**
+- GitHub Actions run #2, run ID `51564326223`, on branch `development/project-series`, head commit `998433759c85b20af7c17dba4c3e027fb8f28003`.
+- Job `build-test` concluded `success`.
+- Release configuration, strict-warning build, regression tests, demonstration, and job cleanup all completed successfully.
+- [Inspect successful GitHub Actions run](https://github.com/saurabh224s/first-github-practice/actions/runs/51564326223).
+
+Project 71 is complete. Project 72 has not been started.
 
 ## Scope and limitations
 This project operates on in-memory byte vectors. It does not define a stable binary file format, add framing/checksums, stream from files, or promise compression for every input. Allocation failure may still propagate as `std::bad_alloc`.
