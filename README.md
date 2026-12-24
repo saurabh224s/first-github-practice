@@ -193,7 +193,7 @@ Work is maintained on the development/project-series branch.
 
 ## Project links
 
-- [C++ Project 60 — ByteMaxHeap](cpp/project%2060/)\n- [C++ Project 57 — RingBufferKit](cpp/project%2057/)\n- [C++ Project 53 — VarIntKit](cpp/project%2053/)
+- [C++ Project 61 — ByteHeapify](cpp/project%2061/)\n- [C++ Project 60 — ByteMaxHeap](cpp/project%2060/)\n- [C++ Project 57 — RingBufferKit](cpp/project%2057/)\n- [C++ Project 53 — VarIntKit](cpp/project%2053/)
 - [C++ Project 50 — BitGap](cpp/project%2050/)
 - [C++ Project 49 — BitRank](cpp/project%2049/)
 - [C++ Project 48 — BitBounds](cpp/project%2048/)
