@@ -73,7 +73,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 65 — ByteMedian (complete; C++20 median selection using `std::nth_element`, reusable API, demo, ten regression checks, CMake, architecture/learning/run guide; GNU C++ 14.2.0 Release build, CTest 1/1, ten checks, and demo passed locally; GitHub Actions run #1 `51508605309` succeeded on 2026-12-24: Release configure, strict-warning build, regression tests, demonstration, and cleanup all passed)
 - [x] 66 — BytePercentile (complete; C++20 nearest-rank percentile selection, reusable API, CMake, demo, 11 regression checks, architecture and run guide committed; local GNU C++ 14.2.0 Release build, CTest 1/1, 11 checks, and demo passed on 2026-12-24; GitHub Actions run #1 `51516802732` succeeded on 2026-12-24: Release configuration, strict-warning build, regression tests, demonstration, and job cleanup all passed)
 - [x] 67 — ByteQuartiles (complete; C++20 nearest-rank Q1/median/Q3 library, demo, CMake, 12 regression checks, architecture and run guide committed; matching implementation snapshot built locally with GNU C++ 14.2.0, strict warnings, CTest 1/1 and demo verified; GitHub Actions run #2 `51525285457` succeeded on 2026-12-24)
-- [ ] 68 — Next; not started
+- [ ] 68 — ByteFrequency (active; C++20 256-bin byte histogram library, demo, CMake, regression tests, architecture and run guide committed; verification pending)
 - [ ] 69–1000 — Not started; continue sequentially
 
 ### Python
@@ -202,6 +202,7 @@ Work is maintained on the development/project-series branch.
 
 - [C++ Project 66 — BytePercentile](cpp/project%2066/)
 - [C++ Project 67 — ByteQuartiles](cpp/project%2067/)
+- [C++ Project 68 — ByteFrequency](cpp/project%2068/)
 - [C++ Project 65 — ByteMedian](cpp/project%2065/)
 - [C++ Project 64 — ByteKth](cpp/project%2064/)
 - [C++ Project 63 — ByteTopK](cpp/project%2063/)
