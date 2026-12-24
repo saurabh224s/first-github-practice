@@ -27,3 +27,7 @@ median=7.0
 
 ## Verification
 Project is active. Source, ten regression checks, CMake, demo, architecture, learning explanation, and run guide are committed. Local and hosted verification are pending.
+
+## Local verification record
+
+Verified locally on 2026-12-24 using GNU C++ 14.2.0 and CMake Release with `-Wall -Wextra -Wpedantic -Werror`. CMake configure and build succeeded, CTest reported 1/1 test passed, the regression executable reported **10 checks passed**, and the demo printed `median=7.0`. Hosted GitHub Actions verification is pending.
