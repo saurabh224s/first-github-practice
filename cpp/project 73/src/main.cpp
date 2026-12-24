@@ -2,6 +2,7 @@
 #include <iomanip>
 #include <iostream>
 #include <vector>
+// Deterministic sample for the ByteMerge CI smoke test.
 int main() {
     const std::vector<std::uint8_t> left{1, 3, 3, 9};
     const std::vector<std::uint8_t> right{2, 3, 7, 255};
