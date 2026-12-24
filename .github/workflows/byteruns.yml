@@ -1,0 +1,21 @@
+name: ByteRuns
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - 'cpp/project 70/**'
+      - '.github/workflows/byteruns.yml'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release
+        run: cmake -S "cpp/project 70" -B "cpp/project 70/build" -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build "cpp/project 70/build" --config Release --parallel
+      - name: Run regression tests
+        run: ctest --test-dir "cpp/project 70/build" --output-on-failure -C Release
+      - name: Run demonstration
+        run: '"cpp/project 70/build/byte_runs_demo"'
