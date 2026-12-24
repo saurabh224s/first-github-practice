@@ -7,7 +7,7 @@
 namespace {
 int checks = 0;
 #define CHECK(condition) do { ++checks; if (!(condition)) { \
-    std::cerr << "FAIL line " << __LINE__ << ": " #condition << '\\n'; return 1; \
+    std::cerr << "FAIL line " << __LINE__ << ": " #condition << std::endl; return 1; \
 } } while (false)
 }
 
@@ -40,5 +40,5 @@ int main() {
     sort(values);
     CHECK((values == std::vector<std::uint8_t>{8, 8, 8, 8}));
 
-    std::cout << checks << " checks passed\\n";
+    std::cout << checks << " checks passed" << std::endl;
 }
