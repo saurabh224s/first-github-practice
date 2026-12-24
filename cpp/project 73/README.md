@@ -42,5 +42,11 @@ Expected output: merged=01 02 03 03 03 07 09 FF
 ## Tests
 Twelve always-active checks cover empty inputs, either side empty, interleaving, duplicates within/across inputs, equal-only inputs, byte boundaries 0/255, either input having the remaining suffix, input immutability, and rejection of unsorted left or right input.
 
+## Verification record
+
+**Local verification (2026-12-24):** GNU C++ 14.2.0 Release configuration and build completed with `-Wall -Wextra -Wpedantic -Werror`; CTest passed 1/1, the regression executable reported 12 checks passed, and the demo printed `merged=01 02 03 03 03 07 09 FF`.
+
+**Hosted CI:** The first workflow attempt built successfully and passed CTest, but the demonstration step failed because the shell command did not quote the project-directory path containing a space. The workflow command has been corrected to quote the executable path. A rerun is pending; Project 73 remains active until hosted CI succeeds.
+
 ## Scope and limitations
 This is an in-memory merge primitive, not an external sorting tool. It does not sort inputs automatically, deduplicate values, or merge files/streams. Inputs must be sorted in nondecreasing byte order.
