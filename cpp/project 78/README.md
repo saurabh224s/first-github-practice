@@ -50,3 +50,10 @@ Seventeen always-active checks cover empty sequences, exact matches, gaps, missi
 This is multiset-subset testing, not ordinary set membership: duplicate counts are significant. Inputs are required to be sorted; the function deliberately does not sort or copy them. No third-party dependencies are required.
 
 Project 78 is active. Completion will be recorded only after local and hosted verification.
+
+
+## Verification record — 2026-12-25
+
+The committed source and corrected committed regression test were verified with GNU C++ 14.2.0 in a Release CMake build using `-Wall -Wextra -Wpedantic -Werror`. CMake configuration and compilation succeeded, CTest passed 1/1, all 17 always-active checks passed, and the demonstration printed `subset=true`.
+
+GitHub Actions ByteSubset run #2 (run ID `51669565028`, source commit `2a56e1a082cc9209d51379478948be9b6fb64b7f`) completed successfully on 2026-12-25. The Release configuration, strict-warning build, regression tests, demonstration, and job completion all succeeded. Project 78 is complete; Project 79 has not started.
