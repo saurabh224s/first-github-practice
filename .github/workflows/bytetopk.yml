@@ -18,4 +18,4 @@ jobs:
       - name: Run regression tests
         run: ctest --test-dir "cpp/project 63/build" --output-on-failure -C Release
       - name: Run demonstration
-        run: "cpp/project 63/build/byte_top_k_demo"
+        run: '"cpp/project 63/build/byte_top_k_demo"'
