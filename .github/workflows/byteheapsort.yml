@@ -1,0 +1,23 @@
+name: ByteHeapSort
+
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - "cpp/project 62/**"
+      - ".github/workflows/byteheapsort.yml"
+  workflow_dispatch:
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release
+        run: cmake -S "cpp/project 62" -B build-byteheapsort -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build-byteheapsort --parallel
+      - name: Run regression tests
+        run: ctest --test-dir build-byteheapsort --output-on-failure
+      - name: Run demonstration
+        run: ./build-byteheapsort/byte_heap_sort_demo
