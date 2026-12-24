@@ -46,7 +46,7 @@ Twelve always-active checks cover empty inputs, either side empty, interleaving,
 
 **Local verification (2026-12-24):** The updated implementation was configured and built in Release mode with GNU C++ 14.2.0 and `-Wall -Wextra -Wpedantic -Werror`. CTest passed 1/1, the regression executable reported 12 checks passed, and the demo printed `merged=01 02 03 03 03 07 09 FF`. The run included the new capacity-overflow guard. The overflow branch itself is not practically inducible with ordinary in-memory vectors and is protected by a pre-addition max-size check.
 
-**Hosted CI:** The first workflow attempt built successfully and passed CTest, but the demonstration step failed because the shell command did not quote the project-directory path containing a space. The workflow command was corrected to quote the executable path. A successful hosted rerun has not yet been observed; Project 73 remains active.
+**Hosted CI:** The first workflow attempt built successfully and passed CTest, but the demonstration step failed because the shell command did not quote the project-directory path containing a space. The workflow command was corrected to quote the executable path. GitHub Actions ByteMerge run #7 (`51614461330`) completed successfully on 2026-12-24: Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed. The corrected workflow is verified green.
 
 ## Scope and limitations
 This is an in-memory merge primitive, not an external sorting tool. It does not sort inputs automatically, deduplicate values, or merge files/streams. Inputs must be sorted in nondecreasing byte order.
