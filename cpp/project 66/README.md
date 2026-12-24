@@ -37,3 +37,8 @@ Input is limited to bytes (0–255), p is an integer from 1 through 100, and the
 
 ## Local verification
 GNU C++ 14.2.0, CMake Release, strict warnings (-Wall -Wextra -Wpedantic -Werror): build succeeded, CTest 1/1 passed, the regression executable reported 11 checks passed, and the demo printed p90=90 on 2026-12-24. Hosted CI is pending.
+
+
+## Hosted CI verification
+
+GitHub Actions run #1 (`51516802732`) completed successfully on 2026-12-24. The `build-test` job completed with conclusion `success`; all eight job steps passed, including Release CMake configuration, strict-warning compilation, regression tests, demonstration, and job cleanup. See [the workflow run](https://github.com/saurabh224s/first-github-practice/actions/runs/51516802732).
