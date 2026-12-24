@@ -9,6 +9,9 @@ std::vector<std::uint8_t> merge_sorted(const std::vector<std::uint8_t>& left,
         throw std::invalid_argument("inputs must be sorted in nondecreasing order");
     }
     std::vector<std::uint8_t> result;
+    if (right.size() > result.max_size() - left.size()) {
+        throw std::length_error("combined input is too large for the result vector");
+    }
     result.reserve(left.size() + right.size());
     auto a = left.begin();
     auto b = right.begin();
