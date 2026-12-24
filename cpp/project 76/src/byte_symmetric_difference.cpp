@@ -12,7 +12,6 @@ std::vector<std::uint8_t> symmetric_difference_sorted(
     }
 
     std::vector<std::uint8_t> result;
-    result.reserve(left.size() + right.size());
     auto a = left.begin();
     auto b = right.begin();
     while (a != left.end() && b != right.end()) {
@@ -30,12 +29,10 @@ std::vector<std::uint8_t> symmetric_difference_sorted(
             const auto right_count = static_cast<std::size_t>(b_end - b);
             const auto excess = left_count > right_count
                 ? left_count - right_count : right_count - left_count;
-            const auto& source = left_count > right_count ? left : right;
-            const auto start = left_count > right_count ? a : b;
-            for (std::size_t i = 0; i < excess; ++i) result.push_back(*start);
+            const auto value_to_emit = *a;
+            for (std::size_t i = 0; i < excess; ++i) result.push_back(value_to_emit);
             a = a_end;
             b = b_end;
-            (void)source;
         }
     }
     result.insert(result.end(), a, left.end());
