@@ -72,8 +72,9 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 64 — ByteKth (complete; C++20 one-based kth-largest byte selection using `std::nth_element`, reusable API, demo, CMake, ten regression checks, architecture/learning/run guide; local GNU C++20 strict-warning build, 10 checks, and demo passed on 2026-12-24; GitHub Actions run #1 `51508437435` succeeded: Release configuration, strict-warning build, CTest, demonstration, and cleanup all passed)
 - [x] 65 — ByteMedian (complete; C++20 median selection using `std::nth_element`, reusable API, demo, ten regression checks, CMake, architecture/learning/run guide; GNU C++ 14.2.0 Release build, CTest 1/1, ten checks, and demo passed locally; GitHub Actions run #1 `51508605309` succeeded on 2026-12-24: Release configure, strict-warning build, regression tests, demonstration, and cleanup all passed)
 - [x] 66 — BytePercentile (complete; C++20 nearest-rank percentile selection, reusable API, CMake, demo, 11 regression checks, architecture and run guide committed; local GNU C++ 14.2.0 Release build, CTest 1/1, 11 checks, and demo passed on 2026-12-24; GitHub Actions run #1 `51516802732` succeeded on 2026-12-24: Release configuration, strict-warning build, regression tests, demonstration, and job cleanup all passed)
-- [ ] 67 — ByteQuartiles (active; C++20 nearest-rank Q1/median/Q3 library, demo, CMake, regression suite, architecture and run guide committed; local and hosted verification pending)
-- [ ] 68–1000 — Not started; continue sequentially
+- [x] 67 — ByteQuartiles (complete; C++20 nearest-rank Q1/median/Q3 library, demo, CMake, 12 regression checks, architecture and run guide committed; matching implementation snapshot built locally with GNU C++ 14.2.0, strict warnings, CTest 1/1 and demo verified; GitHub Actions run #2 `51525285457` succeeded on 2026-12-24)
+- [ ] 68 — Next; not started
+- [ ] 69–1000 — Not started; continue sequentially
 
 ### Python
 
