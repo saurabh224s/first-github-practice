@@ -47,4 +47,9 @@ Expected demo: `symmetric_difference=01 02 03 04 05 08 `.
 Twelve always-active checks cover empty inputs, one empty side, disjoint/identical inputs, duplicate frequency imbalance in either direction, byte boundaries 0 and 255, partial overlap, input immutability, and unsorted-input rejection.
 
 ## Scope and limitations
-This project requires pre-sorted input and does not sort. It computes absolute frequency differences, not ordinary set symmetric difference and not arithmetic subtraction. Project 76 is active; verification will be recorded only after it is actually observed.
+This project requires pre-sorted input and does not sort. It computes absolute frequency differences, not ordinary set symmetric difference and not arithmetic subtraction. Project 76 is complete following the verification recorded below. Project 77 has not started.
+
+
+## Verification record
+
+GitHub Actions ByteSymmetricDifference run #2 (run ID `51633783542`, commit `4d415922f8c3d0edbd8220294108052dea494607`) completed successfully on 2026-12-24. The `build-test` job completed with conclusion `success`: Release CMake configuration, strict-warning compilation, CTest regression suite, demonstration, and job cleanup all passed. I also independently compiled a matching source/test snapshot with GNU C++ 14.2.0 using `-std=c++20 -Wall -Wextra -Wpedantic -Werror`; all 12 regression checks passed and the demo printed `symmetric_difference=01 02 03 04 05 08`. Project 76 is complete; Project 77 has not started.
