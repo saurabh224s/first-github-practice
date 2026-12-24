@@ -1,0 +1,23 @@
+name: ByteSymmetricDifference
+on:
+  push:
+    paths:
+      - 'cpp/project 76/**'
+      - '.github/workflows/byte-symmetric-difference.yml'
+  pull_request:
+    paths:
+      - 'cpp/project 76/**'
+      - '.github/workflows/byte-symmetric-difference.yml'
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S 'cpp/project 76' -B 'cpp/project 76/build' -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build 'cpp/project 76/build' --parallel
+      - name: Run regression tests
+        run: ctest --test-dir 'cpp/project 76/build' --output-on-failure
+      - name: Run demonstration
+        run: '"cpp/project 76/build/byte_symmetric_difference_demo"'
