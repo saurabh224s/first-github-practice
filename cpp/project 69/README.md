@@ -36,5 +36,8 @@ The implementation uses a histogram rather than comparing every pair of bytes. I
 
 Expected demo output: `entropy=1.0 bits/byte`.
 
+## Verification record
+GitHub Actions run #1 (`51534374001`) completed successfully on 2026-12-24. The `build-test` job reported success for checkout, Release configuration, strict-warning build, regression tests, demonstration, and job completion. The matching source snapshot was also independently compiled with GNU C++20 strict warnings; all eight regression checks passed and the demonstration output was verified locally.
+
 ## Scope and limitations
 This project operates on an in-memory vector. It does not read files, stream large inputs, estimate compression output, or establish whether data is cryptographically random. Entropy depends on the observed byte distribution and can miss patterns in byte ordering.
