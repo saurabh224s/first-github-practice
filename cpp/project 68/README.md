@@ -24,3 +24,7 @@ Expected output: `byte 0=1 byte 1=2 byte 2=3 byte 255=1`.
 
 ## Scope and limitations
 The input is an in-memory vector of bytes. This project does not read files or stream data; it provides the reusable histogram primitive only.
+
+## Verification record
+
+GitHub Actions ByteFrequency run #1 (run ID `51525447470`) completed successfully on 2026-12-24. The `build-test` job conclusion was `success`: checkout, Release CMake configuration, strict-warning compilation, regression tests, demonstration, and job cleanup all passed. The demonstration output was `byte 0=1 byte 1=2 byte 2=3 byte 255=1`. This is hosted CI evidence. The previously recorded local GNU C++ 14.2.0 Release build, CTest 1/1, eight regression checks, and demonstration were independently verified against the matching source/test snapshot; repository checkout was unavailable locally due to network/DNS restrictions.
