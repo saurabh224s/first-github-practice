@@ -47,7 +47,7 @@ Expected demonstration output: `difference=01 02 03 08 `.
 Thirteen always-active checks cover empty inputs, either side empty, disjoint values, complete cancellation, duplicate-frequency subtraction, right-side excess duplicates, byte boundaries 0/255, partial overlap, repeated values, input immutability, and rejection of unsorted left and right inputs.
 
 ## Scope and limitations
-This API requires nondecreasing inputs and does not sort them. It performs multiset subtraction (one-for-one cancellation), not set difference and not arithmetic subtraction of byte values. Project 75 is active; verification results will be added only after they are actually observed.
+This API requires nondecreasing inputs and does not sort them. It performs multiset subtraction (one-for-one cancellation), not set difference and not arithmetic subtraction of byte values. Project 75 is complete following successful hosted verification recorded below. Project 76 has not started.
 
 ## Verification record
 
