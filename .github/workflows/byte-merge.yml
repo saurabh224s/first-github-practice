@@ -20,4 +20,4 @@ jobs:
       - name: Run regression tests
         run: ctest --test-dir 'cpp/project 73/build' --output-on-failure
       - name: Run demonstration
-        run: 'cpp/project 73/build/byte_merge_demo'
+        run: '"cpp/project 73/build/byte_merge_demo"'
