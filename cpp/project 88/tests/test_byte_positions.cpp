@@ -8,8 +8,8 @@
 
 namespace {
 int checks = 0;
-#define CHECK(condition) do { ++checks; if (!(condition)) { \\
-    std::cerr << "FAIL line " << __LINE__ << ": " #condition "\\n"; return 1; \\
+#define CHECK(condition) do { ++checks; if (!(condition)) { \
+    std::cerr << "FAIL line " << __LINE__ << ": " #condition "\n"; return 1; \
 } } while (false)
 }
 
@@ -51,5 +51,5 @@ int main() {
         CHECK(byte_positions::find(index, 2).front() == 1);
         CHECK(byte_positions::find(index, 3).back() == 5);
     }
-    std::cout << checks << " checks passed\\n";
+    std::cout << checks << " checks passed\n";
 }
