@@ -495,3 +495,13 @@ Local GNU C++ 14.2.0 Release configure/build succeeded with `-Wall -Wextra -Wped
 - Project 89 source, public API, demonstration, CMake build, 15 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and GitHub Actions workflow are committed.
 - Local verification: GNU C++ 14.2.0, CMake Release, strict warnings -Wall -Wextra -Wpedantic -Werror. An initial build caught a range-loop structured-binding copy warning; after correcting it to a const-reference binding, the build succeeded, CTest passed 1/1, all 15 checks passed, and demo output matched the documented positions. This used a reconstructed copy of the committed source snapshot; a fresh clone was unavailable because github.com DNS resolution failed.
 - Hosted verification: BytePositionSelect GitHub Actions run #4 (51777281252) was in progress after checkout and Release configuration; strict-warning compilation and subsequent steps had not yet completed at the time of this update. Project 89 remains active; Project 90 has not started.
+
+
+## Current roadmap checkpoint — 2026-12-25 (Project 89 complete)
+
+- C++ Projects 1–89 are complete in order; Python Projects 1–1000 have not started.
+- C++ Project 89 — BytePositionSelect builds a 256-bucket occurrence-position index and returns the original zero-based position of a requested zero-based occurrence of a byte, or an empty optional when absent.
+- Project 89 source, public API, demonstration, CMake build, 15 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and GitHub Actions workflow are committed.
+- Local verification: GNU C++ 14.2.0, CMake Release, strict warnings -Wall -Wextra -Wpedantic -Werror. An initial build caught a range-loop structured-binding copy warning; after correcting it to a const-reference binding, the build succeeded, CTest passed 1/1, all 15 checks passed, and demo output matched the documented positions. This used a reconstructed copy of the committed source snapshot; a fresh clone was unavailable because github.com DNS resolution failed.
+- Hosted verification: GitHub Actions BytePositionSelect run #4 (51777281252, head commit d33f3b0cf04344557ad7ae4850c12c22446b9952) completed successfully on 2026-12-25. Release configuration, strict-warning compilation, regression tests, demonstration, and job completion all passed.
+- C++ Project 90 is the next sequential project and has not started. Python Projects 1–1000 remain not started.
