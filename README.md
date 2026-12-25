@@ -2,13 +2,13 @@
 
 A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed by 1,000 in Python. Each project is developed sequentially and includes working source, tests, a summary, architecture notes, beginner-to-advanced explanation, and a step-by-step run guide.
 
-## Current roadmap checkpoint — 2026-12-25 (Project 96 complete)
+## Current roadmap checkpoint — 2026-12-26 (Project 97 active)
 
 - C++ Projects 1–96 are complete in strict sequence. Python Projects 1–1000 have not started.
-- Project 96 — ByteWindowMode finds every byte value tied for the highest frequency in a half-open input window [begin,end), returning modes in ascending unsigned-byte order and the shared maximum frequency. It reuses Project 89's occurrence index and Project 94's 256-value range histogram.
-- Project 96 includes a reusable C++20 API, implementation, demo, CMake build, 24 always-active regression assertions, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and a dedicated GitHub Actions workflow.
-- Hosted verification: ByteWindowMode GitHub Actions run #2 (ID 51828371636) succeeded on 2026-12-25. The hosted runner checked out the development/project-series branch, configured the Release build, compiled with strict warnings, passed CTest 1/1, and ran the demonstration. Demo output: `window=[2,8) max_frequency=2 modes=0x2A,0xFF`. The 24 individual assertions are executed inside the CTest regression executable. No separate local execution is claimed.
-- Project 96's documentation was corrected to state the exact 24 regression assertions. Project 97 is next and has not started. No future placeholder project directories were created.
+- Project 96 — ByteWindowMode remains the latest completed project. Its hosted verification is recorded below in the progress list.
+- Project 97 — ByteWindowQuantile is the active project. Its reusable C++20 API, implementation, demo, CMake build, 21 always-active regression assertions, architecture/learning documentation, cross-platform click-by-click run guide, and dedicated GitHub Actions workflow have been committed.
+- Project 97 verification is pending: the workflow must complete successfully before this project is marked complete. No local test execution is claimed. Project 98 must not start before Project 97 source, documentation, and available tests are verified.
+- No future placeholder project directories were created.
 
 ## Progress### C++
 
