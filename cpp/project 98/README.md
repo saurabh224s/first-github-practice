@@ -60,7 +60,7 @@ Install a C++20 compiler and CMake 3.20 or newer. Free options include GCC, Clan
 6. Run: `.\build\byte-window-moments\Release\byte_window_moments_demo.exe`
 
 ## Regression coverage
-22 always-active checks cover full and partial windows, count, mean, population variance, standard deviation, singleton/constant data, end clamping, empty/reversed/out-of-range windows, empty input, and unsigned 0/255 extremes.
+23 always-active checks cover full and partial windows, count, mean, population variance, standard deviation, singleton/constant data, end clamping, empty/reversed/out-of-range windows, empty input, and unsigned 0/255 extremes.
 
 ## Verification status
 The project has been committed with a dedicated GitHub Actions workflow. Test status must be read from that workflow; no local test execution is claimed in this checkpoint.
