@@ -108,7 +108,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 92 — BytePositionWindow (complete; GitHub Actions run #3 `51799056192` passed on 2026-12-25)
 - [x] 93 — ByteDistinctWindow (complete; 17 always-active regression checks and GitHub Actions run #1 `51806179206` succeeded on 2026-12-25; no local execution claimed)
 - [x] 94 — ByteWindowFrequency
-- [x] 95 — ByteWindowEntropy (complete; hosted GitHub Actions run #2 `51820786302` succeeded on 2026-12-25; no local execution claimed)\n- [x] 96 — ByteWindowMode (complete; hosted GitHub Actions run #2 `51828371636` succeeded on 2026-12-25; 24 regression assertions; no local execution claimed)
+- [x] 95 — ByteWindowEntropy (complete; hosted GitHub Actions run #2 `51820786302` succeeded on 2026-12-25; no local execution claimed)
+- [x] 96 — ByteWindowMode (complete; hosted GitHub Actions run #2 `51828371636` succeeded on 2026-12-25; 24 regression assertions; no local execution claimed)
 - [ ] 97–1000 — Not started; continue strictly sequentially
 
 ### Python
