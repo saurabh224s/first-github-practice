@@ -110,6 +110,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 94 — ByteWindowFrequency
 - [x] 95 — ByteWindowEntropy (complete; hosted GitHub Actions run #2 `51820786302` succeeded on 2026-12-25; no local execution claimed)
 - [x] 96 — ByteWindowMode (complete; hosted GitHub Actions run #2 `51828371636` succeeded on 2026-12-25; 24 regression assertions; no local execution claimed)
+- [ ] 97 — ByteWindowQuantile (active; first CI run exposed an incorrect duplicate-rank test expectation, corrected in commit `257df04d`; rerun pending)
 - [ ] 97–1000 — Not started; continue strictly sequentially
 
 ### Python
