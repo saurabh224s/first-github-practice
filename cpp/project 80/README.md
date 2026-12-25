@@ -45,4 +45,4 @@ On Windows, install Visual Studio Community with **Desktop development with C++*
 16 checks cover empty inputs, no overlap, full overlap, one-sided and repeated overlap, unequal duplicate frequencies, interior/end matches, byte boundaries 0 and 255, unsorted-input rejection on either side, and input immutability.
 
 ## Verification status
-Local GNU C++ 14.2.0 Release verification is recorded in the root roadmap. Hosted CI is tracked separately by the ByteOverlap workflow.
+Local verification completed on 2026-12-25 with GNU C++ 14.2.0, CMake Release, and `-Wall -Wextra -Wpedantic -Werror`. Configure and build succeeded; CTest passed 1/1; the test executable reported `16 checks passed`; the demo printed `distinct_common_values=2`. The diagnostic newline in the first test-file commit was corrected in commit `144c0c08b4041162784562e52084154b3658c22d` before this corrected test snapshot was fetched. GitHub Actions run #2 (`51692741630`) was queued for the corrected revision and has not yet reported a conclusion; hosted verification remains pending.
