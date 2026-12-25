@@ -409,13 +409,24 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 - Project 84 includes its C++20 API, implementation, demo, CMake build, 20 always-active regression checks, architecture/learning/run documentation, and GitHub Actions workflow.
 - Local verification of the fetched source/test snapshot used GNU C++ 14.2.0 and CMake 3.31.6 in Release mode: strict-warning build succeeded, CTest passed 1/1, all 20 checks passed, and the demo printed equal_range=[1, 4) count=3.
 - Hosted GitHub Actions ByteEqualRange run #2 (51738281233) succeeded on 2026-12-25: Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed.
-- Project 85 — ByteBinarySearch is the active sequential project. Its source, CMake build, demo, 19 regression checks, architecture/learning/run guide, and GitHub Actions workflow have been committed. Local GNU C++ 14.2.0 Release configuration/build succeeded with strict warnings; CTest passed 1/1, the regression executable reported 19 checks passed, and the demo printed `found=true index=1`. Hosted CI is pending; do not count Project 85 complete until its workflow succeeds.
+- Project 85 — ByteBinarySearch is complete. Its C++20 source, CMake build, demo, 19 regression checks, architecture/learning/run guide, and GitHub Actions workflow are committed. Local GNU C++ 14.2.0 Release configuration/build succeeded with strict warnings; CTest passed 1/1, the regression executable reported 19 checks passed, and the demo printed `found=true index=1`. GitHub Actions run #1 (`51746738300`) succeeded on 2026-12-25, including Release configuration, strict-warning build, regression tests, demonstration, and job completion.
 
 
-## Current roadmap checkpoint — 2026-12-25 (Project 85 active)
+## Completed project: C++ Project 85 — ByteBinarySearch
+
+ByteBinarySearch returns the first index of a target byte in a sorted sequence, or an empty optional when absent. It uses checked sorted-input validation and `std::lower_bound`, handles duplicates by returning the first match, and exposes a C++20 `std::span<const std::uint8_t>` API. It includes a demo, CMake build, 19 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow.
+
+### Verification record
+
+Local GNU C++ 14.2.0 Release configure/build succeeded with `-Wall -Wextra -Wpedantic -Werror`; CTest passed 1/1, all 19 regression checks passed, and the demo printed `found=true index=1`. GitHub Actions ByteBinarySearch run #1 (run ID `51746738300`, head commit `9a00995acddd14bf11e0e2aaed03a96c3787fa7e`) succeeded on 2026-12-25: Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed. Project 85 is complete; Project 86 has not started.
+
+- [C++ Project 85 — ByteBinarySearch](cpp/project%2085/)
+
+
+## Current roadmap checkpoint — 2026-12-25 (Project 85 complete)
 
 - C++ Projects 1–84 remain complete in order; Python Projects 1–1000 remain not started.
-- Project 85 — ByteBinarySearch is active. It returns the first index of a target byte in a sorted byte sequence, or an empty optional when absent; duplicate runs return their first index.
+- Project 85 — ByteBinarySearch is complete. It returns the first index of a target byte in a sorted byte sequence, or an empty optional when absent; duplicate runs return their first index.
 - Project 85 source, CMake, demo, 19 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow are committed.
 - Local verification: GNU C++ 14.2.0, CMake Release, strict warnings `-Wall -Wextra -Wpedantic -Werror`; configure/build succeeded, CTest 1/1 passed, regression executable 19 checks passed, and demo output was `found=true index=1`.
-- Hosted GitHub Actions for the committed Project 85 workflow is pending verification. Project 85 is not yet marked complete; Project 86 has not started.
+- Hosted GitHub Actions ByteBinarySearch run #1 (`51746738300`) succeeded on 2026-12-25: Release configuration, strict-warning build, regression tests, demonstration, and job completion passed. Project 86 is the next sequential project and has not started.
