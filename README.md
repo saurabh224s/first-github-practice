@@ -372,7 +372,8 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 ## Current roadmap checkpoint — 2026-12-25
 
 - C++ Projects 1–79 are recorded complete; Python Projects 1–1000 remain not started.
-- C++ Project 79 — ByteDisjoint is complete after local Release verification on 2026-12-25. C++ Project 80 is next and has not started.
-- ByteDisjoint checks whether two sorted byte sequences share no value, using sortedness validation and a two-pointer scan.
-- Project 79 includes a reusable C++20 API, demo, CMake build, 15 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow.
-- Local verification used the exact branch source snapshot with GNU C++ 14.2.0, CMake Release, and `-Wall -Wextra -Wpedantic -Werror`; configure/build succeeded, CTest passed 1/1, all 15 checks passed, and the demo printed `disjoint=true`. Hosted Actions status was not independently confirmed in this checkpoint.
+- C++ Project 80 — ByteOverlap is active. Project 81 has not started.
+- ByteOverlap counts distinct byte values shared by two sorted byte sequences; duplicate runs contribute one shared value each.
+- Project 80 includes a reusable C++20 API, demo, CMake build, 16 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow.
+- Local verification on 2026-12-25 used GNU C++ 14.2.0, CMake Release, and `-Wall -Wextra -Wpedantic -Werror`: configure/build succeeded, CTest passed 1/1, all 16 checks passed, and the demo printed `distinct_common_values=2`.
+- The first committed test revision had an over-escaped diagnostic newline; it was corrected in commit `144c0c08b4041162784562e52084154b3658c22d`. Hosted Actions for the corrected revision must be checked before marking Project 80 complete.
