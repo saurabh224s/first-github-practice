@@ -10,7 +10,7 @@
 namespace {
 int checks = 0;
 #define CHECK(...) do { ++checks; if (!(__VA_ARGS__)) { \
-    std::cerr << "FAIL line " << __LINE__ << ": " #__VA_ARGS__ << '\\n'; return 1; } \
+    std::cerr << "FAIL line " << __LINE__ << ": " #__VA_ARGS__ << '\n'; return 1; } \
 } while (false)
 
 template <class Function>
@@ -56,5 +56,5 @@ int main() {
     constexpr std::array<std::uint8_t, 3> array_queries{5, 2, 9};
     CHECK(search_many(array_values, array_queries) == Results{3, 1, std::nullopt});
 
-    std::cout << checks << " checks passed\\n";
+    std::cout << checks << " checks passed\n";
 }
