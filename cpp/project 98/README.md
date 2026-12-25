@@ -63,7 +63,7 @@ Install a C++20 compiler and CMake 3.20 or newer. Free options include GCC, Clan
 23 always-active checks cover full and partial windows, count, mean, population variance, standard deviation, singleton/constant data, end clamping, empty/reversed/out-of-range windows, empty input, and unsigned 0/255 extremes.
 
 ## Verification status
-The project has been committed with a dedicated GitHub Actions workflow. Test status must be read from that workflow; no local test execution is claimed in this checkpoint.
+Hosted verification: ByteWindowMoments GitHub Actions run #3 (ID 51843336669, commit 38378d1612c321e225c78f7bf06b699183fa7f88) completed successfully on 2026-12-26. Release configuration, strict-warning compilation, CTest 1/1, regression executable, and demonstration all passed. The suite contains 23 always-active checks. A separate local build/test is not claimed because GitHub DNS resolution prevented a fresh clone in this environment.
 
 ## Status
-Project 98 implementation and documentation are committed. Project 98 remains active until its hosted workflow succeeds and any failures are corrected. Project 99 must not start before then.
+Project 98 is complete. Source, tests, documentation, demonstration, and hosted verification are complete. Project 99 is next.
