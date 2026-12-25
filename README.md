@@ -8,7 +8,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - Project 91 reuses Project 89's sorted byte occurrence-position index and adds forward (inclusive) and backward (exclusive) nearest-occurrence queries using binary search.
 - Project 91 includes a reusable C++20 API, demo, CMake build, 22 regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and GitHub Actions workflow.
 - Local verification in this run: GNU C++ 14.2.0, CMake Release, strict warnings (-Wall -Wextra -Wpedantic -Werror); configure/build succeeded, CTest passed 1/1, all 22 checks passed, and demo output matched the examples. The local workspace used a faithful local copy of the Project 89 index API because a repository clone was not mounted in this runtime.
-- Hosted verification: GitHub Actions BytePositionSeek runs #3 (51791853005) and #4 (51792031013) succeeded on 2026-12-25 after correcting the quoted dependency path in CMake; final source commit passed all workflow stages. Project 92 is next.
+- Hosted verification: GitHub Actions BytePositionSeek runs #3 (51791853005), #4 (51792031013; final source commit), and #5 (51792141000; final documentation snapshot) succeeded on 2026-12-25 after correcting the quoted dependency path in CMake. Project 92 is next.
 - No future placeholder project directories were created.
 
 ## Progress
@@ -107,7 +107,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 88 — BytePositions (complete; local Release build, CTest 1/1, 15 regression checks, and hosted GitHub Actions run #4 `51769917834` succeeded)
 - [x] 89 — BytePositionSelect (complete; local reconstructed Release build, CTest 1/1, 15 regression checks, and hosted GitHub Actions run #4 `51777281252` succeeded)
 - [x] 90 — BytePositionRank (complete; local reconstructed Release build, CTest 1/1, 20 regression checks, and hosted GitHub Actions run #2 `51784470763` succeeded)
-- [x] 91 — BytePositionSeek (complete; local GNU C++ 14.2.0 Release build, CTest 1/1, 22 regression checks, demo, and GitHub Actions runs #3 `51791853005` and #4 `51792031013` succeeded on 2026-12-25)
+- [x] 91 — BytePositionSeek (complete; local GNU C++ 14.2.0 Release build, CTest 1/1, 22 regression checks, demo, and GitHub Actions runs #3 `51791853005`, #4 `51792031013`, and #5 `51792141000` succeeded on 2026-12-25)
 - [ ] 92 — next
 - [ ] 91–1000 — Not started; continue strictly sequentially
 
