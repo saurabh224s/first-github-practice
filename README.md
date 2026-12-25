@@ -2,6 +2,16 @@
 
 A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed by 1,000 in Python. Each project is developed sequentially and includes working source, tests, a summary, architecture notes, beginner-to-advanced explanation, and a step-by-step run guide.
 
+## Current roadmap checkpoint — 2026-12-25 (Project 90 complete)
+
+- C++ Projects 1–90 are complete in strict sequence. Python Projects 1–1000 have not started.
+- C++ Project 90 — BytePositionRank builds on Project 89's sorted byte occurrence-position index. It counts occurrences strictly before a boundary and within a half-open position range.
+- Project 90 includes a reusable C++20 API, demo, CMake build, 20 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and GitHub Actions workflow.
+- Local verification: GNU C++ 14.2.0, CMake Release, strict warnings (-Wall -Wextra -Wpedantic -Werror); configure/build succeeded, CTest passed 1/1, all 20 regression checks passed, and demonstration output matched the examples. The local workspace was reconstructed because a fresh Git clone was blocked by DNS resolution failure for github.com.
+- Hosted verification: GitHub Actions BytePositionRank run #2 (51784470763) succeeded on 2026-12-25. Checkout, Release configuration, strict-warning compilation, regression tests, demonstration, and job completion all passed.
+- C++ Project 91 is next. No future placeholder project directories were created.
+
+
 ## Progress
 
 ### C++
@@ -89,11 +99,16 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 81 — ByteMembership (complete; C++20 sorted-byte membership API using binary search; Release build, CTest 1/1, 16 regression checks, and demo verified locally; GitHub Actions run #3 `51709178255` succeeded on 2026-12-25)
 - [x] 82 — ByteLowerBound (complete; C++20 sorted-byte lower-bound/insertion-index API; Release build, CTest 1/1, 17 regression checks, and demo verified locally; GitHub Actions run #2 `51716851760` succeeded on 2026-12-25)
 
-> **Sequential checkpoint:** Projects 1–84 are complete in order. Project 85 is the next active C++ project. Continue sequentially through Project 1000 before beginning Python Project 1.
+> **Historical sequential checkpoint:** This note records the earlier Project 84 milestone; see the current checkpoint at the top of this README.
 - [x] 83 — ByteUpperBound (complete; C++20 sorted-byte upper-bound API; local GNU C++ 14.2.0 Release build, CTest 1/1, 19 regression checks, and demo passed; GitHub Actions run #2 `51730979577` succeeded on 2026-12-25 after the MSVC warning-portability update)
 - [x] 84 — ByteEqualRange (complete; C++20 equal-range API, demo, CMake, 20 regression checks, architecture/learning/run guide; GNU C++ 14.2.0 Release build, CTest 1/1, and demo verified locally; GitHub Actions run #2 `51738281233` succeeded on 2026-12-25)
-- [ ] 85 — Next sequential C++ project
-- [ ] 86–1000 — Not started; continue strictly sequentially
+- [x] 85 — ByteBinarySearch (complete; local Release build, CTest 1/1, 19 regression checks, and hosted GitHub Actions run #1 `51746738300` succeeded)
+- [x] 86 — ByteMultiSearch (complete; local Release build, CTest 1/1, 20 regression checks, and hosted GitHub Actions run #1 `51754991353` succeeded)
+- [x] 87 — ByteIndexMap (complete; local Release build, CTest 1/1, 27 regression checks, and hosted GitHub Actions run #2 `51755296589` succeeded)
+- [x] 88 — BytePositions (complete; local Release build, CTest 1/1, 15 regression checks, and hosted GitHub Actions run #4 `51769917834` succeeded)
+- [x] 89 — BytePositionSelect (complete; local reconstructed Release build, CTest 1/1, 15 regression checks, and hosted GitHub Actions run #4 `51777281252` succeeded)
+- [x] 90 — BytePositionRank (complete; local reconstructed Release build, CTest 1/1, 20 regression checks, and hosted GitHub Actions run #2 `51784470763` succeeded)
+- [ ] 91–1000 — Not started; continue strictly sequentially
 
 ### Python
 
@@ -379,7 +394,7 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 - [C++ Project 72 — ByteUnique](cpp/project%2072/)
 
 
-## Current roadmap checkpoint — 2026-12-25
+## Historical roadmap checkpoint — 2026-12-25
 
 - C++ Projects 1–84 are complete; Python Projects 1–1000 remain not started.
 - C++ Project 85 is the next sequential project and has not started.
@@ -390,7 +405,7 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 - The earlier run #3 failure was a workflow path-quoting issue, corrected in commits 899aef2fd0415f4e5c235928c24bc0fdd65f17be and e0b2cdb74262628f82263bc63dbed4e3cbf33781 before the successful run.
 
 
-## Current roadmap checkpoint — 2026-12-25 (Project 82 complete)
+## Historical roadmap checkpoint — 2026-12-25 (Project 82 complete)
 
 - C++ Projects 1–84 are complete; Python Projects 1–1000 remain not started.
 - C++ Project 85 is the next sequential project and has not started.
@@ -401,7 +416,7 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 - Projects 82, 83, and 84 are complete after their documented local and hosted verification; Project 85 has not started.
 
 
-## Current roadmap checkpoint — 2026-12-25 (Project 84 complete)
+## Historical roadmap checkpoint — 2026-12-25 (Project 84 complete)
 
 - C++ Projects 1–84 are complete in order; Python Projects 1–1000 remain not started.
 - Project 83 — ByteUpperBound completed after local verification and successful GitHub Actions run #2 (51730979577).
@@ -423,7 +438,7 @@ Local GNU C++ 14.2.0 Release configure/build succeeded with `-Wall -Wextra -Wped
 - [C++ Project 85 — ByteBinarySearch](cpp/project%2085/)
 
 
-## Current roadmap checkpoint — 2026-12-25 (Project 85 complete)
+## Historical roadmap checkpoint — 2026-12-25 (Project 85 complete)
 
 - C++ Projects 1–85 remain complete in order; Python Projects 1–1000 remain not started.
 - Project 85 — ByteBinarySearch is complete. It returns the first index of a target byte in a sorted byte sequence, or an empty optional when absent; duplicate runs return their first index.
@@ -432,7 +447,7 @@ Local GNU C++ 14.2.0 Release configure/build succeeded with `-Wall -Wextra -Wped
 - Hosted GitHub Actions ByteBinarySearch run #1 (`51746738300`) succeeded on 2026-12-25: Release configuration, strict-warning build, regression tests, demonstration, and job completion passed. Project 86 — ByteMultiSearch is complete; implementation, 20 local regression checks, documentation, and workflow are committed. Hosted GitHub Actions run #1 (51754991353) succeeded.
 
 
-## Current roadmap checkpoint — 2026-12-25 (Project 86 active)
+## Historical roadmap checkpoint — 2026-12-25 (Project 86 active)
 
 - C++ Projects 1–85 are complete in order; Python Projects 1–1000 have not started.
 - C++ Project 86 — ByteMultiSearch is complete. It batch-searches arbitrary-order byte queries in one sorted byte sequence, preserves query order, and returns the first matching index or an empty optional.
@@ -441,7 +456,7 @@ Local GNU C++ 14.2.0 Release configure/build succeeded with `-Wall -Wextra -Wped
 - Hosted GitHub Actions ByteMultiSearch run #1 (51754991353) succeeded on 2026-12-25: Release configuration, strict-warning build, CTest 1/1, demonstration, and job completion passed. Project 87 has not started.
 
 
-## Current roadmap checkpoint — 2026-12-25 (Project 86 complete)
+## Historical roadmap checkpoint — 2026-12-25 (Project 86 complete)
 
 - C++ Projects 1–86 are complete in order; Python Projects 1–1000 have not started.
 - C++ Project 86 — ByteMultiSearch searches multiple arbitrary-order byte queries in one sorted byte sequence. It sorts query indices, sweeps the stored sequence once, preserves caller query order, and returns first-match optional indices.
@@ -450,7 +465,7 @@ Local GNU C++ 14.2.0 Release configure/build succeeded with `-Wall -Wextra -Wped
 - Hosted verification: GitHub Actions ByteMultiSearch run #1 (51754991353) succeeded on 2026-12-25. Release configure, strict-warning compilation, CTest 1/1, demo, and job completion passed. Project 87 is active; Project 88 has not started.
 
 
-## Current roadmap checkpoint — 2026-12-25 (Project 87 active)
+## Historical roadmap checkpoint — 2026-12-25 (Project 87 active)
 
 - C++ Projects 1–86 are complete in order; Python Projects 1–1000 have not started.
 - C++ Project 86 — ByteMultiSearch is complete. Local GNU C++ 14.2.0 Release build, strict-warning compilation, CTest 1/1, 20 regression checks, demonstration, and GitHub Actions run #1 (51754991353) succeeded.
@@ -459,7 +474,7 @@ Local GNU C++ 14.2.0 Release configure/build succeeded with `-Wall -Wextra -Wped
 - Hosted GitHub Actions ByteIndexMap run is pending. Project 88 has not started.
 
 
-## Current roadmap checkpoint — 2026-12-25 (Project 87 complete)
+## Historical roadmap checkpoint — 2026-12-25 (Project 87 complete)
 
 - C++ Projects 1–87 are complete in order; Python Projects 1–1000 have not started.
 - C++ Project 87 — ByteIndexMap builds a fixed 256-entry direct-address index recording each byte's first position, last position, and frequency in one pass.
@@ -469,7 +484,7 @@ Local GNU C++ 14.2.0 Release configure/build succeeded with `-Wall -Wextra -Wped
 - C++ Project 88 is the next sequential project and has not started. Python Projects 1–1000 remain not started.
 
 
-## Current roadmap checkpoint — 2026-12-25 (Project 88 active)
+## Historical roadmap checkpoint — 2026-12-25 (Project 88 active)
 
 - C++ Projects 1–87 are complete in order; Python Projects 1–1000 have not started.
 - C++ Project 88 — BytePositions builds an occurrence index with 256 direct-address buckets. Each bucket contains the ascending positions of one byte value in the input.
@@ -478,7 +493,7 @@ Local GNU C++ 14.2.0 Release configure/build succeeded with `-Wall -Wextra -Wped
 - Hosted GitHub Actions verification is pending. Project 88 remains active; Project 89 has not started.
 
 
-## Current roadmap checkpoint — 2026-12-25 (Project 88 complete)
+## Historical roadmap checkpoint — 2026-12-25 (Project 88 complete)
 
 - C++ Projects 1–88 are complete in order; Python Projects 1–1000 have not started.
 - C++ Project 88 — BytePositions builds a 256-bucket direct-address index containing every ascending occurrence position for each byte value.
@@ -488,7 +503,7 @@ Local GNU C++ 14.2.0 Release configure/build succeeded with `-Wall -Wextra -Wped
 - C++ Project 89 is the next sequential project and has not started. Python Projects 1–1000 remain not started.
 
 
-## Current roadmap checkpoint — 2026-12-25 (Project 89 active)
+## Historical roadmap checkpoint — 2026-12-25 (Project 89 active)
 
 - C++ Projects 1–88 are complete in order; Python Projects 1–1000 have not started.
 - C++ Project 89 — BytePositionSelect builds a 256-bucket occurrence-position index and returns the original zero-based position of a requested zero-based occurrence of a byte, or an empty optional when absent.
@@ -497,7 +512,7 @@ Local GNU C++ 14.2.0 Release configure/build succeeded with `-Wall -Wextra -Wped
 - Hosted verification: BytePositionSelect GitHub Actions run #4 (51777281252) was in progress after checkout and Release configuration; strict-warning compilation and subsequent steps had not yet completed at the time of this update. Project 89 remains active; Project 90 has not started.
 
 
-## Current roadmap checkpoint — 2026-12-25 (Project 89 complete)
+## Historical roadmap checkpoint — 2026-12-25 (Project 89 complete)
 
 - C++ Projects 1–89 are complete in order; Python Projects 1–1000 have not started.
 - C++ Project 89 — BytePositionSelect builds a 256-bucket occurrence-position index and returns the original zero-based position of a requested zero-based occurrence of a byte, or an empty optional when absent.
