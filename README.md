@@ -425,7 +425,7 @@ Local GNU C++ 14.2.0 Release configure/build succeeded with `-Wall -Wextra -Wped
 
 ## Current roadmap checkpoint — 2026-12-25 (Project 85 complete)
 
-- C++ Projects 1–84 remain complete in order; Python Projects 1–1000 remain not started.
+- C++ Projects 1–85 remain complete in order; Python Projects 1–1000 remain not started.
 - Project 85 — ByteBinarySearch is complete. It returns the first index of a target byte in a sorted byte sequence, or an empty optional when absent; duplicate runs return their first index.
 - Project 85 source, CMake, demo, 19 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow are committed.
 - Local verification: GNU C++ 14.2.0, CMake Release, strict warnings `-Wall -Wextra -Wpedantic -Werror`; configure/build succeeded, CTest 1/1 passed, regression executable 19 checks passed, and demo output was `found=true index=1`.
