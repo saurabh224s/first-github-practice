@@ -97,8 +97,8 @@ The always-active regression executable checks full and interior ranges, inclusi
 
 ## Verification status
 
-Implementation, CMake, regression tests, demonstration, and dedicated GitHub Actions workflow are committed. Hosted CI has been triggered by the workflow addition; its result must be checked before marking Project 94 complete. No local test execution is claimed in this checkpoint.
+Hosted verification: ByteWindowFrequency GitHub Actions run #1 (ID 51814308008) succeeded on 2026-12-25. Checkout, Release CMake configuration, strict-warning compilation, CTest (1/1), demonstration, and job completion all passed. The demo reported counts 0x00=1, 0x10=1, 0x2A=2, and 0xFF=2 for [2,8). No local test execution is claimed; hosted CI is the verified execution environment.
 
 ## Status
 
-Project 94 is active. Do not start Project 95 until the workflow is green, any failures are corrected, and the final verification record and root tracker are committed.
+Project 94 is complete. Project 95 is next and has not started.
