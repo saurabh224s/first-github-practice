@@ -56,7 +56,7 @@ Prerequisites: C++20 compiler and CMake 3.20+. Free choices include GCC, Clang, 
 The suite checks symmetric, positive-skew, negative-skew, constant/zero-variance, partial, clamped, empty, reversed, out-of-range, empty-input, and unsigned-byte-extreme windows. The executable prints its actual check count.
 
 ## Verification status
-A dedicated GitHub Actions workflow runs a Release CMake build with strict warnings, CTest, and the demo on pushes to development/project-series and pull requests. Project 99 remains active until hosted CI succeeds and any failures are corrected. No local test result is claimed.
+Hosted verification: GitHub Actions ByteWindowSkewness run #2 (ID 51850229045, commit 81851c9d3db7f3c3df33f5340f095dcd6e6c0e8a) succeeded on 2026-12-26. Release configure, strict-warning build, CTest 1/1, and the demonstration passed; the source contains 25 always-active check calls. No local test result is claimed because a fresh clone failed with GitHub DNS resolution.
 
 ## Status
 Project 99 is complete: source, tests, documentation, demo, and hosted CI verification are committed. Project 100 has not started.
