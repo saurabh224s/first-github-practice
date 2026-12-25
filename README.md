@@ -435,7 +435,16 @@ Local GNU C++ 14.2.0 Release configure/build succeeded with `-Wall -Wextra -Wped
 ## Current roadmap checkpoint — 2026-12-25 (Project 86 active)
 
 - C++ Projects 1–85 are complete in order; Python Projects 1–1000 have not started.
-- C++ Project 86 — ByteMultiSearch is active. It batch-searches arbitrary-order byte queries in one sorted byte sequence, preserves query order, and returns the first matching index or an empty optional.
+- C++ Project 86 — ByteMultiSearch is complete. It batch-searches arbitrary-order byte queries in one sorted byte sequence, preserves query order, and returns the first matching index or an empty optional.
 - Project 86 source, CMake build, demo, 20 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow are committed.
 - Local verification: GNU C++ 14.2.0, CMake Release, strict warnings; configure/build succeeded, CTest 1/1 passed, 20 regression checks passed, and the demo output was verified.
-- Hosted GitHub Actions verification is pending. Project 87 has not started.
+- Hosted GitHub Actions ByteMultiSearch run #1 (51754991353) succeeded on 2026-12-25: Release configuration, strict-warning build, CTest 1/1, demonstration, and job completion passed. Project 87 has not started.
+
+
+## Current roadmap checkpoint — 2026-12-25 (Project 86 complete)
+
+- C++ Projects 1–86 are complete in order; Python Projects 1–1000 have not started.
+- C++ Project 86 — ByteMultiSearch searches multiple arbitrary-order byte queries in one sorted byte sequence. It sorts query indices, sweeps the stored sequence once, preserves caller query order, and returns first-match optional indices.
+- Project 86 source, public API, demo, CMake, 20 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/Linux/macOS run guide, and GitHub Actions workflow are committed.
+- Local verification: GNU C++ 14.2.0, CMake Release, strict warnings -Wall -Wextra -Wpedantic -Werror; configure/build succeeded, CTest 1/1 passed, the regression executable reported 20 checks passed, and demo output was verified.
+- Hosted verification: GitHub Actions ByteMultiSearch run #1 (51754991353) succeeded on 2026-12-25. Release configure, strict-warning compilation, CTest 1/1, demo, and job completion passed. Project 87 is next and has not started.
