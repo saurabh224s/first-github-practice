@@ -12,7 +12,7 @@ Example input:
 
 - `rank_before(0x2A, 5)` returns 2: matching offsets 0 and 2 are strictly before 5.
 - `rank_before(0x2A, 9)` returns 4.
-- `rank_in_range(0xFF, 2, 8)` returns 2? No: the half-open range [2, 8) contains offsets 3 and 7, so it returns 2.
+- `rank_in_range(0xFF, 2, 8)` returns 2 because the half-open range [2, 8) contains offsets 3 and 7.
 - An absent byte has rank zero.
 
 ## Architecture and working structure
@@ -98,4 +98,4 @@ byte=0x55 rank_before_9=0
 
 The regression executable covers empty prefixes, strict boundary inclusion/exclusion, prefix boundaries at and beyond the sequence length, multiple byte values, absent values, zero and maximum byte values, full/middle/singleton/empty ranges, and rejection of reversed ranges.
 
-Verification results are recorded only after the corresponding local or hosted commands have actually run. Project 90 is complete only after source, tests, documentation, and hosted workflow verification are all confirmed.
+Local verification: GNU C++ 14.2.0 and CMake Release configuration/build succeeded with strict warnings (-Wall -Wextra -Wpedantic -Werror); CTest passed 1/1 and the regression executable reported 20 checks passed. The demonstration output matched the examples. The local verification used a reconstructed build workspace because a fresh clone could not be made: this runtime could not resolve github.com via DNS. Hosted verification: GitHub Actions BytePositionRank run #2 (ID 51784470763, triggered by commit 16d5c79616d39406fa8cb1688df2889009ceea87) completed successfully on 2026-12-25. Checkout, Release configuration, strict-warning build, regression tests, demonstration, and job completion all succeeded. Project 90 is complete; Project 91 is next.
