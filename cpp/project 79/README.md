@@ -47,3 +47,8 @@ On Windows, use Visual Studio Community with **Desktop development with C++**. O
 ## Verification status
 
 Verified locally on 2026-12-25 using the exact source, header, demo, test, and CMake file contents fetched from this branch. Environment: GNU C++ 14.2.0, CMake Release, with `-Wall -Wextra -Wpedantic -Werror`. CMake configure and compilation succeeded; CTest passed 1/1; the regression executable reported `15 checks passed`; the demo printed `disjoint=true`. This local verification does not assert a hosted GitHub Actions result. Hosted CI status was not independently confirmed in this run.
+
+
+## Sequential audit — 2026-12-25
+
+The branch audit confirms that the local Release build and 15 regression checks are documented above, but hosted verification had not yet been recorded. A documentation-only commit is being used to retrigger the existing path-filtered GitHub Actions workflow against the current branch snapshot. Completion remains pending until that run is inspected and succeeds.
