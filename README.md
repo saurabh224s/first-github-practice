@@ -2,16 +2,15 @@
 
 A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed by 1,000 in Python. Each project is developed sequentially and includes working source, tests, a summary, architecture notes, beginner-to-advanced explanation, and a step-by-step run guide.
 
-## Current roadmap checkpoint — 2026-12-25 (Project 93 complete)
+## Current roadmap checkpoint — 2026-12-25 (Project 94 active)
 
 - C++ Projects 1–93 are complete in strict sequence. Python Projects 1–1000 have not started.
-- Project 92 — BytePositionWindow reuses Project 89's sorted byte occurrence-position index and returns a half-open range of bucket indices for occurrences whose original offsets lie in [begin, end). Hosted GitHub Actions run #3 (ID 51799056192) succeeded on 2026-12-25; no local execution is claimed.
-- Project 93 — ByteDistinctWindow reuses Project 89's 256 sorted occurrence buckets and returns distinct byte values present in a half-open input-position window, sorted by unsigned byte value. It includes a C++20 API, demo, CMake build, 17 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux guide, and dedicated GitHub Actions workflow.
-- Hosted verification: ByteDistinctWindow GitHub Actions run #1 (ID 51806179206) succeeded on 2026-12-25. Checkout, Release configuration, strict-warning compilation, CTest regression suite (17 checks), demonstration, and job completion all passed. No local execution is claimed.
-- Project 94 is next and has not started. No future placeholder project directories were created.
+- Project 93 — ByteDistinctWindow is complete. Its GitHub Actions run #5 (ID 51806285178) succeeded on 2026-12-25 after the documentation update; the workflow ran Release configuration, strict-warning compilation, regression tests (17 checks), demonstration, and job completion.
+- Project 94 — ByteWindowFrequency is the active project. It reuses Project 89's sorted occurrence-position index and calculates a 256-value frequency histogram for a half-open original-input window [begin, end), using two lower-bound searches per byte value.
+- Project 94 now has its C++20 public API, implementation, demonstration, CMake build, 25 always-active regression scenarios, dedicated GitHub Actions workflow, architecture, beginner-to-advanced explanation, and click-by-click Windows/macOS/Linux guide committed. Hosted workflow verification has been triggered; its result must be checked before Project 94 is marked complete. No local test execution is claimed.
+- Project 95 has not started. No future placeholder project directories were created.
 
 ## Progress
-
 ### C++
 
 - [x] 1 — PulseSearch
@@ -109,7 +108,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 91 — BytePositionSeek (complete; local GNU C++ 14.2.0 Release build, CTest 1/1, 22 regression checks, demo, and GitHub Actions runs #3 `51791853005`, #4 `51792031013`, and #5 `51792141000` succeeded on 2026-12-25)
 - [x] 92 — BytePositionWindow (complete; GitHub Actions run #3 `51799056192` passed on 2026-12-25)
 - [x] 93 — ByteDistinctWindow (complete; 17 always-active regression checks and GitHub Actions run #1 `51806179206` succeeded on 2026-12-25; no local execution claimed)
-- [ ] 94–1000 — Not started; continue strictly sequentially
+- [ ] 94 — ByteWindowFrequency (active; hosted verification pending)\n- [ ] 95–1000 — Not started; continue strictly sequentially
 
 ### Python
 
