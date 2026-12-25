@@ -103,7 +103,7 @@ The always-active test executable checks: a two-way tie in a window, a unique mo
 
 ## Verification status
 
-Project 96 has been committed with its reusable API, implementation, demo, CMake build, 24 always-active regression checks, architecture, learning material, run guide, and dedicated GitHub Actions workflow. Hosted workflow verification is pending; no local build or test run is claimed in this checkpoint.
+Project 96 has been committed with its reusable API, implementation, demo, CMake build, 24 always-active regression assertions, architecture, learning material, run guide, and dedicated GitHub Actions workflow. Hosted GitHub Actions run #2 (ID 51828371636) succeeded on 2026-12-25: checkout, Release configuration, strict-warning compilation, CTest 1/1, and the demonstration all passed. The demo printed `window=[2,8) max_frequency=2 modes=0x2A,0xFF`. No separate local build or test run is claimed.
 
 ## Status
 
