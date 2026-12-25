@@ -90,8 +90,8 @@ byte=0x55 count=0 positions=none
 
 The test executable has 17 always-active checks for full ranges, interior boundaries, exact begin/end semantics, single matches, absent bytes, empty/reversed windows, ranges beyond the input, and empty input.
 
-Verification status: source and test implementation committed; local and hosted execution are pending. Do not treat this project as complete until both are verified.
+Verification record: GitHub Actions BytePositionWindow run #3 (ID 51799056192, head commit 101db64abe372f6f6f4108fe16aa70d494cff72f) succeeded on 2026-12-25. Checkout, Release CMake configuration, strict-warning compilation, CTest regression suite, demonstration, and job completion all passed. The workflow reported all 17 always-active regression checks passing. A local clone/build was not possible in this run because GitHub DNS resolution failed; no local test pass is claimed.
 
 ## Status
 
-Project 92 is active. Project 93 has not started.
+Project 92 is complete. Project 93 is next and has not started.
