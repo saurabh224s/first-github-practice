@@ -147,4 +147,4 @@ The always-active CHECK suite covers empty input, singleton hit/miss, first/midd
 
 Local verification was run against the project source snapshot using GNU C++ 14.2.0 and CMake Release mode with `-Wall -Wextra -Wpedantic -Werror`. Configuration and compilation succeeded; CTest passed 1/1; the regression executable reported 19 checks passed; and the demo printed `found=true index=1`.
 
-Hosted GitHub Actions verification is pending for the committed branch revision. Project 85 remains active until that run is confirmed successful and the final tracker/documentation checkpoint is committed.
+Hosted verification: GitHub Actions ByteBinarySearch run #1 (run ID `51746738300`, head commit `9a00995acddd14bf11e0e2aaed03a96c3787fa7e`) completed successfully on 2026-12-25. Release configuration, strict-warning compilation, regression tests, demonstration, and job completion all succeeded. Project 85 is complete; Project 86 is next and has not started.
