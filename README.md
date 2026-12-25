@@ -457,3 +457,13 @@ Local GNU C++ 14.2.0 Release configure/build succeeded with `-Wall -Wextra -Wped
 - C++ Project 87 — ByteIndexMap is active. Its C++20 fixed 256-entry direct-address index records each byte's first position, last position, and frequency in one pass.
 - Project 87 source, public API, demo, CMake, 27 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click platform run guide, and GitHub Actions workflow are committed. Local GNU C++ 14.2.0 Release build and strict-warning compilation succeeded; CTest 1/1 passed, 27 checks passed, and demo output was verified.
 - Hosted GitHub Actions ByteIndexMap run is pending. Project 88 has not started.
+
+
+## Current roadmap checkpoint — 2026-12-25 (Project 87 complete)
+
+- C++ Projects 1–87 are complete in order; Python Projects 1–1000 have not started.
+- C++ Project 87 — ByteIndexMap builds a fixed 256-entry direct-address index recording each byte's first position, last position, and frequency in one pass.
+- Project 87 source, public API, demo, CMake, 27 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click platform run guide, and GitHub Actions workflow are committed.
+- Local verification: GNU C++ 14.2.0 Release configuration/build with strict warnings succeeded; CTest passed 1/1, the regression executable reported 27 checks passed, and demonstration output was verified.
+- Hosted verification: GitHub Actions ByteIndexMap run #2 (51755296589, associated with commit 367c9a2fc5d3f2526e118d69eb7754b396cb50a3) succeeded on 2026-12-25. Checkout, Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed.
+- C++ Project 88 is the next sequential project and has not started. Python Projects 1–1000 remain not started.
