@@ -2,16 +2,16 @@
 
 A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed by 1,000 in Python. Each project is developed sequentially and includes working source, tests, a summary, architecture notes, beginner-to-advanced explanation, and a step-by-step run guide.
 
-## Current roadmap checkpoint — 2026-12-25 (Project 95 active)
+## Current roadmap checkpoint — 2026-12-25 (Project 95 complete)
 
-- C++ Projects 1–94 are complete in strict sequence. Project 95 — ByteWindowEntropy is active; it must pass hosted verification before Project 96 begins. Python Projects 1–1000 have not started.
+- C++ Projects 1–95 are complete in strict sequence. Python Projects 1–1000 have not started. Python Projects 1–1000 have not started.
 - Project 93 — ByteDistinctWindow remains complete; its hosted GitHub Actions run #5 (ID 51806285178) succeeded after the documentation update on 2026-12-25.
 - Project 94 — ByteWindowFrequency provides a 256-value frequency histogram for a half-open original-input window [begin, end), reusing Project 89's sorted occurrence-position index and two lower-bound searches per byte value.
 - Project 94 includes a reusable C++20 API, implementation, demo, CMake build, 25 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux guide, and dedicated GitHub Actions workflow.
 - Hosted verification: ByteWindowFrequency GitHub Actions run #1 (ID 51814308008) succeeded on 2026-12-25. Release configuration, strict-warning compilation, CTest 1/1, demonstration, and job completion passed. Demonstration confirmed the [2,8) histogram: 0x00=1, 0x10=1, 0x2A=2, 0xFF=2. No local execution is claimed.
-- Project 95 — ByteWindowEntropy calculates Shannon entropy (bits per byte) from the Project 94 256-value histogram over a half-open window, using the Project 89 occurrence index. It includes a reusable C++20 API, demo, CMake build, 18 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click cross-platform guide, and dedicated GitHub Actions workflow. Hosted CI is pending; no local execution is claimed.
-- Project 95 CI history: initial run #1 (ID 51820722020) configured and compiled successfully but correctly failed on a mistaken expected entropy value in the boundary-window regression. The expectation was corrected from 1.5 to 2.0 bits (four equally likely values); follow-up run #2 (ID 51820786302) is in progress. Project 95 remains active until that run passes.
-- Project 96 is next but must not start until Project 95 source, documentation, tests, and hosted verification are complete. No future placeholder project directories were created.
+- Project 95 — ByteWindowEntropy calculates Shannon entropy (bits per byte) from the Project 94 256-value histogram over a half-open window, using the Project 89 occurrence index. It includes a reusable C++20 API, demo, CMake build, 18 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click cross-platform guide, and dedicated GitHub Actions workflow. Hosted GitHub Actions run #2 (ID 51820786302) succeeded on 2026-12-25: Release configuration, strict-warning build, CTest, and demonstration all passed. The first run exposed an incorrect expected entropy value for a four-symbol uniform window; the test expectation was corrected from 1.5 to 2.0 bits and the follow-up run passed. No local execution is claimed.
+- Project 95 CI history: initial run #1 (ID 51820722020) configured and compiled successfully but failed on a mistaken expected entropy value in the boundary-window regression. The expectation was corrected from 1.5 to 2.0 bits (four equally likely values); follow-up run #2 (ID 51820786302) succeeded.
+- Project 96 is next and has not started. No future placeholder project directories were created.
 
 ## Progress### C++
 
@@ -111,7 +111,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 92 — BytePositionWindow (complete; GitHub Actions run #3 `51799056192` passed on 2026-12-25)
 - [x] 93 — ByteDistinctWindow (complete; 17 always-active regression checks and GitHub Actions run #1 `51806179206` succeeded on 2026-12-25; no local execution claimed)
 - [x] 94 — ByteWindowFrequency
-- [ ] 95 — ByteWindowEntropy (active; hosted verification pending) (complete; GitHub Actions run #1 `51814308008` succeeded on 2026-12-25; no local execution claimed)\n- [ ] 95–1000 — Not started; continue strictly sequentially
+- [x] 95 — ByteWindowEntropy (complete; hosted GitHub Actions run #2 `51820786302` succeeded on 2026-12-25) (complete; GitHub Actions run #1 `51814308008` succeeded on 2026-12-25; no local execution claimed)\n- [ ] 95–1000 — Not started; continue strictly sequentially
 
 ### Python
 

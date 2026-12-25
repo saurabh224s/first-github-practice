@@ -91,8 +91,8 @@ The always-active test executable checks uniform four-symbol entropy, constant s
 
 ## Verification status
 
-The first hosted GitHub Actions run for this project is the authoritative execution check. Do not treat the commit itself as a passing test: check the linked workflow result for Release configuration, strict-warning compilation, CTest, and demo completion. No local run is claimed by this commit.
+Hosted verification: ByteWindowEntropy GitHub Actions run #2 (ID 51820786302) succeeded on 2026-12-25. Release CMake configuration, strict-warning compilation, CTest regression suite, and demonstration all passed. The initial run caught an incorrect expected entropy for a four-symbol uniform subrange; the expected value was corrected from 1.5 to 2.0 bits and the follow-up run passed. No local run is claimed.
 
 ## Status
 
-Project 95 is the active project. Project 96 must not begin until source, documentation, available tests, and hosted verification are complete.
+Project 95 is complete. Project 96 is next and has not started.
