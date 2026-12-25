@@ -2,13 +2,14 @@
 
 A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed by 1,000 in Python. Each project is developed sequentially and includes working source, tests, a summary, architecture notes, beginner-to-advanced explanation, and a step-by-step run guide.
 
-## Current roadmap checkpoint — 2026-12-25 (Project 92 active)
+## Current roadmap checkpoint — 2026-12-25 (Project 92 complete)
 
-- C++ Projects 1–91 are complete in strict sequence. C++ Project 92 — BytePositionWindow is active; Python Projects 1–1000 have not started.
-- Project 92 reuses Project 89's sorted byte occurrence-position index and returns a half-open range of bucket indices for occurrences whose original offsets lie in [begin, end). It uses two lower-bound searches without copying positions.
+- C++ Projects 1–92 are complete in strict sequence. Python Projects 1–1000 have not started.
+- Project 92 — BytePositionWindow reuses Project 89's sorted byte occurrence-position index and returns a half-open range of bucket indices for occurrences whose original offsets lie in [begin, end). It uses two lower-bound searches without copying positions.
 - Project 92 includes a reusable C++20 API, demo, CMake build, 17 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and GitHub Actions workflow.
-- Verification status: source, tests, documentation, CMake, and workflow are committed. A local repository clone could not be obtained in this run because GitHub DNS resolution failed; no local test pass is claimed. Hosted workflow verification is pending.
-- Project 93 has not started. No future placeholder project directories were created.
+- Hosted verification: GitHub Actions BytePositionWindow run #3 (ID 51799056192, head commit 101db64abe372f6f6f4108fe16aa70d494cff72f) succeeded on 2026-12-25. Checkout, Release CMake configuration, strict-warning compilation, CTest regression suite, demonstration, and job completion all passed. The local clone attempt could not resolve github.com, so no local execution is claimed.
+- Project 93 is next and has not started. No future placeholder project directories were created.
+
 ## Progress
 
 ### C++
@@ -106,7 +107,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 89 — BytePositionSelect (complete; local reconstructed Release build, CTest 1/1, 15 regression checks, and hosted GitHub Actions run #4 `51777281252` succeeded)
 - [x] 90 — BytePositionRank (complete; local reconstructed Release build, CTest 1/1, 20 regression checks, and hosted GitHub Actions run #2 `51784470763` succeeded)
 - [x] 91 — BytePositionSeek (complete; local GNU C++ 14.2.0 Release build, CTest 1/1, 22 regression checks, demo, and GitHub Actions runs #3 `51791853005`, #4 `51792031013`, and #5 `51792141000` succeeded on 2026-12-25)
-- [ ] 92 — BytePositionWindow (active; local/hosted verification pending)
+- [x] 92 — BytePositionWindow (complete; GitHub Actions run #3 `51799056192` passed on 2026-12-25)
 - [ ] 93 — next
 - [ ] 92–1000 — Not started; continue strictly sequentially
 
