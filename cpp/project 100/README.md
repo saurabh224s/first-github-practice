@@ -110,8 +110,14 @@ The executable prints its actual number of checks; CTest returns a failing exit 
 
 ## Verification status
 
-The Project 100 GitHub Actions workflow was added with Release configuration, strict compiler warnings, CTest, and a demo smoke run. Its result must be checked before marking this project complete. No local build or test result is claimed in this initial checkpoint.
+GitHub Actions ByteWindowKurtosis CI run #1 (ID 51856573447, workflow commit 6e52d8dfb13e30dc84da571f53e778b3f466630e) completed successfully on 2026-12-26. The hosted runner used GNU C++ 15.2.0 and completed Release CMake configuration, strict-warning compilation, CTest 1/1, and the demonstration. The demonstration printed:
+
+```text
+count=4 mean=0.250000 population_variance=0.187500 fourth_central_moment=0.082031 excess_kurtosis=-0.666667
+```
+
+The always-active regression executable contains 28 checks and CTest reported the regression test passed. This is hosted verification; no separate local build or test result is claimed.
 
 ## Status
 
-Project 100 is active until its source, documentation, regression suite, and hosted verification are complete. Project 101 must not start before this project is verified.
+Project 100 is complete: reusable source, public API, demo, CMake, 28 regression checks, architecture, beginner-to-advanced explanation, platform run guide, and successful hosted verification are committed. Project 101 has not started.
