@@ -1,0 +1,25 @@
+name: ByteLowerBound
+on:
+  push:
+    paths:
+      - 'cpp/project 82/**'
+      - '.github/workflows/byte-lower-bound.yml'
+  pull_request:
+    paths:
+      - 'cpp/project 82/**'
+      - '.github/workflows/byte-lower-bound.yml'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S 'cpp/project 82' -B 'cpp/project 82/build' -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build 'cpp/project 82/build' --parallel
+      - name: Run regression tests
+        run: ctest --test-dir 'cpp/project 82/build' --output-on-failure
+      - name: Run demonstration
+        working-directory: 'cpp/project 82/build'
+        run: ./byte_lower_bound_demo
