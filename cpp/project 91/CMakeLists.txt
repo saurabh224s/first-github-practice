@@ -7,7 +7,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 add_library(byte_position_seek
     src/byte_position_seek.cpp
-    ../project\\ 89/src/byte_position_select.cpp)
+    "../project 89/src/byte_position_select.cpp")
 target_include_directories(byte_position_seek PUBLIC include "../project 89/include")
 
 if(MSVC)
