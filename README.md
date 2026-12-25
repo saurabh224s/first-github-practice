@@ -467,3 +467,12 @@ Local GNU C++ 14.2.0 Release configure/build succeeded with `-Wall -Wextra -Wped
 - Local verification: GNU C++ 14.2.0 Release configuration/build with strict warnings succeeded; CTest passed 1/1, the regression executable reported 27 checks passed, and demonstration output was verified.
 - Hosted verification: GitHub Actions ByteIndexMap run #2 (51755296589, associated with commit 367c9a2fc5d3f2526e118d69eb7754b396cb50a3) succeeded on 2026-12-25. Checkout, Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed.
 - C++ Project 88 is the next sequential project and has not started. Python Projects 1–1000 remain not started.
+
+
+## Current roadmap checkpoint — 2026-12-25 (Project 88 active)
+
+- C++ Projects 1–87 are complete in order; Python Projects 1–1000 have not started.
+- C++ Project 88 — BytePositions builds an occurrence index with 256 direct-address buckets. Each bucket contains the ascending positions of one byte value in the input.
+- Project 88 includes a C++20 reusable API, demonstration, CMake build, 15 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/Linux/macOS run guide, and GitHub Actions workflow.
+- Local verification: GNU C++ 14.2.0 and CMake 3.31.6 Release configuration/build succeeded with -Wall -Wextra -Wpedantic -Werror; CTest passed 1/1, the regression executable reported 15 checks passed, and demonstration output matched the documented positions.
+- Hosted GitHub Actions verification is pending. Project 88 remains active; Project 89 has not started.
