@@ -103,7 +103,7 @@ The always-active test executable checks: a two-way tie in a window, a unique mo
 
 ## Verification status
 
-Project 96 has been committed with its reusable API, implementation, demo, CMake build, 22 always-active regression checks, architecture, learning material, run guide, and dedicated GitHub Actions workflow. Hosted workflow verification is pending; no local build or test run is claimed in this checkpoint.
+Project 96 has been committed with its reusable API, implementation, demo, CMake build, 24 always-active regression checks, architecture, learning material, run guide, and dedicated GitHub Actions workflow. Hosted workflow verification is pending; no local build or test run is claimed in this checkpoint.
 
 ## Status
 
