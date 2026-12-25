@@ -371,10 +371,10 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 
 ## Current roadmap checkpoint — 2026-12-25
 
-- C++ Projects 1–79 are recorded complete; Python Projects 1–1000 remain not started.
-- C++ Project 80 — ByteOverlap remains active. Project 81 has not started.
-- ByteOverlap counts distinct byte values shared by two sorted byte sequences; duplicate runs contribute one shared value each.
+- C++ Projects 1–80 are complete; Python Projects 1–1000 remain not started.
+- C++ Project 81 is the next sequential project and has not started.
+- Project 80 — ByteOverlap counts distinct byte values shared by two sorted byte sequences; duplicate runs contribute one shared value each.
 - Project 80 includes a reusable C++20 API, demo, CMake build, 16 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow.
-- GitHub Actions run #3 (51692777963) successfully configured and built the Release targets with strict warnings and passed CTest 1/1, but the demo step failed because the executable path contained a space and was not quoted.
-- Corrected the workflow in commit 899aef2fd0415f4e5c235928c24bc0fdd65f17be, then made the demo invocation more robust in commit e0b2cdb74262628f82263bc63dbed4e3cbf33781 by setting the build directory as working-directory and invoking ./byte_overlap_demo.
-- The fetched source snapshot was independently rebuilt locally with GNU C++ 14.2.0, Release mode, and strict warnings; CTest passed 1/1, all 16 checks passed, and the demo printed distinct_common_values=2. A successful hosted run for the corrected workflow is still unconfirmed, so Project 80 remains active.
+- Local verification of the fetched source snapshot used GNU C++ 14.2.0, Release mode, and -Wall -Wextra -Wpedantic -Werror: configure/build succeeded, CTest passed 1/1, all 16 checks passed, and the demo printed distinct_common_values=2.
+- Hosted verification: GitHub Actions ByteOverlap run #6 (51700897586) succeeded on 2026-12-25. Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed.
+- The earlier run #3 failure was a workflow path-quoting issue, corrected in commits 899aef2fd0415f4e5c235928c24bc0fdd65f17be and e0b2cdb74262628f82263bc63dbed4e3cbf33781 before the successful run.
