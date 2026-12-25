@@ -129,4 +129,4 @@ The suite checks all 256 slots exist, empty-input defaults, byte values 0 and 25
 
 ## Verification status
 
-Local GNU C++ 14.2.0 Release configuration and strict-warning build succeeded. CTest passed 1/1, the regression executable reported 27 checks passed, and the demo output was verified. Hosted GitHub Actions verification is pending. Project 87 remains active until hosted CI succeeds and the root tracker is updated.
+Local GNU C++ 14.2.0 Release configuration and strict-warning build succeeded. CTest passed 1/1, the regression executable reported 27 checks passed, and the demo output was verified. Hosted GitHub Actions ByteIndexMap run #2 (run ID `51755296589`, associated with commit `367c9a2fc5d3f2526e118d69eb7754b396cb50a3`) completed successfully on 2026-12-25. The `build-test` job passed checkout, Release configuration, strict-warning compilation, regression tests, demonstration, and job completion. Project 87 is complete; Project 88 has not started.
