@@ -59,4 +59,4 @@ The suite checks symmetric, positive-skew, negative-skew, constant/zero-variance
 A dedicated GitHub Actions workflow runs a Release CMake build with strict warnings, CTest, and the demo on pushes to development/project-series and pull requests. Project 99 remains active until hosted CI succeeds and any failures are corrected. No local test result is claimed.
 
 ## Status
-Project 99 implementation and documentation committed; awaiting hosted CI verification. Project 100 has not started.
+Project 99 is complete: source, tests, documentation, demo, and hosted CI verification are committed. Project 100 has not started.
