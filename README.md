@@ -89,7 +89,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 81 — ByteMembership (complete; C++20 sorted-byte membership API using binary search; Release build, CTest 1/1, 16 regression checks, and demo verified locally; GitHub Actions run #3 `51709178255` succeeded on 2026-12-25)
 - [x] 82 — ByteLowerBound (complete; C++20 sorted-byte lower-bound/insertion-index API; Release build, CTest 1/1, 17 regression checks, and demo verified locally; GitHub Actions run #2 `51716851760` succeeded on 2026-12-25)
 
-> **Sequential checkpoint:** Projects 1–82 are complete in order. Project 83 is the next active C++ project. Continue sequentially through Project 1000 before beginning Python Project 1.
+> **Sequential checkpoint:** Projects 1–84 are complete in order. Project 85 is the next active C++ project. Continue sequentially through Project 1000 before beginning Python Project 1.
 - [x] 83 — ByteUpperBound (complete; C++20 sorted-byte upper-bound API; local GNU C++ 14.2.0 Release build, CTest 1/1, 19 regression checks, and demo passed; GitHub Actions run #2 `51730979577` succeeded on 2026-12-25 after the MSVC warning-portability update)
 - [x] 84 — ByteEqualRange (complete; C++20 equal-range API, demo, CMake, 20 regression checks, architecture/learning/run guide; GNU C++ 14.2.0 Release build, CTest 1/1, and demo verified locally; GitHub Actions run #2 `51738281233` succeeded on 2026-12-25)
 - [ ] 85 — Next sequential C++ project
@@ -381,8 +381,8 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 
 ## Current roadmap checkpoint — 2026-12-25
 
-- C++ Projects 1–83 are complete; Python Projects 1–1000 remain not started.
-- C++ Project 84 is the next sequential project and has not started.
+- C++ Projects 1–84 are complete; Python Projects 1–1000 remain not started.
+- C++ Project 85 is the next sequential project and has not started.
 - Project 80 — ByteOverlap counts distinct byte values shared by two sorted byte sequences; duplicate runs contribute one shared value each.
 - Project 80 includes a reusable C++20 API, demo, CMake build, 16 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow.
 - Local verification of the fetched source snapshot used GNU C++ 14.2.0, Release mode, and -Wall -Wextra -Wpedantic -Werror: configure/build succeeded, CTest passed 1/1, all 16 checks passed, and the demo printed distinct_common_values=2.
@@ -392,13 +392,13 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 
 ## Current roadmap checkpoint — 2026-12-25 (Project 82 complete)
 
-- C++ Projects 1–82 are complete; Python Projects 1–1000 remain not started.
-- C++ Project 84 is the next sequential project and has not started.
+- C++ Projects 1–84 are complete; Python Projects 1–1000 remain not started.
+- C++ Project 85 is the next sequential project and has not started.
 - Project 82 — ByteLowerBound provides a C++20 lower-bound insertion-index API over sorted byte sequences, including first-duplicate semantics and explicit rejection of unsorted inputs.
 - Source, CMake, demo, 17 regression checks, architecture/learning/run documentation, and GitHub Actions workflow are committed.
 - Local GNU C++ 14.2.0 Release build succeeded with -Wall -Wextra -Wpedantic -Werror; CTest passed 1/1, the regression executable reported 17 checks passed, and the demo printed lower_bound_index=3.
 - Hosted GitHub Actions ByteLowerBound run #1 (51716791521) succeeded on 2026-12-25: Release configuration, strict-warning build, CTest regression suite, demonstration, and job completion all passed.
-- Project 82 is complete; Project 83 is complete after hosted verification; Project 84 has not started.
+- Projects 82, 83, and 84 are complete after their documented local and hosted verification; Project 85 has not started.
 
 
 ## Current roadmap checkpoint — 2026-12-25 (Project 84 complete)
