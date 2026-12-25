@@ -2,13 +2,13 @@
 
 A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed by 1,000 in Python. Each project is developed sequentially and includes working source, tests, a summary, architecture notes, beginner-to-advanced explanation, and a step-by-step run guide.
 
-## Current roadmap checkpoint — 2026-12-25 (Project 91 active)
+## Current roadmap checkpoint — 2026-12-25 (Project 91 complete)
 
-- C++ Projects 1–90 are complete in strict sequence. C++ Project 91 — BytePositionSeek is the active project; Python Projects 1–1000 have not started.
+- C++ Projects 1–91 are complete in strict sequence. Python Projects 1–1000 have not started.
 - Project 91 reuses Project 89's sorted byte occurrence-position index and adds forward (inclusive) and backward (exclusive) nearest-occurrence queries using binary search.
 - Project 91 includes a reusable C++20 API, demo, CMake build, 22 regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and GitHub Actions workflow.
 - Local verification in this run: GNU C++ 14.2.0, CMake Release, strict warnings (-Wall -Wextra -Wpedantic -Werror); configure/build succeeded, CTest passed 1/1, all 22 checks passed, and demo output matched the examples. The local workspace used a faithful local copy of the Project 89 index API because a repository clone was not mounted in this runtime.
-- Hosted verification for Project 91 is pending. Project 92 must not start until its workflow succeeds and the project is finalized.
+- Hosted verification: GitHub Actions BytePositionSeek run #3 (51791853005) succeeded on 2026-12-25 after correcting the quoted dependency path in CMake. Project 92 is next.
 - No future placeholder project directories were created.
 
 ## Progress
@@ -107,7 +107,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 88 — BytePositions (complete; local Release build, CTest 1/1, 15 regression checks, and hosted GitHub Actions run #4 `51769917834` succeeded)
 - [x] 89 — BytePositionSelect (complete; local reconstructed Release build, CTest 1/1, 15 regression checks, and hosted GitHub Actions run #4 `51777281252` succeeded)
 - [x] 90 — BytePositionRank (complete; local reconstructed Release build, CTest 1/1, 20 regression checks, and hosted GitHub Actions run #2 `51784470763` succeeded)
-- [ ] 91 — BytePositionSeek (active; local Release build, CTest 1/1, and 22 regression checks verified on 2026-12-25; GitHub Actions pending)
+- [x] 91 — BytePositionSeek (complete; local GNU C++ 14.2.0 Release build, CTest 1/1, 22 regression checks, demo, and GitHub Actions run #3 `51791853005` succeeded on 2026-12-25)
+- [ ] 92 — next
 - [ ] 91–1000 — Not started; continue strictly sequentially
 
 ### Python
