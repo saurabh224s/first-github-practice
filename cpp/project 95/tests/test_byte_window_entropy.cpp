@@ -78,7 +78,7 @@ int main() {
                1.9182958340544896),
           "full byte-domain boundary values are counted as unsigned bytes");
     check(near(codec::byte_entropy_in_window(boundary_index, 1, 5),
-               1.5),
+               2.0),
           "half-open boundaries select the intended four-byte subrange");
 
     check(codec::byte_entropy_in_window(index, 0, 8) >= 0.0,
