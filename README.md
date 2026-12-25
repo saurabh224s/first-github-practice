@@ -2,15 +2,14 @@
 
 A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed by 1,000 in Python. Each project is developed sequentially and includes working source, tests, a summary, architecture notes, beginner-to-advanced explanation, and a step-by-step run guide.
 
-## Current roadmap checkpoint — 2026-12-25 (Project 90 complete)
+## Current roadmap checkpoint — 2026-12-25 (Project 91 active)
 
-- C++ Projects 1–90 are complete in strict sequence. Python Projects 1–1000 have not started.
-- C++ Project 90 — BytePositionRank builds on Project 89's sorted byte occurrence-position index. It counts occurrences strictly before a boundary and within a half-open position range.
-- Project 90 includes a reusable C++20 API, demo, CMake build, 20 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and GitHub Actions workflow.
-- Local verification: GNU C++ 14.2.0, CMake Release, strict warnings (-Wall -Wextra -Wpedantic -Werror); configure/build succeeded, CTest passed 1/1, all 20 regression checks passed, and demonstration output matched the examples. The local workspace was reconstructed because a fresh Git clone was blocked by DNS resolution failure for github.com.
-- Hosted verification: GitHub Actions BytePositionRank run #2 (51784470763) succeeded on 2026-12-25. Checkout, Release configuration, strict-warning compilation, regression tests, demonstration, and job completion all passed.
-- C++ Project 91 is next. No future placeholder project directories were created.
-
+- C++ Projects 1–90 are complete in strict sequence. C++ Project 91 — BytePositionSeek is the active project; Python Projects 1–1000 have not started.
+- Project 91 reuses Project 89's sorted byte occurrence-position index and adds forward (inclusive) and backward (exclusive) nearest-occurrence queries using binary search.
+- Project 91 includes a reusable C++20 API, demo, CMake build, 22 regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and GitHub Actions workflow.
+- Local verification in this run: GNU C++ 14.2.0, CMake Release, strict warnings (-Wall -Wextra -Wpedantic -Werror); configure/build succeeded, CTest passed 1/1, all 22 checks passed, and demo output matched the examples. The local workspace used a faithful local copy of the Project 89 index API because a repository clone was not mounted in this runtime.
+- Hosted verification for Project 91 is pending. Project 92 must not start until its workflow succeeds and the project is finalized.
+- No future placeholder project directories were created.
 
 ## Progress
 
@@ -108,6 +107,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 88 — BytePositions (complete; local Release build, CTest 1/1, 15 regression checks, and hosted GitHub Actions run #4 `51769917834` succeeded)
 - [x] 89 — BytePositionSelect (complete; local reconstructed Release build, CTest 1/1, 15 regression checks, and hosted GitHub Actions run #4 `51777281252` succeeded)
 - [x] 90 — BytePositionRank (complete; local reconstructed Release build, CTest 1/1, 20 regression checks, and hosted GitHub Actions run #2 `51784470763` succeeded)
+- [ ] 91 — BytePositionSeek (active; local Release build, CTest 1/1, and 22 regression checks verified on 2026-12-25; GitHub Actions pending)
 - [ ] 91–1000 — Not started; continue strictly sequentially
 
 ### Python
