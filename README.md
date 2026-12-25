@@ -447,7 +447,7 @@ Local GNU C++ 14.2.0 Release configure/build succeeded with `-Wall -Wextra -Wped
 - C++ Project 86 — ByteMultiSearch searches multiple arbitrary-order byte queries in one sorted byte sequence. It sorts query indices, sweeps the stored sequence once, preserves caller query order, and returns first-match optional indices.
 - Project 86 source, public API, demo, CMake, 20 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/Linux/macOS run guide, and GitHub Actions workflow are committed.
 - Local verification: GNU C++ 14.2.0, CMake Release, strict warnings -Wall -Wextra -Wpedantic -Werror; configure/build succeeded, CTest 1/1 passed, the regression executable reported 20 checks passed, and demo output was verified.
-- Hosted verification: GitHub Actions ByteMultiSearch run #1 (51754991353) succeeded on 2026-12-25. Release configure, strict-warning compilation, CTest 1/1, demo, and job completion passed. Project 87 is next and has not started.
+- Hosted verification: GitHub Actions ByteMultiSearch run #1 (51754991353) succeeded on 2026-12-25. Release configure, strict-warning compilation, CTest 1/1, demo, and job completion passed. Project 87 is active; Project 88 has not started.
 
 
 ## Current roadmap checkpoint — 2026-12-25 (Project 87 active)
