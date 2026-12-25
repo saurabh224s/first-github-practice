@@ -4,11 +4,11 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 
 ## Current roadmap checkpoint — 2026-12-26 (Project 97 active)
 
-- C++ Projects 1–96 are complete in strict sequence. Python Projects 1–1000 have not started.
-- Project 96 — ByteWindowMode remains the latest completed project. Its hosted verification is recorded below in the progress list.
-- Project 97 — ByteWindowQuantile is the active project. Its reusable C++20 API, implementation, demo, CMake build, 21 always-active regression assertions, architecture/learning documentation, cross-platform click-by-click run guide, and dedicated GitHub Actions workflow have been committed.
-- Project 97 verification is pending: the workflow must complete successfully before this project is marked complete. No local test execution is claimed. Project 98 must not start before Project 97 source, documentation, and available tests are verified.
-- No future placeholder project directories were created.
+- C++ Projects 1–97 are complete in strict sequence. Python Projects 1–1000 have not started.
+- Project 97 — ByteWindowQuantile selects a zero-based order statistic from the unsigned-sorted bytes in a half-open window. It reuses Project 89's occurrence index and Project 94's 256-value range histogram.
+- Project 97 includes a reusable C++20 API, implementation, demo, CMake build, 21 always-active regression assertions, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and dedicated GitHub Actions workflow.
+- Hosted verification: ByteWindowQuantile GitHub Actions run #4 (ID 51836319998) succeeded on 2026-12-25. Checkout, Release configuration, strict-warning compilation, CTest 1/1, and demonstration all passed. The first run exposed an incorrect duplicate-rank expectation; it was corrected in commit 257df04d and the subsequent run passed. No separate local execution is claimed.
+- Project 98 is next and has not started. No future placeholder project directories were created.
 
 ## Progress### C++
 
@@ -110,7 +110,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 94 — ByteWindowFrequency
 - [x] 95 — ByteWindowEntropy (complete; hosted GitHub Actions run #2 `51820786302` succeeded on 2026-12-25; no local execution claimed)
 - [x] 96 — ByteWindowMode (complete; hosted GitHub Actions run #2 `51828371636` succeeded on 2026-12-25; 24 regression assertions; no local execution claimed)
-- [ ] 97 — ByteWindowQuantile (active; first CI run exposed an incorrect duplicate-rank test expectation, corrected in commit `257df04d`; rerun pending)
+- [x] 97 — ByteWindowQuantile (complete; 21 always-active regression assertions; first CI run caught an incorrect duplicate-rank expectation, corrected in `257df04d`; GitHub Actions run #4 `51836319998` succeeded on 2026-12-25; no local execution claimed)
 - [ ] 97–1000 — Not started; continue strictly sequentially
 
 ### Python
