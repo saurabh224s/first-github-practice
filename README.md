@@ -380,12 +380,11 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 - The earlier run #3 failure was a workflow path-quoting issue, corrected in commits 899aef2fd0415f4e5c235928c24bc0fdd65f17be and e0b2cdb74262628f82263bc63dbed4e3cbf33781 before the successful run.
 
 
-## Current roadmap checkpoint — 2026-12-25 (Project 81 complete)
+## Current roadmap checkpoint — 2026-12-25 (Project 82 active)
 
 - C++ Projects 1–81 are complete; Python Projects 1–1000 remain not started.
-- C++ Project 82 is the next sequential project and has not started.
-- Project 81 implements checked membership lookup over sorted byte sequences using C++20 `std::span` and binary search.
-- Source, CMake, demo, 16 regression checks, architecture/learning/run documentation, and GitHub Actions workflow have been added.
-- Local GNU C++ 14.2.0 Release build succeeded with strict warnings; CTest passed 1/1, the regression executable reported 16 checks passed, and demo output was verified.
-- Hosted GitHub Actions ByteMembership run #1 (51709121250) succeeded on 2026-12-25: Release configuration, strict-warning build, CTest regression tests, demonstration, and job completion all passed.
-- Project 81 is complete; Project 82 has not started.
+- C++ Project 82 — ByteLowerBound is active. Project 83 has not started.
+- Project 82 provides a C++20 lower-bound insertion-index API over sorted byte sequences, including first-duplicate semantics and explicit rejection of unsorted inputs.
+- Source, CMake, demo, 17 regression checks, architecture/learning/run documentation, and GitHub Actions workflow have been committed.
+- Local GNU C++ 14.2.0 Release build succeeded with -Wall -Wextra -Wpedantic -Werror; CTest passed 1/1, the regression executable reported 17 checks passed, and the demo printed lower_bound_index=3.
+- Hosted GitHub Actions verification for Project 82 is pending; the project remains active and is not marked complete.
