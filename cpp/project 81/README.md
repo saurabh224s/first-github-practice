@@ -38,4 +38,4 @@ Windows users can install Visual Studio Community with **Desktop development wit
 The suite checks empty and singleton inputs, hits and misses, duplicate values, first/last/interior positions, byte boundaries 0 and 255, gaps, and unsorted-input rejection. Checks remain active in Release builds.
 
 ## Verification status
-Implementation and documentation are in progress. Verification results will be recorded only after the exact committed snapshot is built and its tests are executed.
+The implementation snapshot was built locally with GNU C++ 14.2.0 in CMake Release mode. Configuration and compilation succeeded with `-Wall -Wextra -Wpedantic -Werror`; CTest passed 1/1, the regression executable reported `16 checks passed`, and the demo printed `contains_5=true` and `contains_7=false`. Hosted GitHub Actions run 1 (ID `51709121250`) was observed in progress at the latest check; hosted success is not yet claimed. Project 81 remains active until hosted verification and final documentation/tracker confirmation are complete.
