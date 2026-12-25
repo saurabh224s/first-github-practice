@@ -1,0 +1,29 @@
+name: ByteDistinctWindow CI
+
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - "cpp/project 93/**"
+      - "cpp/project 89/**"
+      - ".github/workflows/byte-distinct-window.yml"
+      - "README.md"
+  pull_request:
+    paths:
+      - "cpp/project 93/**"
+      - "cpp/project 89/**"
+      - ".github/workflows/byte-distinct-window.yml"
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S "cpp/project 93" -B build/byte-distinct-window -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build/byte-distinct-window --parallel
+      - name: Run regression tests
+        run: ctest --test-dir build/byte-distinct-window --output-on-failure
+      - name: Run demonstration
+        run: ./build/byte-distinct-window/byte_distinct_window_demo
