@@ -84,10 +84,12 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 76 — ByteSymmetricDifference (complete; C++20 sorted multiset symmetric-difference API, duplicate-frequency comparison, demo, CMake, 12 always-active regression checks, architecture, beginner-to-advanced explanation, and Linux/macOS/Windows run guide; matching source/test snapshot compiled with GNU C++ 14.2.0 and strict warnings, all 12 checks and demo passed; GitHub Actions run #2 `51633783542` succeeded on 2026-12-24: Release configure, strict-warning build, regression tests, demonstration, and job cleanup all passed)
 - [x] 77 — ByteUnion (complete; C++20 sorted multiset union; GNU C++ 14.2.0 Release build, CTest 1/1, 13 regression checks, demo, and GitHub Actions run #3 `51652345328` succeeded on 2026-12-24)
 - [x] 78 — ByteSubset (complete; C++20 sorted multiset-subset checker; Release build, CTest 1/1, 17 regression checks, demo, and GitHub Actions run #2 `51669565028` succeeded on 2026-12-25)
-- [ ] 79 — ByteDisjoint (active; local GNU C++ 14.2.0 Release build, CTest 1/1, 15 regression checks, and demo verified on 2026-12-25; hosted Actions result not yet confirmed)
+- [x] 79 — ByteDisjoint (complete; C++20 sorted-byte disjointness checker; GNU C++ 14.2.0 Release build, CTest 1/1, 15 regression checks, and demo verified locally; GitHub Actions run #1 `51723752836` succeeded on 2026-12-25)
+- [x] 80 — ByteOverlap (complete; C++20 distinct common-byte counter; Release build, CTest 1/1, 16 regression checks, and demo verified locally; corrected executable-path quoting; GitHub Actions run #6 `51700977363` succeeded on 2026-12-25)
+- [x] 81 — ByteMembership (complete; C++20 sorted-byte membership API using binary search; Release build, CTest 1/1, 16 regression checks, and demo verified locally; GitHub Actions run #3 `51709178255` succeeded on 2026-12-25)
+- [x] 82 — ByteLowerBound (complete; C++20 sorted-byte lower-bound/insertion-index API; Release build, CTest 1/1, 17 regression checks, and demo verified locally; GitHub Actions run #2 `51716851760` succeeded on 2026-12-25)
 
-> **Sequential checkpoint:** Projects 80–82 already have source/documentation folders and verification notes in this branch, but they were created before Project 79's hosted verification was confirmed. They are not counted as sequentially completed. Resume at Project 79, finish its hosted verification, then audit/reconcile Projects 80–82 in order before starting Project 83.
-- [ ] 80–1000 — Not started; continue sequentially after Project 79 is fully verified and the already-present Projects 80–82 are reconciled in order
+> **Sequential checkpoint:** Projects 1–82 are complete in order. Project 83 is the next active C++ project. Continue sequentially through Project 1000 before beginning Python Project 1.
 
 ### Python
 
