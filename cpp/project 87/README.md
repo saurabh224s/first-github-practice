@@ -75,7 +75,7 @@ The fixed storage is constant for the byte domain. This is especially useful whe
     Index build(std::span<const std::uint8_t> values) noexcept;
     }
 
-Example access: index[byte].frequency, index[byte].first_index, and index[byte].last_index.
+Example access: index[byte].frequency, index[byte].first_index, and index[byte].last_index. A present value with first_index equal to zero is distinct from an absent value, whose first_index is empty. The table is safe to reuse for multiple lookups after one build.
 
 ## Click-by-click run guide
 
