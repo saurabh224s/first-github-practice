@@ -99,7 +99,7 @@ The regression executable contains 22 always-active checks for exact-boundary in
 
 Local verification: GNU C++ 14.2.0, CMake Release configuration/build with `-Wall -Wextra -Wpedantic -Werror`, CTest 1/1, 22 regression checks, and demonstration output verified in this run. The temporary workspace used a faithful local copy of the Project 89 index API/implementation because this runtime did not provide a mounted repository clone.
 
-Hosted verification: pending for the commit that introduces this project. Do not mark Project 91 complete until its GitHub Actions workflow succeeds.
+Hosted verification: the first workflow attempt failed during CMake configuration because the dependency source path containing a space was escaped incorrectly. The CMake path was corrected to a quoted path and the local Release build, CTest, all 22 checks, and demo were rerun successfully. The follow-up hosted workflow is pending; do not mark Project 91 complete until it succeeds.
 
 ## Status
 
