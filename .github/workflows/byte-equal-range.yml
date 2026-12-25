@@ -1,0 +1,25 @@
+name: ByteEqualRange
+on:
+  push:
+    paths:
+      - 'cpp/project 84/**'
+      - '.github/workflows/byte-equal-range.yml'
+  pull_request:
+    paths:
+      - 'cpp/project 84/**'
+      - '.github/workflows/byte-equal-range.yml'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release
+        run: cmake -S 'cpp/project 84' -B 'cpp/project 84/build' -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build 'cpp/project 84/build' --parallel
+      - name: Run regression tests
+        run: ctest --test-dir 'cpp/project 84/build' --output-on-failure
+      - name: Run demonstration
+        working-directory: 'cpp/project 84/build'
+        run: ./byte_equal_range_demo
