@@ -108,8 +108,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 90 — BytePositionRank (complete; local reconstructed Release build, CTest 1/1, 20 regression checks, and hosted GitHub Actions run #2 `51784470763` succeeded)
 - [x] 91 — BytePositionSeek (complete; local GNU C++ 14.2.0 Release build, CTest 1/1, 22 regression checks, demo, and GitHub Actions runs #3 `51791853005`, #4 `51792031013`, and #5 `51792141000` succeeded on 2026-12-25)
 - [x] 92 — BytePositionWindow (complete; GitHub Actions run #3 `51799056192` passed on 2026-12-25)
-- [ ] 93 — next
-- [ ] 92–1000 — Not started; continue strictly sequentially
+- [x] 93 — ByteDistinctWindow (complete; 17 always-active regression checks and GitHub Actions run #1 `51806179206` succeeded on 2026-12-25; no local execution claimed)
+- [ ] 94–1000 — Not started; continue strictly sequentially
 
 ### Python
 
