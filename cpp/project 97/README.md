@@ -47,7 +47,7 @@ Prerequisites: C++20 compiler and CMake 3.20+. GCC, Clang, CMake and Visual Stud
 21 always-active assertions cover first/middle/last ranks, duplicates, rank equal to or beyond size, full/prefix/singleton windows, empty/reversed/out-of-range windows, end clamping, unsigned ordering including 0x80 and 0xFF, and empty input.
 
 ## Verification status
-The dedicated GitHub Actions workflow runs Release configuration, strict-warning compilation, CTest and the demonstration. Verification remains pending until that workflow completes. No local test run is claimed.
+The dedicated GitHub Actions workflow verified Release configuration, strict-warning compilation, CTest 1/1, and the demonstration. Run #4 (ID 51836319998) succeeded on 2026-12-25 after the first run exposed an incorrect expected value for rank 2; the regression expectation was corrected in commit 257df04d. The hosted regression executable reported 21 checks passed. No separate local test run is claimed.
 
 ## Status
-Project 97 is active. Project 98 must not start until this project's source, documentation and available tests are complete and verified.
+Project 97 is complete. Source, documentation, regression tests, and hosted verification are complete. Project 98 is next.
