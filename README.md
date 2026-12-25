@@ -372,8 +372,8 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 ## Current roadmap checkpoint — 2026-12-25
 
 - C++ Projects 1–79 are recorded complete; Python Projects 1–1000 remain not started.
-- C++ Project 80 — ByteOverlap is active. Project 81 has not started.
+- C++ Project 80 — ByteOverlap remains active. Project 81 has not started.
 - ByteOverlap counts distinct byte values shared by two sorted byte sequences; duplicate runs contribute one shared value each.
 - Project 80 includes a reusable C++20 API, demo, CMake build, 16 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow.
-- Local verification on 2026-12-25 used GNU C++ 14.2.0, CMake Release, and `-Wall -Wextra -Wpedantic -Werror`: configure/build succeeded, CTest passed 1/1, all 16 checks passed, and the demo printed `distinct_common_values=2`.
-- The first committed test revision had an over-escaped diagnostic newline; it was corrected in commit `144c0c08b4041162784562e52084154b3658c22d`. Hosted Actions for the corrected revision must be checked before marking Project 80 complete.
+- GitHub Actions run #3 (51692777963) on 2026-12-25 successfully configured and built the Release targets with strict warnings and passed CTest 1/1. Its demonstration step failed because the workflow command did not quote the executable path containing a space. The executable was therefore not launched by CI.
+- Corrected the workflow command to quote the full path in commit 899aef2fd0415f4e5c235928c24bc0fdd65f17be. Verification of a subsequent workflow run for the corrected revision is pending; Project 80 is not yet complete.
