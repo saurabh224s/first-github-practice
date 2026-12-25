@@ -409,4 +409,13 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 - Project 84 includes its C++20 API, implementation, demo, CMake build, 20 always-active regression checks, architecture/learning/run documentation, and GitHub Actions workflow.
 - Local verification of the fetched source/test snapshot used GNU C++ 14.2.0 and CMake 3.31.6 in Release mode: strict-warning build succeeded, CTest passed 1/1, all 20 checks passed, and the demo printed equal_range=[1, 4) count=3.
 - Hosted GitHub Actions ByteEqualRange run #2 (51738281233) succeeded on 2026-12-25: Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed.
-- Project 85 is the next sequential project; it has not started.
+- Project 85 — ByteBinarySearch is the active sequential project. Its source, CMake build, demo, 19 regression checks, architecture/learning/run guide, and GitHub Actions workflow have been committed. Local GNU C++ 14.2.0 Release configuration/build succeeded with strict warnings; CTest passed 1/1, the regression executable reported 19 checks passed, and the demo printed `found=true index=1`. Hosted CI is pending; do not count Project 85 complete until its workflow succeeds.
+
+
+## Current roadmap checkpoint — 2026-12-25 (Project 85 active)
+
+- C++ Projects 1–84 remain complete in order; Python Projects 1–1000 remain not started.
+- Project 85 — ByteBinarySearch is active. It returns the first index of a target byte in a sorted byte sequence, or an empty optional when absent; duplicate runs return their first index.
+- Project 85 source, CMake, demo, 19 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow are committed.
+- Local verification: GNU C++ 14.2.0, CMake Release, strict warnings `-Wall -Wextra -Wpedantic -Werror`; configure/build succeeded, CTest 1/1 passed, regression executable 19 checks passed, and demo output was `found=true index=1`.
+- Hosted GitHub Actions for the committed Project 85 workflow is pending verification. Project 85 is not yet marked complete; Project 86 has not started.
