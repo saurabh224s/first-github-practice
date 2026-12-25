@@ -87,7 +87,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [ ] 79 — ByteDisjoint (active; local GNU C++ 14.2.0 Release build, CTest 1/1, 15 regression checks, and demo verified on 2026-12-25; hosted Actions result not yet confirmed)
 
 > **Sequential checkpoint:** Projects 80–82 already have source/documentation folders and verification notes in this branch, but they were created before Project 79's hosted verification was confirmed. They are not counted as sequentially completed. Resume at Project 79, finish its hosted verification, then audit/reconcile Projects 80–82 in order before starting Project 83.
-- [ ] 77–1000 — Not started; continue sequentially after Project 76 is complete
+- [ ] 80–1000 — Not started; continue sequentially after Project 79 is fully verified and the already-present Projects 80–82 are reconciled in order
 
 ### Python
 
