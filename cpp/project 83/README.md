@@ -49,5 +49,8 @@ On Ubuntu/Debian install `g++ cmake git` through apt. On macOS install Xcode Com
 ## Regression coverage
 The 19 checks cover empty input; singleton values below/equal/above the target; targets below minimum and at/above maximum; first, interior, and end positions; duplicate runs and all-equal data; byte boundaries 0 and 255; gaps; unsorted and descending input rejection; input immutability; and compatibility with `std::array` through `std::span`. Checks remain active in Release builds.
 
-## Verification status
-Local verification with GNU C++ 14.2.0 and CMake Release mode: configuration and strict-warning compilation succeeded; CTest passed 1/1; the regression executable reported `19 checks passed`; the demonstration printed `upper_bound_index=3`. Hosted GitHub Actions verification is pending. Project 83 remains active until its workflow is inspected and succeeds.
+## Verification record
+
+Local verification with GNU C++ 14.2.0 and CMake Release mode: configuration and strict-warning compilation succeeded; CTest passed 1/1; the regression executable reported `19 checks passed`; the demonstration printed `upper_bound_index=3`.
+
+Hosted verification: GitHub Actions ByteUpperBound run #2 (run ID `51730979577`, head commit `6ad676542c59944d8a6f20a288b7cdf68459b617`) completed successfully on 2026-12-25. The `build-test` job concluded `success`; checkout, Release configuration, strict-warning compilation, regression tests, demonstration, and job completion all succeeded. The run was triggered after the MSVC warning-portability update. Project 83 is complete; Project 84 has not started.
