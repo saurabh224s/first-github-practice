@@ -2,15 +2,17 @@
 
 A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed by 1,000 in Python. Each project is developed sequentially and includes working source, tests, a summary, architecture notes, beginner-to-advanced explanation, and a step-by-step run guide.
 
-## Current roadmap checkpoint — 2026-12-26 (Project 97 complete)
+## Current roadmap checkpoint — 2026-12-26 (Project 98 active)
 
 - C++ Projects 1–97 are complete in strict sequence. Python Projects 1–1000 have not started.
-- Project 97 — ByteWindowQuantile selects a zero-based order statistic from the unsigned-sorted bytes in a half-open window. It reuses Project 89's occurrence index and Project 94's 256-value range histogram.
-- Project 97 includes a reusable C++20 API, implementation, demo, CMake build, 21 always-active regression assertions, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and dedicated GitHub Actions workflow.
-- Hosted verification: ByteWindowQuantile GitHub Actions run #4 (ID 51836319998) succeeded on 2026-12-25. Checkout, Release configuration, strict-warning compilation, CTest 1/1, and demonstration all passed. The first run exposed an incorrect duplicate-rank expectation; it was corrected in commit 257df04d and the subsequent run passed. No separate local execution is claimed.
-- Project 98 is next and has not started. No future placeholder project directories were created.
+- Project 97 — ByteWindowQuantile is complete; its successful hosted verification is recorded below in the historical tracker.
+- Project 98 — ByteWindowMoments is active. It computes count, arithmetic mean, population variance, and population standard deviation for unsigned byte values in a half-open window. It reuses Project 89's occurrence-position index and Project 94's 256-value frequency histogram.
+- Project 98 source, public API, demonstration, CMake build, 23 always-active regression assertions, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and dedicated GitHub Actions workflow are committed. A local clone/build was not possible in this execution environment because GitHub DNS resolution failed; no local test pass is claimed.
+- Hosted workflow run #2 (ID 51843288028, commit 38378d1612c321e225c78f7bf06b699183fa7f88) was still in progress at the last inspection. Project 98 remains active until its workflow succeeds and any failures are corrected. Project 99 has not started. No future placeholder project directories were created.
 
-## Progress### C++
+## Progress
+
+### C++
 
 - [x] 1 — PulseSearch
 - [x] 2 — TaskForge
@@ -111,6 +113,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 95 — ByteWindowEntropy (complete; hosted GitHub Actions run #2 `51820786302` succeeded on 2026-12-25; no local execution claimed)
 - [x] 96 — ByteWindowMode (complete; hosted GitHub Actions run #2 `51828371636` succeeded on 2026-12-25; 24 regression assertions; no local execution claimed)
 - [x] 97 — ByteWindowQuantile (complete; 21 always-active regression assertions; first CI run caught an incorrect duplicate-rank expectation, corrected in `257df04d`; GitHub Actions run #4 `51836319998` succeeded on 2026-12-25; no local execution claimed)
+- [ ] 98 — ByteWindowMoments (active; awaiting hosted CI verification)
 - [ ] 98–1000 — Not started; continue strictly sequentially
 
 ### Python
