@@ -429,4 +429,13 @@ Local GNU C++ 14.2.0 Release configure/build succeeded with `-Wall -Wextra -Wped
 - Project 85 — ByteBinarySearch is complete. It returns the first index of a target byte in a sorted byte sequence, or an empty optional when absent; duplicate runs return their first index.
 - Project 85 source, CMake, demo, 19 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow are committed.
 - Local verification: GNU C++ 14.2.0, CMake Release, strict warnings `-Wall -Wextra -Wpedantic -Werror`; configure/build succeeded, CTest 1/1 passed, regression executable 19 checks passed, and demo output was `found=true index=1`.
-- Hosted GitHub Actions ByteBinarySearch run #1 (`51746738300`) succeeded on 2026-12-25: Release configuration, strict-warning build, regression tests, demonstration, and job completion passed. Project 86 is the next sequential project and has not started.
+- Hosted GitHub Actions ByteBinarySearch run #1 (`51746738300`) succeeded on 2026-12-25: Release configuration, strict-warning build, regression tests, demonstration, and job completion passed. Project 86 — ByteMultiSearch is active; implementation, 20 local regression checks, documentation, and workflow are committed. Hosted verification is pending.
+
+
+## Current roadmap checkpoint — 2026-12-25 (Project 86 active)
+
+- C++ Projects 1–85 are complete in order; Python Projects 1–1000 have not started.
+- C++ Project 86 — ByteMultiSearch is active. It batch-searches arbitrary-order byte queries in one sorted byte sequence, preserves query order, and returns the first matching index or an empty optional.
+- Project 86 source, CMake build, demo, 20 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click run guide, and GitHub Actions workflow are committed.
+- Local verification: GNU C++ 14.2.0, CMake Release, strict warnings; configure/build succeeded, CTest 1/1 passed, 20 regression checks passed, and the demo output was verified.
+- Hosted GitHub Actions verification is pending. Project 87 has not started.
