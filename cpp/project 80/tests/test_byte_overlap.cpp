@@ -6,7 +6,7 @@
 namespace {
 int checks = 0;
 #define CHECK(condition) do { ++checks; if (!(condition)) { \
-    std::cerr << "FAIL line " << __LINE__ << ": " #condition << '\\n'; return 1; } \
+    std::cerr << "FAIL line " << __LINE__ << ": " #condition << '\n'; return 1; } \
 } while (false)
 template<class F>
 bool throws_invalid_argument(F&& function) {
