@@ -1,6 +1,7 @@
 #include "codec/byte_position_window.hpp"
 
 #include <algorithm>
+#include <iterator>
 
 namespace codec {
 
