@@ -21,4 +21,5 @@ jobs:
       - name: Run regression tests
         run: ctest --test-dir 'cpp/project 80/build' --output-on-failure
       - name: Run demonstration
-        run: '"cpp/project 80/build/byte_overlap_demo"'
+        working-directory: 'cpp/project 80/build'
+        run: ./byte_overlap_demo
