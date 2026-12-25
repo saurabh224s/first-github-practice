@@ -2,13 +2,13 @@
 
 A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed by 1,000 in Python. Each project is developed sequentially and includes working source, tests, a summary, architecture notes, beginner-to-advanced explanation, and a step-by-step run guide.
 
-## Current roadmap checkpoint — 2026-12-25 (Project 92 complete; Project 93 active)
+## Current roadmap checkpoint — 2026-12-25 (Project 93 complete)
 
-- C++ Projects 1–92 are complete in strict sequence. Python Projects 1–1000 have not started.
-- Project 92 — BytePositionWindow reuses Project 89's sorted byte occurrence-position index and returns a half-open range of bucket indices for occurrences whose original offsets lie in [begin, end). It uses two lower-bound searches without copying positions.
-- Project 92 hosted verification: GitHub Actions run #3 (ID 51799056192) succeeded on 2026-12-25. The repository records no local execution for that project.
-- Project 93 — ByteDistinctWindow is now active. It reuses Project 89's 256 sorted occurrence buckets and returns distinct byte values present in a half-open input-position window, sorted by unsigned byte value. It includes a C++20 API, demo, CMake build, 17 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux guide, and a dedicated GitHub Actions workflow.
-- Project 93 source, tests, documentation, and workflow have been committed. Hosted verification is pending; no local test pass is claimed. Project 94 has not started. No future placeholder project directories were created.
+- C++ Projects 1–93 are complete in strict sequence. Python Projects 1–1000 have not started.
+- Project 92 — BytePositionWindow reuses Project 89's sorted byte occurrence-position index and returns a half-open range of bucket indices for occurrences whose original offsets lie in [begin, end). Hosted GitHub Actions run #3 (ID 51799056192) succeeded on 2026-12-25; no local execution is claimed.
+- Project 93 — ByteDistinctWindow reuses Project 89's 256 sorted occurrence buckets and returns distinct byte values present in a half-open input-position window, sorted by unsigned byte value. It includes a C++20 API, demo, CMake build, 17 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux guide, and dedicated GitHub Actions workflow.
+- Hosted verification: ByteDistinctWindow GitHub Actions run #1 (ID 51806179206) succeeded on 2026-12-25. Checkout, Release configuration, strict-warning compilation, CTest regression suite (17 checks), demonstration, and job completion all passed. No local execution is claimed.
+- Project 94 is next and has not started. No future placeholder project directories were created.
 
 ## Progress
 
