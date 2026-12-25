@@ -142,4 +142,4 @@ The 20 always-active checks cover empty values and queries, empty stored data wi
 
 Local verification used GNU C++ 14.2.0 and CMake Release mode with -Wall -Wextra -Wpedantic -Werror. Configuration and compilation succeeded; CTest passed 1/1; the regression executable reported 20 checks passed; and the demonstration output matched the examples above.
 
-Hosted verification: GitHub Actions ByteMultiSearch run #1 (run ID 51754991353, head commit 46a8af741d79a2aa285b9896031f9fd68332e96e) completed successfully on 2026-12-25. Release configuration, strict-warning compilation, CTest 1/1, and the demonstration all passed. The final documentation update triggers a follow-up workflow run; the root tracker will be finalized after that run is checked.
+Hosted verification: GitHub Actions ByteMultiSearch run #1 (run ID 51754991353, head commit 46a8af741d79a2aa285b9896031f9fd68332e96e) completed successfully on 2026-12-25. Release configuration, strict-warning compilation, CTest 1/1, and the demonstration all passed. Project 86 is complete. The root roadmap tracker records Projects 1–86 complete and Project 87 as next.
