@@ -147,6 +147,8 @@ equal_range=[1, 4) count=3
 
 The suite checks empty input, targets below/inside/above the range, singleton input, first/interior/final positions, duplicate runs, all-equal input, bytes 0 and 255, missing targets, unsorted and descending input rejection, input immutability, and `std::array` compatibility. Its CHECK macro remains active in Release builds.
 
-## Verification status
+## Verification record
 
-Implementation, test source, CMake configuration, demonstration, documentation, and hosted workflow have been committed. Local compilation and test execution have not yet been performed in this run. The GitHub Actions workflow is triggered by the project commits; Project 84 remains active until its hosted run succeeds and the result is recorded here.
+The fetched project source and test snapshot was independently reconstructed in a temporary local build directory and verified with GNU C++ 14.2.0 and CMake 3.31.6 in Release mode. Configuration and strict-warning compilation with `-Wall -Wextra -Wpedantic -Werror` succeeded; CTest passed 1/1; the regression executable reported `20 checks passed`; and the demonstration printed `equal_range=[1, 4) count=3`.
+
+Hosted verification: GitHub Actions ByteEqualRange run #2 (run ID `51738281233`) completed successfully on 2026-12-25. The `build-test` job concluded `success`; checkout, Release configuration, strict-warning compilation, regression tests, demonstration, and job completion all succeeded. Project 84 is complete; Project 85 has not started.
