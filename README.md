@@ -91,8 +91,9 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 
 > **Sequential checkpoint:** Projects 1–82 are complete in order. Project 83 is the next active C++ project. Continue sequentially through Project 1000 before beginning Python Project 1.
 - [x] 83 — ByteUpperBound (complete; C++20 sorted-byte upper-bound API; local GNU C++ 14.2.0 Release build, CTest 1/1, 19 regression checks, and demo passed; GitHub Actions run #2 `51730979577` succeeded on 2026-12-25 after the MSVC warning-portability update)
-- [ ] 84 — ByteEqualRange (active; C++20 equal-range API, demo, CMake, 21 regression checks, documentation, and GitHub Actions workflow committed; local execution and hosted verification pending)
-- [ ] 85–1000 — Not started; continue strictly sequentially
+- [x] 84 — ByteEqualRange (complete; C++20 equal-range API, demo, CMake, 20 regression checks, architecture/learning/run guide; GNU C++ 14.2.0 Release build, CTest 1/1, and demo verified locally; GitHub Actions run #2 `51738281233` succeeded on 2026-12-25)
+- [ ] 85 — Next sequential C++ project
+- [ ] 86–1000 — Not started; continue strictly sequentially
 
 ### Python
 
@@ -400,10 +401,12 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 - Project 82 is complete; Project 83 is complete after hosted verification; Project 84 has not started.
 
 
-## Current roadmap checkpoint — 2026-12-25 (Project 84 active)
+## Current roadmap checkpoint — 2026-12-25 (Project 84 complete)
 
-- C++ Projects 1–83 are complete in order; Python Projects 1–1000 remain not started.
-- Project 83 — ByteUpperBound is complete. GitHub Actions run #2 (51730979577) succeeded on 2026-12-25 after the MSVC warning-portability update; its checkout, Release configure, strict-warning build, regression tests, demonstration, and job completion steps all succeeded.
-- Project 84 — ByteEqualRange is now active. It returns the half-open index range containing all occurrences of a target in sorted bytes, using lower_bound and upper_bound after validating sorted order.
-- Project 84 source API, implementation, demo, regression tests, CMake build, architecture/learning/run documentation, and GitHub Actions workflow are committed. The 21 CHECK assertions are designed to remain active in Release builds.
-- No local build or test result is claimed for Project 84 yet. Hosted CI is pending; Project 85 has not started.
+- C++ Projects 1–84 are complete in order; Python Projects 1–1000 remain not started.
+- Project 83 — ByteUpperBound completed after local verification and successful GitHub Actions run #2 (51730979577).
+- Project 84 — ByteEqualRange returns the half-open index range containing every occurrence of a target in sorted bytes, using lower_bound and upper_bound after validating sorted order.
+- Project 84 includes its C++20 API, implementation, demo, CMake build, 20 always-active regression checks, architecture/learning/run documentation, and GitHub Actions workflow.
+- Local verification of the fetched source/test snapshot used GNU C++ 14.2.0 and CMake 3.31.6 in Release mode: strict-warning build succeeded, CTest passed 1/1, all 20 checks passed, and the demo printed equal_range=[1, 4) count=3.
+- Hosted GitHub Actions ByteEqualRange run #2 (51738281233) succeeded on 2026-12-25: Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed.
+- Project 85 is the next sequential project; it has not started.
