@@ -91,7 +91,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 
 > **Sequential checkpoint:** Projects 1–82 are complete in order. Project 83 is the next active C++ project. Continue sequentially through Project 1000 before beginning Python Project 1.
 - [x] 83 — ByteUpperBound (complete; C++20 sorted-byte upper-bound API; local GNU C++ 14.2.0 Release build, CTest 1/1, 19 regression checks, and demo passed; GitHub Actions run #2 `51730979577` succeeded on 2026-12-25 after the MSVC warning-portability update)
-- [ ] 84–1000 — Not started; continue strictly sequentially
+- [ ] 84 — ByteEqualRange (active; C++20 equal-range API, demo, CMake, 21 regression checks, documentation, and GitHub Actions workflow committed; local execution and hosted verification pending)
+- [ ] 85–1000 — Not started; continue strictly sequentially
 
 ### Python
 
@@ -397,3 +398,12 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 - Local GNU C++ 14.2.0 Release build succeeded with -Wall -Wextra -Wpedantic -Werror; CTest passed 1/1, the regression executable reported 17 checks passed, and the demo printed lower_bound_index=3.
 - Hosted GitHub Actions ByteLowerBound run #1 (51716791521) succeeded on 2026-12-25: Release configuration, strict-warning build, CTest regression suite, demonstration, and job completion all passed.
 - Project 82 is complete; Project 83 is complete after hosted verification; Project 84 has not started.
+
+
+## Current roadmap checkpoint — 2026-12-25 (Project 84 active)
+
+- C++ Projects 1–83 are complete in order; Python Projects 1–1000 remain not started.
+- Project 83 — ByteUpperBound is complete. GitHub Actions run #2 (51730979577) succeeded on 2026-12-25 after the MSVC warning-portability update; its checkout, Release configure, strict-warning build, regression tests, demonstration, and job completion steps all succeeded.
+- Project 84 — ByteEqualRange is now active. It returns the half-open index range containing all occurrences of a target in sorted bytes, using lower_bound and upper_bound after validating sorted order.
+- Project 84 source API, implementation, demo, regression tests, CMake build, architecture/learning/run documentation, and GitHub Actions workflow are committed. The 21 CHECK assertions are designed to remain active in Release builds.
+- No local build or test result is claimed for Project 84 yet. Hosted CI is pending; Project 85 has not started.
