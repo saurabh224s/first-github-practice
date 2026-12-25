@@ -1,6 +1,7 @@
 #include "codec/byte_position_seek.hpp"
 
 #include <algorithm>
+#include <iterator>
 
 namespace codec {
 
