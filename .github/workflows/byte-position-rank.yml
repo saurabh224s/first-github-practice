@@ -1,0 +1,32 @@
+name: BytePositionRank
+
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - "cpp/project 90/**"
+      - "cpp/project 89/include/codec/byte_position_select.hpp"
+      - "cpp/project 89/src/byte_position_select.cpp"
+      - ".github/workflows/byte-position-rank.yml"
+  pull_request:
+    paths:
+      - "cpp/project 90/**"
+      - "cpp/project 89/include/codec/byte_position_select.hpp"
+      - "cpp/project 89/src/byte_position_select.cpp"
+      - ".github/workflows/byte-position-rank.yml"
+  workflow_dispatch:
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S "cpp/project 90" -B build/byte-position-rank -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build/byte-position-rank --parallel
+      - name: Run regression tests
+        run: ctest --test-dir build/byte-position-rank --output-on-failure
+      - name: Run demonstration
+        working-directory: build/byte-position-rank
+        run: ./byte_position_rank_demo
