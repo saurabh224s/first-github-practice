@@ -88,7 +88,7 @@ byte=0x55 count=0 positions=none
 
 ## Regression coverage
 
-The test executable has 12 always-active checks for full ranges, interior boundaries, exact begin/end semantics, single matches, absent bytes, empty/reversed windows, ranges beyond the input, and empty input.
+The test executable has 17 always-active checks for full ranges, interior boundaries, exact begin/end semantics, single matches, absent bytes, empty/reversed windows, ranges beyond the input, and empty input.
 
 Verification status: source and test implementation committed; local and hosted execution are pending. Do not treat this project as complete until both are verified.
 
