@@ -448,3 +448,12 @@ Local GNU C++ 14.2.0 Release configure/build succeeded with `-Wall -Wextra -Wped
 - Project 86 source, public API, demo, CMake, 20 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/Linux/macOS run guide, and GitHub Actions workflow are committed.
 - Local verification: GNU C++ 14.2.0, CMake Release, strict warnings -Wall -Wextra -Wpedantic -Werror; configure/build succeeded, CTest 1/1 passed, the regression executable reported 20 checks passed, and demo output was verified.
 - Hosted verification: GitHub Actions ByteMultiSearch run #1 (51754991353) succeeded on 2026-12-25. Release configure, strict-warning compilation, CTest 1/1, demo, and job completion passed. Project 87 is next and has not started.
+
+
+## Current roadmap checkpoint — 2026-12-25 (Project 87 active)
+
+- C++ Projects 1–86 are complete in order; Python Projects 1–1000 have not started.
+- C++ Project 86 — ByteMultiSearch is complete. Local GNU C++ 14.2.0 Release build, strict-warning compilation, CTest 1/1, 20 regression checks, demonstration, and GitHub Actions run #1 (51754991353) succeeded.
+- C++ Project 87 — ByteIndexMap is active. Its C++20 fixed 256-entry direct-address index records each byte's first position, last position, and frequency in one pass.
+- Project 87 source, public API, demo, CMake, 27 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click platform run guide, and GitHub Actions workflow are committed. Local GNU C++ 14.2.0 Release build and strict-warning compilation succeeded; CTest 1/1 passed, 27 checks passed, and demo output was verified.
+- Hosted GitHub Actions ByteIndexMap run is pending. Project 88 has not started.
