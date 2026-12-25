@@ -380,11 +380,12 @@ Built the source with GNU C++ 14.2.0 in Release mode using -Wall -Wextra -Wpedan
 - The earlier run #3 failure was a workflow path-quoting issue, corrected in commits 899aef2fd0415f4e5c235928c24bc0fdd65f17be and e0b2cdb74262628f82263bc63dbed4e3cbf33781 before the successful run.
 
 
-## Current roadmap checkpoint — 2026-12-25 (Project 82 active)
+## Current roadmap checkpoint — 2026-12-25 (Project 82 complete)
 
-- C++ Projects 1–81 are complete; Python Projects 1–1000 remain not started.
-- C++ Project 82 — ByteLowerBound is active. Project 83 has not started.
-- Project 82 provides a C++20 lower-bound insertion-index API over sorted byte sequences, including first-duplicate semantics and explicit rejection of unsorted inputs.
-- Source, CMake, demo, 17 regression checks, architecture/learning/run documentation, and GitHub Actions workflow have been committed.
+- C++ Projects 1–82 are complete; Python Projects 1–1000 remain not started.
+- C++ Project 83 is the next sequential project and has not started.
+- Project 82 — ByteLowerBound provides a C++20 lower-bound insertion-index API over sorted byte sequences, including first-duplicate semantics and explicit rejection of unsorted inputs.
+- Source, CMake, demo, 17 regression checks, architecture/learning/run documentation, and GitHub Actions workflow are committed.
 - Local GNU C++ 14.2.0 Release build succeeded with -Wall -Wextra -Wpedantic -Werror; CTest passed 1/1, the regression executable reported 17 checks passed, and the demo printed lower_bound_index=3.
-- Hosted GitHub Actions verification for Project 82 is pending; the project remains active and is not marked complete.
+- Hosted GitHub Actions ByteLowerBound run #1 (51716791521) succeeded on 2026-12-25: Release configuration, strict-warning build, CTest regression suite, demonstration, and job completion all passed.
+- Project 82 is complete; Project 83 has not started.
