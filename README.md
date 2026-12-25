@@ -115,7 +115,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 97 — ByteWindowQuantile (complete; 21 always-active regression assertions; first CI run caught an incorrect duplicate-rank expectation, corrected in `257df04d`; GitHub Actions run #4 `51836319998` succeeded on 2026-12-25; no local execution claimed)
 - [x] 98 — ByteWindowMoments (complete; 23 regression assertions; GitHub Actions run #3 `51843336669` succeeded on 2026-12-26; no separate local run claimed)
 - [x] 99 — ByteWindowSkewness (complete; 25 always-active regression checks; GitHub Actions run #2 `51850229045` succeeded on 2026-12-26; no separate local run claimed)
-- [x] 100 — ByteWindowKurtosis (complete; 28 always-active regression checks; GitHub Actions run #1 `51856573447` succeeded on 2026-12-26; no separate local run claimed)\n- [ ] 101–1000 — Not started; continue strictly sequentially
+- [x] 100 — ByteWindowKurtosis (complete; 28 always-active regression checks; GitHub Actions run #1 `51856573447` succeeded on 2026-12-26; no separate local run claimed)
+- [ ] 101–1000 — Not started; continue strictly sequentially
 
 ### Python
 
