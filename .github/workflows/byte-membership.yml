@@ -1,0 +1,25 @@
+name: ByteMembership
+on:
+  push:
+    paths:
+      - 'cpp/project 81/**'
+      - '.github/workflows/byte-membership.yml'
+  pull_request:
+    paths:
+      - 'cpp/project 81/**'
+      - '.github/workflows/byte-membership.yml'
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S 'cpp/project 81' -B 'cpp/project 81/build' -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build 'cpp/project 81/build' --parallel
+      - name: Run regression tests
+        run: ctest --test-dir 'cpp/project 81/build' --output-on-failure
+      - name: Run demonstration
+        working-directory: 'cpp/project 81/build'
+        run: ./byte_membership_demo
