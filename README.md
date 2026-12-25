@@ -90,6 +90,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 82 — ByteLowerBound (complete; C++20 sorted-byte lower-bound/insertion-index API; Release build, CTest 1/1, 17 regression checks, and demo verified locally; GitHub Actions run #2 `51716851760` succeeded on 2026-12-25)
 
 > **Sequential checkpoint:** Projects 1–82 are complete in order. Project 83 is the next active C++ project. Continue sequentially through Project 1000 before beginning Python Project 1.
+- [ ] 83 — ByteUpperBound (active; source, CMake, 19 regression checks, demo, documentation, and workflow committed; local GNU C++ 14.2.0 Release build and tests passed; hosted Actions verification pending)
+- [ ] 84–1000 — Not started; proceed only after Project 83 is fully verified
 
 ### Python
 
