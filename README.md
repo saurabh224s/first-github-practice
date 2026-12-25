@@ -4,7 +4,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 
 ## Current roadmap checkpoint — 2026-12-25 (Project 95 complete)
 
-- C++ Projects 1–95 are complete in strict sequence. Python Projects 1–1000 have not started. Python Projects 1–1000 have not started.
+- C++ Projects 1–95 are complete in strict sequence. Python Projects 1–1000 have not started.
 - Project 93 — ByteDistinctWindow remains complete; its hosted GitHub Actions run #5 (ID 51806285178) succeeded after the documentation update on 2026-12-25.
 - Project 94 — ByteWindowFrequency provides a 256-value frequency histogram for a half-open original-input window [begin, end), reusing Project 89's sorted occurrence-position index and two lower-bound searches per byte value.
 - Project 94 includes a reusable C++20 API, implementation, demo, CMake build, 25 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux guide, and dedicated GitHub Actions workflow.
@@ -111,7 +111,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 92 — BytePositionWindow (complete; GitHub Actions run #3 `51799056192` passed on 2026-12-25)
 - [x] 93 — ByteDistinctWindow (complete; 17 always-active regression checks and GitHub Actions run #1 `51806179206` succeeded on 2026-12-25; no local execution claimed)
 - [x] 94 — ByteWindowFrequency
-- [x] 95 — ByteWindowEntropy (complete; hosted GitHub Actions run #2 `51820786302` succeeded on 2026-12-25) (complete; GitHub Actions run #1 `51814308008` succeeded on 2026-12-25; no local execution claimed)\n- [ ] 95–1000 — Not started; continue strictly sequentially
+- [x] 95 — ByteWindowEntropy (complete; hosted GitHub Actions run #2 `51820786302` succeeded on 2026-12-25; no local execution claimed)\n- [ ] 96–1000 — Not started; continue strictly sequentially
 
 ### Python
 
