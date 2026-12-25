@@ -4,6 +4,7 @@
 #include <cstdint>
 #include <iomanip>
 #include <iostream>
+#include <utility>
 
 int main() {
     constexpr std::array<std::uint8_t, 8> input{
