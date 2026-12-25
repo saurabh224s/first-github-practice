@@ -109,7 +109,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 90 — BytePositionRank (complete; local reconstructed Release build, CTest 1/1, 20 regression checks, and hosted GitHub Actions run #2 `51784470763` succeeded)
 - [x] 91 — BytePositionSeek (complete; local GNU C++ 14.2.0 Release build, CTest 1/1, 22 regression checks, demo, and GitHub Actions runs #3 `51791853005`, #4 `51792031013`, and #5 `51792141000` succeeded on 2026-12-25)
 - [ ] 92 — next
-- [ ] 91–1000 — Not started; continue strictly sequentially
+- [ ] 92–1000 — Not started; continue strictly sequentially
 
 ### Python
 
