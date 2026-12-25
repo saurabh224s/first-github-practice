@@ -2,7 +2,7 @@
 
 A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed by 1,000 in Python. Each project is developed sequentially and includes working source, tests, a summary, architecture notes, beginner-to-advanced explanation, and a step-by-step run guide.
 
-## Current roadmap checkpoint — 2026-12-26 (Project 97 active)
+## Current roadmap checkpoint — 2026-12-26 (Project 97 complete)
 
 - C++ Projects 1–97 are complete in strict sequence. Python Projects 1–1000 have not started.
 - Project 97 — ByteWindowQuantile selects a zero-based order statistic from the unsigned-sorted bytes in a half-open window. It reuses Project 89's occurrence index and Project 94's 256-value range histogram.
