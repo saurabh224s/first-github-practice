@@ -90,8 +90,8 @@ window=[4,4) distinct=0 bytes=none
 
 The regression executable contains 17 always-active checks covering full/interior/single-position windows, inclusive and exclusive boundaries, empty/reversed/out-of-range windows, empty input, duplicate suppression, unsigned byte ordering, and values at 0x00, 0x7F, 0x80, and 0xFF.
 
-Verification status: implementation and tests are committed; hosted GitHub Actions is the required next verification. No local test pass is claimed in this checkpoint.
+Verification: GitHub Actions ByteDistinctWindow run #1 (ID 51806179206) succeeded on 2026-12-25. Checkout, Release CMake configuration, strict-warning compilation, CTest regression suite, demonstration, and job completion all passed. The regression executable reports 17 always-active checks. No local test pass is claimed; hosted CI is the verified execution environment.
 
 ## Status
 
-Project 93 is active until its hosted build, regression suite, demonstration, and final README progress update are verified. Project 94 must not start before that checkpoint is complete.
+Project 93 is complete. Project 94 is next and has not started.
