@@ -25,4 +25,5 @@ jobs:
       - name: Run regression tests
         run: ctest --test-dir "cpp/project 88/build" --output-on-failure
       - name: Run demonstration
-        run: "cpp/project 88/build/byte_positions_demo"
+        working-directory: cpp/project 88
+        run: ./build/byte_positions_demo
