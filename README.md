@@ -1,3 +1,10 @@
+CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 115 active; Project 114 complete)
+
+- C++ Projects 1–114 remain complete in strict sequence. C++ Project 115 — ByteWindowErrorRunMagnitudeCorrelation is active; Project 116 and later have not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- Project 115 measures Pearson correlation across maximal residual-sign runs between each run's length and its mean absolute residual magnitude. It includes a reusable C++20 API, implementation, demo, CMake/CTest, 18 always-active regression assertions, architecture, beginner-to-advanced explanation, complexity and limitations, click-by-click Windows/macOS/Linux run guide, and a dedicated GitHub Actions workflow.
+- Local verification on 2026-12-27: GNU C++ 14.2.0 Release configure/build with -Wall -Wextra -Wpedantic -Werror succeeded; CTest 1/1 passed, all 18 assertions passed, and the demo printed observations=9, runs=4, defined=true, run_length_mean_magnitude_correlation=0.950933. The initial test runs exposed incorrect expected values and a constant-run-length fixture; those fixtures were corrected before the successful clean build/test run.
+- Project 115 source, tests, documentation, CMake, demo, and workflow have been committed individually to development/project-series. Hosted GitHub Actions verification has not yet been checked; no hosted pass is claimed. Project 116 has not started and no future placeholder directories were created.
+
 CURRENT ROADMAP CHECKPOINT — 2026-12-26 (Project 114 complete)
 
 - C++ Projects 1–114 are complete in strict sequence. C++ Project 115 is next; Projects 116–1000 have not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
