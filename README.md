@@ -2,9 +2,9 @@
 
 A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed by 1,000 in Python. Each project is developed sequentially and includes working source, tests, a summary, architecture notes, beginner-to-advanced explanation, and a step-by-step run guide.
 
-## Current roadmap checkpoint — 2026-12-26 (Project 102 complete)
+## Current roadmap checkpoint — 2026-12-26 (Project 103 in progress)
 
-- C++ Projects 1–102 are complete in strict sequence. C++ Project 103 is next; Projects 103–1000 have not started. Python Projects 1–1000 have not started.
+- C++ Projects 1–102 are complete in strict sequence. C++ Project 103 — ByteWindowLinearRegression is active; its API, implementation, demo, CMake build, 24 regression assertions, architecture/learning/run documentation, and dedicated GitHub Actions workflow are committed. Hosted verification is pending; do not count Project 103 complete or start Project 104 until its Release build, CTest, and demo succeed. Projects 104–1000 and Python Projects 1–1000 have not started. No future placeholder project directories were created.
 - Project 100 — ByteWindowKurtosis computes the fourth population central moment and Fisher excess kurtosis for unsigned-byte values in a half-open window. It reuses Project 89's occurrence-position index and Project 94's 256-bin frequency histogram.
 - Project 100 includes a reusable C++20 API, implementation, demo, CMake build, 28 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and dedicated GitHub Actions workflow.
 - Hosted verification: ByteWindowKurtosis GitHub Actions run #1 (ID 51856573447, workflow commit 6e52d8dfb13e30dc84da571f53e778b3f466630e) succeeded on 2026-12-26. GNU C++ 15.2.0 Release configuration and strict-warning build succeeded; CTest 1/1 passed; the demo printed count=4, mean=0.250000, population_variance=0.187500, fourth_central_moment=0.082031, excess_kurtosis=-0.666667. No separate local build/test result is claimed.
