@@ -22,7 +22,7 @@ Two equal-length byte spans
 - `include/codec/byte_window_linear_regression.hpp`: public result structure and span-based API.
 - `src/byte_window_linear_regression.cpp`: two-pass least-squares implementation with long-double intermediates.
 - `src/main.cpp`: deterministic demonstration.
-- `tests/test_byte_window_linear_regression.cpp`: 24 always-active regression assertions.
+- `tests/test_byte_window_linear_regression.cpp`: 25 always-active regression assertions.
 - `CMakeLists.txt`: C++20 library, demo, strict warnings, and CTest target.
 - `.github/workflows/byte-window-linear-regression.yml`: hosted Release build and regression workflow.
 
@@ -94,11 +94,11 @@ Prerequisites: CMake 3.20+ and a C++20 compiler. Free toolchain choices include 
 
 ## Regression coverage
 
-The test executable has 24 always-active assertions covering perfect positive and negative fits, slope and intercept, means, covariance and variances, R-squared, constant response behavior, constant predictor rejection, byte values 0 and 255, empty input, one pair, and unequal lengths.
+The test executable has 25 always-active assertions covering perfect positive and negative fits, slope and intercept, means, covariance and variances, R-squared, constant response behavior, constant predictor rejection, byte values 0 and 255, empty input, one pair, and unequal lengths.
 
 ## Verification status
 
-Pending hosted execution. Do not treat the expected example below as a test result. The dedicated GitHub Actions workflow configures a Release build, compiles with strict warnings, runs CTest, and executes the demonstration.
+Verified on 2026-12-26 through GitHub Actions ByteWindowLinearRegression CI run #1 (`51883369135`). Ubuntu hosted execution used GNU C++ 15.2.0: Release configuration succeeded, strict-warning compilation succeeded, CTest passed 1/1 (the executable contains 25 always-active assertions), and the demonstration printed `count=5 predictor_mean=30.000000 response_mean=35.000000 slope=1.000000 intercept=5.000000 population_covariance=200.000000 r_squared=1.000000`. A separate local CMake Release build with GNU C++ 14.2.0, strict warnings, CTest 1/1, all 25 assertions, and the demonstration also succeeded on 2026-12-26.
 
 Expected demonstration for the included exact linear example:
 
@@ -106,4 +106,4 @@ Expected demonstration for the included exact linear example:
 
 ## Status
 
-Project 103 is in progress until the dedicated hosted build, regression suite, and demonstration have completed successfully. Project 104 must not start before Project 103 is verified complete.
+Project 103 is complete. Project 104 is next and has not started.
