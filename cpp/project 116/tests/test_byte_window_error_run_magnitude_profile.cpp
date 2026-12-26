@@ -39,7 +39,7 @@ int main() {
     require(p.runs[2].peak_absolute_residual == 9, "third run peak");
     require(p.runs[3].start_index == 7 && p.runs[3].length == 2 && p.runs[3].sign == -1, "fourth run");
     require(close(p.total_absolute_magnitude, 31), "total magnitude");
-    require(close(p.mean_run_magnitude, 31.0L / 4.0L), "overall mean run magnitude");
+    require(close(p.mean_run_magnitude, 3.125L), "mean of per-run mean magnitudes");
     require(close(p.minimum_run_mean_magnitude, 1.5L), "minimum run mean");
     require(close(p.maximum_run_mean_magnitude, 6), "maximum run mean");
 
