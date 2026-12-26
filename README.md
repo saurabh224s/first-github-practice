@@ -1,8 +1,8 @@
 CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 117 complete; local and hosted verification passed)
 
-- C++ Projects 1–116 are complete in strict sequence. C++ Project 117 is active; Project 118 has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- C++ Projects 1–117 are complete in strict sequence. C++ Project 118 is next and has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
 - Project 117 — ByteWindowErrorRunMagnitudeQuantiles summarizes sorted per-run mean absolute residual magnitudes with minimum, median, nearest-rank p90/p95 and maximum. It includes a reusable C++20 API, implementation, deterministic demo, CMake/CTest, 23 always-active regression checks, architecture, beginner-to-advanced explanation, complexity and limitations, click-by-click Windows/macOS/Linux run guide, and dedicated GitHub Actions workflow.
-- Local verification on 2026-12-27: GNU C++ 14.2.0 Release CMake configure/build succeeded with -Wall -Wextra -Wpedantic -Werror; CTest passed 1/1, all 23 assertions passed, and the demo reported observations=9, runs=4, minimum=1.500, median=2.500, p90=6.000, p95=6.000, maximum=6.000.
+- Local verification on 2026-12-27: after a direct clone was blocked by DNS/network resolution, the exact source, header, CMake, test and demo files fetched from this branch were reconstructed in an isolated local workspace. GNU C++ 14.2.0 Release configure/build with -Wall -Wextra -Wpedantic -Werror succeeded; CTest passed 1/1, all 23 assertions passed, and the demo reported observations=9, runs=4, minimum=1.500, median=2.500, p90=6.000, p95=6.000, maximum=6.000.
 - Hosted GitHub Actions verification: Project 117 run #1 (ID 52017726979) completed successfully on 2026-12-27. Checkout, Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed. The run's build-test job concluded success. Project 117 is complete; Project 118 has not started and no future placeholder directories were created.
 
 CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 116 complete)
