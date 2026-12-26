@@ -77,4 +77,4 @@ q1.00=3
 ```
 
 ## Verification status
-Local verification on 2026-12-26: GNU C++ 14.2.0, CMake Release configuration, strict warnings (-Wall -Wextra -Wpedantic -Werror), build succeeded; CTest 1/1 passed; the regression executable reported 20 checks passed; demo output matched the values above. Hosted GitHub Actions is triggered by commits to this project; its result will be recorded after inspecting the run.
+Local verification on 2026-12-26: GNU C++ 14.2.0, CMake Release configuration, strict warnings (-Wall -Wextra -Wpedantic -Werror), build succeeded; CTest 1/1 passed; the regression executable reported 20 checks passed; demo output matched the values above. Hosted verification: GitHub Actions ByteWindowErrorQuantiles run #1 (ID `51908672099`) completed successfully on 2026-12-26. The job log confirms checkout, Release configuration, strict-warning build, CTest, demonstration, and job completion all passed.
