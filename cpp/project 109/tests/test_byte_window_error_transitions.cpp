@@ -7,7 +7,7 @@
 
 namespace {
 int checks = 0;
-#define CHECK(expr) do { ++checks; if (!(expr)) { std::cerr << "FAIL line " << __LINE__ << ": " #expr "\\n"; return 1; } } while (false)
+#define CHECK(expr) do { ++checks; if (!(expr)) { std::cerr << "FAIL line " << __LINE__ << ": " #expr "\n"; return 1; } } while (false)
 bool near(double a, double b) { return (a - b < 1e-9) && (b - a < 1e-9); }
 }
 
@@ -54,5 +54,5 @@ int main() {
                                          std::span<const std::uint8_t>{}));
     CHECK(!byte_window_error_transitions(std::span<const std::uint8_t>{actual.data(), 1},
                                          std::span<const std::uint8_t>{predicted.data(), 2}));
-    std::cout << checks << " checks passed\\n";
+    std::cout << checks << " checks passed\n";
 }
