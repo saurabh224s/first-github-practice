@@ -2,12 +2,12 @@
 
 A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed by 1,000 in Python. Each project is developed sequentially and includes working source, tests, a summary, architecture notes, beginner-to-advanced explanation, and a step-by-step run guide.
 
-CURRENT ROADMAP CHECKPOINT — 2026-12-26 (Project 110 active)
+CURRENT ROADMAP CHECKPOINT — 2026-12-26 (Project 110 complete)
 
-- C++ Projects 1–109 are complete in strict sequence. C++ Project 110 — ByteWindowErrorRuns is active; Project 111 has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- C++ Projects 1–110 are complete in strict sequence. C++ Project 111 is next and has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
 - Project 110 provides a reusable C++20 run-length encoding of consecutive prediction-residual signs (negative, zero, positive), retaining each run's start index, length, and endpoint residuals. It includes public API, implementation, demo, CMake/CTest, 18 always-active regression assertions, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and dedicated GitHub Actions workflow.
 - Local verification on 2026-12-26: GNU C++ 14.2.0 Release CMake configure/build with -Wall -Wextra -Wpedantic -Werror succeeded after correcting a test-macro syntax issue found by the first compile; CTest 1/1 passed, all 18 assertions passed, and the demo output matched the documented four runs.
-- Hosted GitHub Actions verification is pending and is not claimed. Project 111 has not started; no future placeholder directories were created.
+- Hosted verification: GitHub Actions run #1 (ID 51940147838, head commit b202210ec125163b0ff7b7fafdbd8ee6a623ea4e) succeeded on 2026-12-26. Checkout, Release configuration, strict-warning build, CTest regression tests, demonstration, and job completion all passed. Project 111 has not started; no future placeholder directories were created.
 
 
 - C++ Projects 1–109 are complete in strict sequence. C++ Project 110 is next and has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
@@ -16,7 +16,7 @@ CURRENT ROADMAP CHECKPOINT — 2026-12-26 (Project 110 active)
 - Hosted verification: GitHub Actions run #1 (ID 51933721507, head commit 499a54e821399efbb140d2dc1a072ac6186c7265) succeeded on 2026-12-26 using GNU C++ 15.2.0. Release configuration, strict-warning compilation, CTest 1/1, demonstration, and job completion all passed. The logs show 100% tests passed and the expected 3×3 transition counts.
 - No future placeholder directories were created.
 
-HISTORICAL ROADMAP CHECKPOINT — 2026-12-26 (Project 109 active at an earlier checkpoint)
+HISTORICAL ROADMAP CHECKPOINT — 2026-12-26 (Project 109 active at an earlier checkpoint; superseded by Project 110 completion above)
 
 - C++ Projects 1–109 are now complete in strict sequence. Project 110 is active; Project 111 has not started. Python Projects 1–1000 remain blocked until C++ Project 1000 is complete.
 - Project 109 implements a reusable C++20 3×3 transition matrix for adjacent prediction-residual signs (negative, zero, positive), retaining signed residuals, row totals, transition count, and optional conditional probabilities. It includes API, implementation, demo, CMake, 24 always-active regression assertions, architecture, beginner-to-advanced explanation, click-by-click platform run guide, and a dedicated GitHub Actions workflow.
