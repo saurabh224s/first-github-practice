@@ -106,8 +106,8 @@ The always-active test executable checks:
 
 ## Verification status
 
-Pending execution. Do not treat the project as complete until the Release build, CTest, and demonstration have actually run successfully in GitHub Actions (and preferably locally). The workflow result will be recorded in the root roadmap tracker after verification.
+Verified on 2026-12-26 through GitHub Actions ByteWindowJarqueBera CI run #1 (`51864060611`). The Ubuntu hosted job completed successfully: Release configuration, strict-warning compilation, CTest regression suite (1/1), demonstration, and job completion all passed. The test executable contains 21 always-active checks. The demonstration output matched the documented reference values: count=4, skewness=1.154701, excess_kurtosis=-0.666667, Jarque–Bera=0.962963, and asymptotic p-value approximately 0.6179. No separate local build or test execution is claimed.
 
 ## Status
 
-Project 101 is in progress. Project 102 must not start until source, documentation, regression tests, and verification are complete.
+Project 101 is complete. Project 102 is the next sequential project and has not started.
