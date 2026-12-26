@@ -1,3 +1,10 @@
+CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 117 active; local verification complete, hosted CI pending)
+
+- C++ Projects 1–116 are complete in strict sequence. C++ Project 117 is active; Project 118 has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- Project 117 — ByteWindowErrorRunMagnitudeQuantiles summarizes sorted per-run mean absolute residual magnitudes with minimum, median, nearest-rank p90/p95 and maximum. It includes a reusable C++20 API, implementation, deterministic demo, CMake/CTest, 23 always-active regression checks, architecture, beginner-to-advanced explanation, complexity and limitations, click-by-click Windows/macOS/Linux run guide, and dedicated GitHub Actions workflow.
+- Local verification on 2026-12-27: GNU C++ 14.2.0 Release CMake configure/build succeeded with -Wall -Wextra -Wpedantic -Werror; CTest passed 1/1, all 23 assertions passed, and the demo reported observations=9, runs=4, minimum=1.500, median=2.500, p90=6.000, p95=6.000, maximum=6.000.
+- Hosted GitHub Actions verification for Project 117 is pending a run on the committed branch head. Project 117 must not be marked complete until that hosted result is inspected. Project 118 has not started; no future placeholder directories were created.
+
 CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 116 complete)
 
 - C++ Projects 1–116 are complete in strict sequence. C++ Project 117 is next; Projects 118–1000 have not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
