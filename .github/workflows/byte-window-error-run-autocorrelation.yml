@@ -1,0 +1,21 @@
+name: ByteWindowErrorRunAutocorrelation
+on:
+  push:
+    branches: [development/project-series]
+    paths: ['cpp/project 114/**', '.github/workflows/byte-window-error-run-autocorrelation.yml']
+  pull_request:
+    paths: ['cpp/project 114/**', '.github/workflows/byte-window-error-run-autocorrelation.yml']
+  workflow_dispatch:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release
+        run: cmake -S 'cpp/project 114' -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build --parallel
+      - name: Run regression tests
+        run: ctest --test-dir build --output-on-failure
+      - name: Run demonstration
+        run: ./build/byte_window_error_run_autocorrelation_demo

@@ -1,3 +1,10 @@
+CURRENT ROADMAP CHECKPOINT — 2026-12-26 (Project 114 active)
+
+- C++ Projects 1–113 are complete in strict sequence. C++ Project 114 — ByteWindowErrorRunAutocorrelation is active; Projects 115–1000 have not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- Project 114 extracts maximal consecutive negative/zero/positive residual-sign run lengths and computes lagged Pearson correlation between aligned run-length slices. It includes a reusable C++20 API, explicit defined/undefined result state, demo, CMake/CTest, 20 always-active regression assertions, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux guide, and dedicated GitHub Actions workflow.
+- Local verification on 2026-12-26: GNU C++ 14.2.0 Release CMake configure/build with -Wall -Wextra -Wpedantic -Werror succeeded; CTest 1/1 passed and all 20 assertions passed. The demo printed observations=11, runs=6, lag=1, defined=true, correlation=-0.428571. The test executable was also run directly and printed "20 checks passed".
+- GitHub Actions has not yet run for Project 114; hosted verification is pending. Do not mark Project 114 complete until its hosted workflow succeeds and the result is recorded. No Project 115 or future placeholder directories were created.
+
 # C++ & Python Advanced Project Lab
 
 A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed by 1,000 in Python. Each project is developed sequentially and includes working source, tests, a summary, architecture notes, beginner-to-advanced explanation, and a step-by-step run guide.
