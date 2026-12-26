@@ -183,7 +183,8 @@ HISTORICAL ROADMAP CHECKPOINT — 2026-12-26 (Project 109 active at an earlier c
 - [x] 113 — ByteWindowErrorRunEntropy (complete; local Release build, CTest 1/1, 34 regression assertions, demonstration, and hosted GitHub Actions run 51974566427 passed)
 - [x] 114 — ByteWindowErrorRunAutocorrelation (complete; 20 local regression assertions, GNU C++ 14.2.0 Release build, CTest 1/1, demonstration, and hosted GitHub Actions run #1 `51981638450` all passed on 2026-12-26)
 - [x] 115 — ByteWindowErrorRunMagnitudeCorrelation (complete; 18 local assertions, CTest 1/1, Release strict-warning build, demo, and hosted GitHub Actions run 51996103367 passed)
-- [x] 116 — ByteWindowErrorRunMagnitudeProfile (complete; 24 local assertions, CTest 1/1, Release strict-warning build, demo, and hosted GitHub Actions run 52010897522 passed)\n- [ ] 117–1000 — Not started; continue strictly sequentially
+- [x] 116 — ByteWindowErrorRunMagnitudeProfile (complete; 24 local assertions, CTest 1/1, Release strict-warning build, demo, and hosted GitHub Actions run 52010897522 passed)
+- [ ] 117–1000 — Not started; continue strictly sequentially
 
 ### Python
 
