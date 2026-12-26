@@ -103,8 +103,8 @@ Local verification on 2026-12-26 used GNU C++ 14.2.0 and CMake Release configura
 
 `count=5 mean_error=1.000000 mae=2.200000 mse=5.400000 rmse=2.323790 max_absolute_error=3`
 
-Hosted GitHub Actions verification is triggered by the project/workflow commit and will be recorded after its actual completion. No hosted pass is claimed in this initial commit.
+Hosted verification: GitHub Actions run #1 `51889363253` succeeded on 2026-12-26. Release configuration, strict-warning build, CTest 1/1 (25 assertions), demonstration, and job completion passed. The hosted demo printed `count=5 mean_error=1.000000 mae=2.200000 mse=5.400000 rmse=2.323790 max_absolute_error=3`. Local GNU C++ 14.2.0 Release verification also passed as described above.
 
 ## Status
 
-Project 104 implementation and local verification are complete. Project 105 has not started.
+Project 104 is complete. Project 105 has not started.
