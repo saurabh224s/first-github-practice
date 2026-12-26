@@ -2,7 +2,7 @@
 
 A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed by 1,000 in Python. Each project is developed sequentially and includes working source, tests, a summary, architecture notes, beginner-to-advanced explanation, and a step-by-step run guide.
 
-## Current roadmap checkpoint — 2026-12-26 (Project 104 complete)
+## Current roadmap checkpoint — 2026-12-26 (Project 105 complete)
 
 - C++ Projects 1–105 are complete in strict sequence. Project 105 — ByteWindowErrorHistogram provides a C++20 API, implementation, demo, CMake build, 22 always-active regression assertions, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and dedicated GitHub Actions workflow. Local verification on 2026-12-26: GNU C++ 14.2.0 and CMake 3.31.6 Release configuration/build with `-Wall -Wextra -Wpedantic -Werror`, CTest 1/1, all 22 assertions, and demonstration passed. Hosted GitHub Actions run #2 (ID `51895756758`, head commit `af36bf5e6684aa4fdd9eba720bedd12677d3cd11`) completed successfully on 2026-12-26 using GNU C++ 15.2.0: Release configuration, strict-warning build, CTest 1/1, demonstration, and job completion passed. The demo output was `count=5`, residual -2 frequency 1, -1 frequency 1, +2 frequency 1, and +3 frequency 2. Project 106 has not started; Python Projects 1–1000 have not started. No future placeholder project directories were created.
 - Project 100 — ByteWindowKurtosis computes the fourth population central moment and Fisher excess kurtosis for unsigned-byte values in a half-open window. It reuses Project 89's occurrence-position index and Project 94's 256-bin frequency histogram.
