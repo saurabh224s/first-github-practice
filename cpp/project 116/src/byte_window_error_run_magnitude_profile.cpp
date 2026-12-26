@@ -51,11 +51,10 @@ ErrorRunMagnitudeProfile analyze_error_run_magnitude_profile(
     finish_run(residuals.size(), result, run_sum, run_peak, current_sign, start);
 
     result.run_count = result.runs.size();
-    result.mean_run_magnitude =
-        result.total_absolute_magnitude / static_cast<long double>(result.run_count);
     result.minimum_run_mean_magnitude = result.runs.front().mean_absolute_magnitude;
     result.maximum_run_mean_magnitude = result.runs.front().mean_absolute_magnitude;
     for (const auto& run : result.runs) {
+        result.mean_run_magnitude += run.mean_absolute_magnitude;
         result.minimum_run_mean_magnitude =
             std::min(result.minimum_run_mean_magnitude, run.mean_absolute_magnitude);
         result.maximum_run_mean_magnitude =
