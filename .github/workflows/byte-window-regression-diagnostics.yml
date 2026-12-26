@@ -1,0 +1,25 @@
+name: ByteWindowRegressionDiagnostics CI
+on:
+  push:
+    branches: [development/project-series]
+    paths:
+      - "cpp/project 104/**"
+      - ".github/workflows/byte-window-regression-diagnostics.yml"
+      - "README.md"
+  pull_request:
+    paths:
+      - "cpp/project 104/**"
+      - ".github/workflows/byte-window-regression-diagnostics.yml"
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Release build
+        run: cmake -S "cpp/project 104" -B build/byte-window-regression-diagnostics -DCMAKE_BUILD_TYPE=Release
+      - name: Build with strict warnings
+        run: cmake --build build/byte-window-regression-diagnostics --parallel
+      - name: Run regression tests
+        run: ctest --test-dir build/byte-window-regression-diagnostics --output-on-failure
+      - name: Run demonstration
+        run: ./build/byte-window-regression-diagnostics/byte_window_regression_diagnostics_demo
