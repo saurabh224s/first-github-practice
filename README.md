@@ -2,13 +2,14 @@
 
 A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed by 1,000 in Python. Each project is developed sequentially and includes working source, tests, a summary, architecture notes, beginner-to-advanced explanation, and a step-by-step run guide.
 
-## Current roadmap checkpoint — 2026-12-26 (Project 101 complete)
+## Current roadmap checkpoint — 2026-12-26 (Project 102 active)
 
-- C++ Projects 1–101 are complete in strict sequence. C++ Project 102 is next; Projects 102–1000 have not started. Python Projects 1–1000 have not started.
+- C++ Projects 1–101 are complete in strict sequence. C++ Project 102 — ByteWindowCorrelation is active; Projects 103–1000 have not started. Python Projects 1–1000 have not started.
 - Project 100 — ByteWindowKurtosis computes the fourth population central moment and Fisher excess kurtosis for unsigned-byte values in a half-open window. It reuses Project 89's occurrence-position index and Project 94's 256-bin frequency histogram.
 - Project 100 includes a reusable C++20 API, implementation, demo, CMake build, 28 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and dedicated GitHub Actions workflow.
 - Hosted verification: ByteWindowKurtosis GitHub Actions run #1 (ID 51856573447, workflow commit 6e52d8dfb13e30dc84da571f53e778b3f466630e) succeeded on 2026-12-26. GNU C++ 15.2.0 Release configuration and strict-warning build succeeded; CTest 1/1 passed; the demo printed count=4, mean=0.250000, population_variance=0.187500, fourth_central_moment=0.082031, excess_kurtosis=-0.666667. No separate local build/test result is claimed.
-- Project 101 — ByteWindowJarqueBera is complete: combines Project 99 population skewness and Project 100 Fisher excess kurtosis into the Jarque–Bera statistic and asymptotic chi-square(2) upper-tail probability. The C++20 API, implementation, demo, CMake build, 21 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click platform run guide, and dedicated CI workflow are committed. Hosted verification: GitHub Actions run #1 `51864060611` succeeded on 2026-12-26; Release configuration, strict-warning compilation, CTest 1/1, demo, and job completion passed. The demo reported count=4, skewness=1.154701, excess_kurtosis=-0.666667, JB=0.962963, and asymptotic p-value approximately 0.6179. No separate local build/test result is claimed. Project 102 has not started; no future placeholder project directories were created.
+- Project 101 — ByteWindowJarqueBera is complete: combines Project 99 population skewness and Project 100 Fisher excess kurtosis into the Jarque–Bera statistic and asymptotic chi-square(2) upper-tail probability. The C++20 API, implementation, demo, CMake build, 21 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click platform run guide, and dedicated CI workflow are committed. Hosted verification: GitHub Actions run #1 `51864060611` succeeded on 2026-12-26; Release configuration, strict-warning compilation, CTest 1/1, demo, and job completion passed. The demo reported count=4, skewness=1.154701, excess_kurtosis=-0.666667, JB=0.962963, and asymptotic p-value approximately 0.6179. No separate local build/test result is claimed. Project 102 is active; Project 103 has not started. No future placeholder project directories were created.
+- Project 102 — ByteWindowCorrelation is active. Its C++20 public API, two-pass Pearson correlation implementation, demonstration, CMake build, 22 always-active regression checks, architecture, beginner-to-advanced explanation, click-by-click Linux/macOS/Windows run guide, and dedicated GitHub Actions workflow are committed. The hosted workflow for commit `d4666e3b90928722f9d39af5f722ad3edc142679` was queued at the time of this update (run ID `51877362384`); compilation and test results are pending. No local build/test result is claimed. Project 103 has not started.
 
 ## Progress
 
@@ -117,6 +118,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 99 — ByteWindowSkewness (complete; 25 always-active regression checks; GitHub Actions run #2 `51850229045` succeeded on 2026-12-26; no separate local run claimed)
 - [x] 100 — ByteWindowKurtosis
 - [x] 101 — ByteWindowJarqueBera (complete; 21 always-active regression checks; GitHub Actions run #1 `51864060611` succeeded on 2026-12-26: Release configuration, strict-warning build, CTest 1/1, demonstration, and job completion passed; no separate local run claimed)
+- [ ] 102 — ByteWindowCorrelation (active; source, demo, CMake, 22 regression checks, documentation, and CI workflow committed; hosted run `51877362384` queued, verification pending)
 - [ ] 101–1000 — Not started; continue strictly sequentially
 
 ### Python
