@@ -1,6 +1,7 @@
 #include "codec/byte_window_error_histogram.hpp"
 #include <array>
 #include <cstdint>
+#include <cstdlib>
 #include <iostream>
 #include <limits>
 #include <span>
