@@ -2,7 +2,14 @@
 
 A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed by 1,000 in Python. Each project is developed sequentially and includes working source, tests, a summary, architecture notes, beginner-to-advanced explanation, and a step-by-step run guide.
 
-CURRENT ROADMAP CHECKPOINT — 2026-12-26 (Project 108 complete)
+CURRENT ROADMAP CHECKPOINT — 2026-12-26 (Project 109 active)
+
+CURRENT ROADMAP CHECKPOINT — 2026-12-26 (Project 109 active)
+
+- C++ Projects 1–108 are complete in strict sequence. C++ Project 109 — ByteWindowErrorTransitions is now active; Project 110 has not started. Python Projects 1–1000 remain blocked until C++ Project 1000 is complete.
+- Project 109 implements a reusable C++20 3×3 transition matrix for adjacent prediction-residual signs (negative, zero, positive), retaining signed residuals, row totals, transition count, and optional conditional probabilities. It includes API, implementation, demo, CMake, 24 always-active regression assertions, architecture, beginner-to-advanced explanation, click-by-click platform run guide, and a dedicated GitHub Actions workflow.
+- Local verification on 2026-12-26: GNU C++ 14.2.0 Release CMake configure/build with -Wall -Wextra -Wpedantic -Werror succeeded; CTest 1/1 passed, all 24 regression assertions passed, and the demonstration output matched the documented transition matrix. One initial test expectation was corrected after the first test run; the complete suite was rerun successfully.
+- Hosted GitHub Actions verification for Project 109 is pending and is not claimed as successful. No future placeholder directories were created.
 
 - C++ Projects 1–107 are complete in strict sequence. Project 107 — ByteWindowErrorOutliers implements Tukey 1.5×IQR residual outlier detection with a reusable C++20 API, fixed 511-bin quartile histogram, demonstration, CMake build, 18 always-active regression assertions, architecture, beginner-to-advanced explanation, and click-by-click Windows/macOS/Linux run guide. Local verification recorded for 2026-12-26: GNU C++ 14.2.0 Release build with `-Wall -Wextra -Wpedantic -Werror`, CTest 1/1, all 18 assertions, and demonstration succeeded. Hosted GitHub Actions run #1 (`51914658581`, head commit `0e2717acb86f1d22b2c563a0e9d135b1f4fe6eb2`) completed successfully on 2026-12-26; the Release configuration, strict-warning build, regression-test step, demonstration step, and job completion all reported success. The demo identified original index 7 with residual +30 as the sole outlier. Project 108 is now complete; Project 109 is next and has not started. Python Projects 1–1000 have not started. No future placeholder project directories were created.
 - C++ Projects 1–108 are complete in strict sequence. Project 108 — ByteWindowErrorMAD computes residual median, median absolute deviation, the 1.4826-scaled robust sigma, and three-sigma robust fences, returning residuals and original outlier indices. It includes a reusable C++20 API, implementation, demo, CMake build, 19 always-active regression assertions, architecture, beginner-to-advanced explanation, and click-by-click run guide. On 2026-12-26 the checked-out branch source was compiled in the isolated Linux workspace with GNU C++ 12.2.0 using `-std=c++20 -Wall -Wextra -Wpedantic -Werror`; all 19 assertions passed and the demo output matched the documented median=0, MAD=0.5, robust_sigma=0.7413, fences ±2.2239, and sole outlier index 7 (residual +30). CMake was unavailable in that workspace, so no local CMake/CTest claim is made. Hosted GitHub Actions run #1 (`51927118652`, head commit `04696428df72eff7ec652b83681856208752ba99`) succeeded on 2026-12-26 using GNU C++ 15.2.0: Release configure, strict-warning build, CTest 1/1, demo, and job completion passed. Project 109 is next and has not started; Python Projects 1–1000 have not started. No future placeholder project directories were created.
@@ -126,7 +133,10 @@ CURRENT ROADMAP CHECKPOINT — 2026-12-26 (Project 108 complete)
 - [x] 104 — ByteWindowRegressionDiagnostics (complete; 25 always-active regression assertions; local GNU C++ 14.2.0 Release build, strict-warning compilation, CTest 1/1, and demo passed; hosted GitHub Actions run #1 `51889363253` succeeded on 2026-12-26)
 - [x] 105 — ByteWindowErrorHistogram
 - [x] 106 — ByteWindowErrorQuantiles (complete; 20 regression assertions; GNU C++ 14.2.0 Release build with strict warnings, CTest 1/1, all assertions and demonstration passed locally; GitHub Actions run #1 `51908672099` succeeded on 2026-12-26).
-- [ ] 106–1000 — Not started; continue strictly sequentially
+- [x] 107 — ByteWindowErrorOutliers (complete; 18 regression assertions; local and hosted verification recorded above)
+- [x] 108 — ByteWindowErrorMAD (complete; 19 regression assertions; hosted CMake/CTest verification recorded above; local compiler verification recorded above)
+- [ ] 109 — ByteWindowErrorTransitions (active; 24 local regression assertions and CMake/CTest verified; hosted CI pending)
+- [ ] 110–1000 — Not started; continue strictly sequentially
 
 ### Python
 
