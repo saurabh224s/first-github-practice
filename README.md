@@ -1,6 +1,6 @@
-CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 115 active; Project 114 complete)
+CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 115 complete)
 
-- C++ Projects 1–114 remain complete in strict sequence. C++ Project 115 — ByteWindowErrorRunMagnitudeCorrelation is active; Project 116 and later have not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- C++ Projects 1–115 are complete in strict sequence. C++ Project 116 is next; Projects 117–1000 have not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
 - Project 115 measures Pearson correlation across maximal residual-sign runs between each run's length and its mean absolute residual magnitude. It includes a reusable C++20 API, implementation, demo, CMake/CTest, 18 always-active regression assertions, architecture, beginner-to-advanced explanation, complexity and limitations, click-by-click Windows/macOS/Linux run guide, and a dedicated GitHub Actions workflow.
 - Local verification on 2026-12-27: GNU C++ 14.2.0 Release configure/build with -Wall -Wextra -Wpedantic -Werror succeeded; CTest 1/1 passed, all 18 assertions passed, and the demo printed observations=9, runs=4, defined=true, run_length_mean_magnitude_correlation=0.950933. The initial test runs exposed incorrect expected values and a constant-run-length fixture; those fixtures were corrected before the successful clean build/test run.
 - Project 115 source, tests, documentation, CMake, demo, and workflow have been committed individually to development/project-series. Hosted verification: GitHub Actions run #1 (ID 51996103367, workflow ByteWindowErrorRunMagnitudeCorrelation, source commit bd5cf5deab9da399a129dd0d7bd6dc438fc2b247) completed successfully on 2026-12-26. Checkout, Release configuration, strict-warning build, CTest 1/1, demonstration, and job completion all passed; the hosted demo matched correlation=0.950933. Project 116 has not started and no future placeholder directories were created.
@@ -174,7 +174,7 @@ HISTORICAL ROADMAP CHECKPOINT — 2026-12-26 (Project 109 active at an earlier c
 - [x] 112 — ByteWindowErrorRunDistribution (complete; local Release build, CTest 1/1, 23 assertions, and hosted GitHub Actions run 51960758963 passed)
 - [x] 113 — ByteWindowErrorRunEntropy (complete; local Release build, CTest 1/1, 34 regression assertions, demonstration, and hosted GitHub Actions run 51974566427 passed)
 - [x] 114 — ByteWindowErrorRunAutocorrelation (complete; 20 local regression assertions, GNU C++ 14.2.0 Release build, CTest 1/1, demonstration, and hosted GitHub Actions run #1 `51981638450` all passed on 2026-12-26)
-- [ ] 115 — ByteWindowErrorRunMagnitudeCorrelation (active; 18 local assertions passed, CTest 1/1 passed, hosted GitHub Actions run 51996103367 succeeded)
+- [x] 115 — ByteWindowErrorRunMagnitudeCorrelation (complete; 18 local assertions, CTest 1/1, Release strict-warning build, demo, and hosted GitHub Actions run 51996103367 passed)
 - [ ] 116–1000 — Not started; continue strictly sequentially
 
 ### Python
