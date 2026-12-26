@@ -123,7 +123,7 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 - [x] 103 — ByteWindowLinearRegression (complete; 25 always-active regression checks; local GNU C++ 14.2.0 Release build, strict-warning compilation, CTest 1/1, demo, and hosted GitHub Actions run #1 `51883369135` passed on 2026-12-26)
 - [x] 104 — ByteWindowRegressionDiagnostics (complete; 25 always-active regression assertions; local GNU C++ 14.2.0 Release build, strict-warning compilation, CTest 1/1, and demo passed; hosted GitHub Actions run #1 `51889363253` succeeded on 2026-12-26)
 - [x] 105 — ByteWindowErrorHistogram
-- [x] 106 — ByteWindowErrorQuantiles (complete; 20 regression checks, local and hosted verification passed) (complete; 22 always-active regression assertions; local GNU C++ 14.2.0/CMake 3.31.6 Release build with strict warnings, CTest 1/1, all assertions, and demo passed; hosted GitHub Actions run #2 `51895756758` succeeded on 2026-12-26)
+- [x] 106 — ByteWindowErrorQuantiles (complete; 20 regression assertions; GNU C++ 14.2.0 Release build with strict warnings, CTest 1/1, all assertions and demonstration passed locally; GitHub Actions run #1 `51908672099` succeeded on 2026-12-26).
 - [ ] 106–1000 — Not started; continue strictly sequentially
 
 ### Python
