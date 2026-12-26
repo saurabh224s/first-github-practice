@@ -4,7 +4,8 @@ A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed
 
 CURRENT ROADMAP CHECKPOINT — 2026-12-26 (Project 112 complete)
 
-- C++ Projects 1–112 are complete in strict sequence. C++ Project 113 is next and has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- C++ Projects 1–112 are complete in strict sequence. C++ Project 113 — ByteWindowErrorRunEntropy is active; Projects 114–1000 have not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- Project 113 — ByteWindowErrorRunEntropy measures Shannon entropy of maximal consecutive residual-sign run lengths. It provides a reusable C++20 API, run-length histogram, entropy in bits, normalized entropy, demo, CMake/CTest, 34 always-active regression assertions, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux guide, and dedicated GitHub Actions workflow. Local GNU C++ 14.2.0 Release configure/build with -Wall -Wextra -Wpedantic -Werror succeeded on 2026-12-26; CTest 1/1 passed, all 34 assertions passed, and demo output matched H=1.521928 bits and normalized entropy=0.960230. Hosted CI is pending and is not claimed successful. Project 114 has not started; no future placeholder directories were created.
 - Project 112 — ByteWindowErrorRunDistribution provides a reusable C++20 residual-sign run-length distribution API: observation/run counts, shortest/longest run, mean/median run length, and run-length frequency histogram. It includes implementation, demo, CMake/CTest, 23 always-active regression assertions, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and dedicated GitHub Actions workflow.
 - Local verification recorded on 2026-12-26: GNU C++ 14.2.0 Release CMake configure/build with -Wall -Wextra -Wpedantic -Werror succeeded; CTest 1/1 passed, all 23 assertions passed, and demonstration output matched the documented five runs and run-length histogram.
 - Hosted verification: GitHub Actions run #1 (ID 51960758963, head commit f0f7f0988ccfaf01f39370dd3d2320aafb754a1d) completed successfully on 2026-12-26. The build-test job's checkout, Release configuration, strict-warning build, regression tests, demonstration, and job completion steps all reported success. Project 113 has not started; no future placeholder directories were created.
@@ -157,7 +158,8 @@ HISTORICAL ROADMAP CHECKPOINT — 2026-12-26 (Project 109 active at an earlier c
 - [x] 110 — ByteWindowErrorRuns (complete; 18 local regression assertions; local GNU C++ 14.2.0 Release build, strict-warning compilation, CTest 1/1 and demo passed; hosted GitHub Actions run #1 `51940147838` succeeded on 2026-12-26)
 - [x] 111 — ByteWindowErrorRunStats (complete; local Release build, CTest 1/1, 22 assertions, and hosted GitHub Actions run #1 succeeded)
 - [x] 112 — ByteWindowErrorRunDistribution (complete; local Release build, CTest 1/1, 23 assertions, and hosted GitHub Actions run 51960758963 passed)
-- [ ] 113–1000 — Not started; continue strictly sequentially
+- [ ] 113 — ByteWindowErrorRunEntropy (active; local verification complete, hosted CI pending)
+- [ ] 114–1000 — Not started; continue strictly sequentially
 
 ### Python
 
