@@ -1,3 +1,11 @@
+CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 116 active; verification pending)
+
+- C++ Projects 1–115 remain the last completed sequential checkpoint. C++ Project 116 — ByteWindowErrorRunMagnitudeProfile is active; Project 117 has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- Project 116 adds a C++20 API that partitions residuals into maximal negative/zero/positive sign runs and reports each run's start index, length, total and mean absolute magnitude, and peak absolute residual. The aggregate profile reports observation/run counts, total magnitude, mean of per-run mean magnitudes, and minimum/maximum per-run mean magnitude. It includes implementation, demo, CMake/CTest, regression tests, architecture, beginner-to-advanced explanation, complexity/limitations, click-by-click Windows/macOS/Linux run guide, and a dedicated GitHub Actions workflow.
+- Source review caught and corrected a real aggregation defect before verification: the profile's mean_run_magnitude now averages the per-run means (3.125 for the documented sample), rather than dividing total residual magnitude by run count. A regression assertion was added for this behavior.
+- Seven Project 116 files were committed individually to development/project-series, followed by two focused correction commits. Latest Project 116 test commit: d0ff62fcd07a2acc3312afdc9e25bed3e1b18aa5. The source and test files are committed, but local compilation/tests have NOT been run in this execution. A fresh git clone attempt failed because this environment could not resolve github.com; no local test-pass claim is made.
+- A push-triggered workflow run was queried for the latest Project 116 commit and no run was returned at lookup time. Hosted CI is therefore unverified; Project 116 remains active and Project 117 has not started. No future placeholder directories were created.
+
 CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 115 complete)
 
 - C++ Projects 1–115 are complete in strict sequence. C++ Project 116 is next; Projects 117–1000 have not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
