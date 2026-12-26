@@ -22,7 +22,7 @@ Two equal-length byte spans
 - `include/codec/byte_window_correlation.hpp`: public result structure and span-based API.
 - `src/byte_window_correlation.cpp`: two-pass calculation using long-double intermediates.
 - `src/main.cpp`: deterministic demonstration.
-- `tests/test_byte_window_correlation.cpp`: always-active regression checks.
+- `tests/test_byte_window_correlation.cpp`: 23 always-active regression checks.
 - `CMakeLists.txt`: C++20 library, demo, strict warnings, and CTest target.
 - `.github/workflows/byte-window-correlation.yml`: hosted Release build and regression workflow.
 
@@ -99,8 +99,8 @@ The test executable uses always-active checks for perfect positive and negative 
 
 ## Verification status
 
-Implementation and regression tests are committed. Hosted CI has been added; its result must be checked in GitHub Actions before this project is marked complete. No local build or test pass is claimed in this documentation.
+Verified on 2026-12-26 through GitHub Actions ByteWindowCorrelation CI run #1 (`51877362384`, workflow commit `d4666e3b90928722f9d39af5f722ad3edc142679`). Ubuntu hosted execution used GNU C++ 15.2.0: Release configuration succeeded, strict-warning compilation succeeded, CTest passed 1/1 (the executable contains 23 always-active checks), and the demonstration printed `count=5 left_mean=30.000000 right_mean=35.000000 population_covariance=200.000000 pearson_correlation=1.000000`. No separate local build or test execution is claimed.
 
 ## Status
 
-Project 102 is active. Project 103 has not started.
+Project 102 is complete. Project 103 has not started.
