@@ -77,4 +77,4 @@ error=+3 frequency=2
 ```
 
 ## Verification status
-Implementation and regression suite are committed. Hosted CI verification is pending; do not treat the test count as a passing result until the workflow completes.
+Local verification on 2026-12-26: GNU C++ 14.2.0 and CMake 3.31.6, Release configuration, strict warnings (-Wall -Wextra -Wpedantic -Werror), build, CTest 1/1, all 22 always-active assertions, and demonstration passed. The locally executed source and test snapshot matches the committed implementation. Hosted GitHub Actions run #2 (ID 51895756758) was queued at the time of this update; hosted verification remains pending.
