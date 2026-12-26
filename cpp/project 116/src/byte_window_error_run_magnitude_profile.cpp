@@ -60,6 +60,9 @@ ErrorRunMagnitudeProfile analyze_error_run_magnitude_profile(
         result.maximum_run_mean_magnitude =
             std::max(result.maximum_run_mean_magnitude, run.mean_absolute_magnitude);
     }
+    if (result.run_count != 0) {
+        result.mean_run_magnitude /= static_cast<long double>(result.run_count);
+    }
     return result;
 }
 
