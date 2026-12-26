@@ -2,15 +2,12 @@
 
 A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed by 1,000 in Python. Each project is developed sequentially and includes working source, tests, a summary, architecture notes, beginner-to-advanced explanation, and a step-by-step run guide.
 
-CURRENT ROADMAP CHECKPOINT — 2026-12-26 (Project 112 active)
+CURRENT ROADMAP CHECKPOINT — 2026-12-26 (Project 112 complete)
 
-- C++ Projects 1–111 are complete in strict sequence. C++ Project 112 — ByteWindowErrorRunDistribution is active; Projects 113–1000 have not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
-- Project 112 adds a reusable C++20 residual-sign run-length distribution API: observation/run counts, shortest/longest run, mean/median run length, and a run-length frequency histogram. It includes implementation, demo, CMake/CTest, 23 always-active assertions, architecture, beginner-to-advanced explanation, click-by-click platform run guide, and a dedicated GitHub Actions workflow.
-- Local verification on 2026-12-26: GNU C++ 14.2.0 Release CMake configure/build with -Wall -Wextra -Wpedantic -Werror succeeded; CTest 1/1 passed, all 23 assertions passed, and demo output matched the documented five runs and length histogram. Hosted GitHub Actions is pending; no hosted success is claimed. No future placeholder directories were created.
-- Project 111 — ByteWindowErrorRunStats computes run count, run counts by residual sign, longest sign run, mean run length, and maximum absolute prediction residual in one pass. Its reusable C++20 API, implementation, demonstration, CMake/CTest setup, 22 always-active regression assertions, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and dedicated GitHub Actions workflow are present on development/project-series.
-- Local verification recorded on 2026-12-26: GNU C++ 14.2.0, CMake 3.31.6, Release configuration, and -Wall -Wextra -Wpedantic -Werror. CMake configure/build succeeded; CTest 1/1 passed; all 22 assertions passed; demo output matched the documented four runs, longest run 4, mean run length 2.00, and maximum absolute residual 30. The initial incorrect expected run count in the test fixture was corrected before the successful rerun.
-- Hosted verification: GitHub Actions run #1 (ID 51947609332) completed successfully on 2026-12-26. The build-test job's checkout, Release configuration, strict-warning build, regression tests, demonstration, and job completion steps all reported success. Project 112 has not started; no future placeholder directories were created.
-
+- C++ Projects 1–112 are complete in strict sequence. C++ Project 113 is next and has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- Project 112 — ByteWindowErrorRunDistribution provides a reusable C++20 residual-sign run-length distribution API: observation/run counts, shortest/longest run, mean/median run length, and run-length frequency histogram. It includes implementation, demo, CMake/CTest, 23 always-active regression assertions, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux run guide, and dedicated GitHub Actions workflow.
+- Local verification recorded on 2026-12-26: GNU C++ 14.2.0 Release CMake configure/build with -Wall -Wextra -Wpedantic -Werror succeeded; CTest 1/1 passed, all 23 assertions passed, and demonstration output matched the documented five runs and run-length histogram.
+- Hosted verification: GitHub Actions run #1 (ID 51960758963, head commit f0f7f0988ccfaf01f39370dd3d2320aafb754a1d) completed successfully on 2026-12-26. The build-test job's checkout, Release configuration, strict-warning build, regression tests, demonstration, and job completion steps all reported success. Project 113 has not started; no future placeholder directories were created.
 CURRENT ROADMAP CHECKPOINT — 2026-12-26 (Project 110 complete)
 
 - C++ Projects 1–110 are complete in strict sequence. C++ Project 111 is next and has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
