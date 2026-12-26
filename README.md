@@ -148,7 +148,8 @@ HISTORICAL ROADMAP CHECKPOINT — 2026-12-26 (Project 109 active at an earlier c
 - [x] 107 — ByteWindowErrorOutliers (complete; 18 regression assertions; local and hosted verification recorded above)
 - [x] 108 — ByteWindowErrorMAD (complete; 19 regression assertions; hosted CMake/CTest verification recorded above; local compiler verification recorded above)
 - [x] 109 — ByteWindowErrorTransitions (complete; 24 local regression assertions; local GNU C++ 14.2.0 Release build, strict-warning compilation, CTest 1/1 and demo passed; hosted GitHub Actions run #1 `51933721507` succeeded on 2026-12-26)
-- [ ] 110–1000 — Not started; continue strictly sequentially
+- [x] 110 — ByteWindowErrorRuns (complete; 18 local regression assertions; local GNU C++ 14.2.0 Release build, strict-warning compilation, CTest 1/1 and demo passed; hosted GitHub Actions run #1 `51940147838` succeeded on 2026-12-26)
+- [ ] 111–1000 — Not started; continue strictly sequentially
 
 ### Python
 
