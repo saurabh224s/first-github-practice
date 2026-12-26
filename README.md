@@ -156,7 +156,7 @@ HISTORICAL ROADMAP CHECKPOINT — 2026-12-26 (Project 109 active at an earlier c
 - [x] 109 — ByteWindowErrorTransitions (complete; 24 local regression assertions; local GNU C++ 14.2.0 Release build, strict-warning compilation, CTest 1/1 and demo passed; hosted GitHub Actions run #1 `51933721507` succeeded on 2026-12-26)
 - [x] 110 — ByteWindowErrorRuns (complete; 18 local regression assertions; local GNU C++ 14.2.0 Release build, strict-warning compilation, CTest 1/1 and demo passed; hosted GitHub Actions run #1 `51940147838` succeeded on 2026-12-26)
 - [x] 111 — ByteWindowErrorRunStats (complete; local Release build, CTest 1/1, 22 assertions, and hosted GitHub Actions run #1 succeeded)
-- [ ] 112 — ByteWindowErrorRunDistribution (active; local Release build, CTest 1/1, and 23 assertions passed; hosted GitHub Actions pending)
+- [x] 112 — ByteWindowErrorRunDistribution (complete; local Release build, CTest 1/1, 23 assertions, and hosted GitHub Actions run 51960758963 passed)
 - [ ] 113–1000 — Not started; continue strictly sequentially
 
 ### Python
