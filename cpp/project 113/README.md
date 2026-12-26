@@ -45,4 +45,4 @@ length_3_frequency=1
 ```
 
 ## Verification record
-Local verification on 2026-12-26 used GNU C++ 14.2.0 and CMake Release with `-Wall -Wextra -Wpedantic -Werror`: configuration and compilation succeeded, CTest passed 1/1, all 34 always-active regression assertions passed, and the demonstration output matched the values above. Hosted GitHub Actions has not yet been verified; no hosted success is claimed.
+Local verification on 2026-12-26 used GNU C++ 14.2.0 and CMake Release with `-Wall -Wextra -Wpedantic -Werror`: configuration and compilation succeeded, CTest passed 1/1, all 34 always-active regression assertions passed, and the demonstration output matched the values above. Hosted GitHub Actions run #1 (ID `51974566427`, head commit `6fc32ba8f03a4396b2f6e3a38c5a630b4b8a31fb`) succeeded on 2026-12-26. Checkout, Release configuration, strict-warning build, regression tests, demonstration, and job completion all reported success.
