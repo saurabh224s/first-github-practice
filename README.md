@@ -1,15 +1,15 @@
-CURRENT ROADMAP CHECKPOINT — 2026-12-26 (Project 114 active)
+CURRENT ROADMAP CHECKPOINT — 2026-12-26 (Project 114 complete)
 
-- C++ Projects 1–113 are complete in strict sequence. C++ Project 114 — ByteWindowErrorRunAutocorrelation is active; Projects 115–1000 have not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
-- Project 114 extracts maximal consecutive negative/zero/positive residual-sign run lengths and computes lagged Pearson correlation between aligned run-length slices. It includes a reusable C++20 API, explicit defined/undefined result state, demo, CMake/CTest, 20 always-active regression assertions, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux guide, and dedicated GitHub Actions workflow.
+- C++ Projects 1–114 are complete in strict sequence. C++ Project 115 is next; Projects 116–1000 have not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- Project 114 — ByteWindowErrorRunAutocorrelation extracts maximal consecutive negative/zero/positive residual-sign run lengths and computes lagged Pearson correlation between aligned run-length slices. It includes a reusable C++20 API, explicit defined/undefined result state, demo, CMake/CTest, 20 always-active regression assertions, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux guide, and dedicated GitHub Actions workflow.
 - Local verification on 2026-12-26: GNU C++ 14.2.0 Release CMake configure/build with -Wall -Wextra -Wpedantic -Werror succeeded; CTest 1/1 passed and all 20 assertions passed. The demo printed observations=11, runs=6, lag=1, defined=true, correlation=-0.428571. The test executable was also run directly and printed "20 checks passed".
-- GitHub Actions has not yet run for Project 114; hosted verification is pending. Do not mark Project 114 complete until its hosted workflow succeeds and the result is recorded. No Project 115 or future placeholder directories were created.
+- Hosted verification: GitHub Actions run #1 (ID 51981638450, workflow ByteWindowErrorRunAutocorrelation) completed successfully on 2026-12-26. The build-test job's checkout, Release configuration, strict-warning build, regression tests, demonstration, and job completion steps all reported success. No Project 115 or future placeholder directories were created.
 
 # C++ & Python Advanced Project Lab
 
 A structured roadmap of 2,000 practical software projects: 1,000 in C++ followed by 1,000 in Python. Each project is developed sequentially and includes working source, tests, a summary, architecture notes, beginner-to-advanced explanation, and a step-by-step run guide.
 
-CURRENT ROADMAP CHECKPOINT — 2026-12-26 (Project 113 complete)
+HISTORICAL ROADMAP CHECKPOINT — 2026-12-26 (Project 113 complete; superseded by Project 114 completion above)
 
 - C++ Projects 1–113 are complete in strict sequence. C++ Project 114 is next and has not started; Projects 115–1000 have not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
 - Project 113 — ByteWindowErrorRunEntropy measures Shannon entropy of maximal consecutive residual-sign run lengths. It provides a reusable C++20 API, run-length histogram, entropy in bits, normalized entropy, demo, CMake/CTest, 34 always-active regression assertions, architecture, beginner-to-advanced explanation, click-by-click Windows/macOS/Linux guide, and dedicated GitHub Actions workflow. Local GNU C++ 14.2.0 Release configure/build with -Wall -Wextra -Wpedantic -Werror succeeded on 2026-12-26; CTest 1/1 passed, all 34 assertions passed, and demo output matched H=1.521928 bits and normalized entropy=0.960230. Hosted GitHub Actions run #1 (ID 51974566427, head commit 6fc32ba8f03a4396b2f6e3a38c5a630b4b8a31fb) succeeded on 2026-12-26; checkout, Release configuration, strict-warning build, regression tests, demonstration, and job completion passed. Project 114 has not started; no future placeholder directories were created.
@@ -166,7 +166,8 @@ HISTORICAL ROADMAP CHECKPOINT — 2026-12-26 (Project 109 active at an earlier c
 - [x] 111 — ByteWindowErrorRunStats (complete; local Release build, CTest 1/1, 22 assertions, and hosted GitHub Actions run #1 succeeded)
 - [x] 112 — ByteWindowErrorRunDistribution (complete; local Release build, CTest 1/1, 23 assertions, and hosted GitHub Actions run 51960758963 passed)
 - [x] 113 — ByteWindowErrorRunEntropy (complete; local Release build, CTest 1/1, 34 regression assertions, demonstration, and hosted GitHub Actions run 51974566427 passed)
-- [ ] 114–1000 — Not started; continue strictly sequentially
+- [x] 114 — ByteWindowErrorRunAutocorrelation (complete; 20 local regression assertions, GNU C++ 14.2.0 Release build, CTest 1/1, demonstration, and hosted GitHub Actions run #1 `51981638450` all passed on 2026-12-26)
+- [ ] 115–1000 — Not started; continue strictly sequentially
 
 ### Python
 
