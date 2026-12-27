@@ -1,11 +1,12 @@
-CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 123 active; implementation and docs committed; CI pending)
+CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 123 active; draft scaffold committed; redesign and verification required)
 
-- C++ Projects 1–122 remain complete in strict sequence. C++ Project 123 — ByteWindowErrorRunMagnitudeMadScale is active. Project 124 has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
-- Project 123 currently contains a reusable C++20 API, implementation, demonstration, CMake/CTest configuration, 23 regression assertions, architecture and beginner-to-advanced documentation, complexity notes, and click-by-click Windows/macOS/Linux run instructions. It extracts maximal consecutive negative/zero/positive residual runs and estimates the scale of their mean absolute magnitudes using MAD.
-- Hosted verification has not yet run to completion. No local test execution is claimed in this checkpoint; this run committed source through the GitHub API but did not execute a local compiler. Project 123 must remain active until build, tests and demonstration are verified, including hosted CI.
-- Files committed incrementally: public API, implementation, demonstration, regression tests, CMake, README, and dedicated workflow. No future placeholder directories were created.
+- C++ Projects 1–122 are the last completed sequence. C++ Project 123 is active; Project 124 has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- Project 123 currently has a committed C++20 scaffold (API, implementation, demonstration, CMake/CTest, regression test file, documentation, and dedicated GitHub Actions workflow). During review, the initial design was found to substantially duplicate Project 122's MAD scale estimator. This draft is not accepted as a distinct completed project and must be redesigned into a genuinely new project before completion.
+- GitHub Actions run #1 (ID 52081250033, head commit 7577f4499fef597027b35cd2061f40ae4a988fab) was observed queued, then in progress: checkout and CMake Release configuration passed; strict-warning compilation was still running at checkpoint time; tests and demonstration were pending. No local compiler execution has been performed in this run, and no test success is claimed.
+- Project 123 must remain active until the duplicate design is replaced, the revised implementation and tests are executed, and hosted CI is inspected to completion. No Project 124 work has started. No future placeholder directories were created.
 
 ---
+
 
 CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 122 complete; local and hosted verification passed)
 
