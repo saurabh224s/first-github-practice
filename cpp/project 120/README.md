@@ -73,3 +73,11 @@ Regression checks cover observation/run counts, run boundaries and means, origin
 
 ## Limitations
 The result gives equal weight to each retained run, regardless of run length. Observation-weighted robust statistics require a different estimator. A trim count can materially change results on small samples; report it with the aggregate. The tool does not assume trimming is appropriate for every domain.
+
+
+## Verification record — 2026-12-27
+
+- Local environment: GNU C++ 14.2.0, CMake Release, C++20, strict warnings `-Wall -Wextra -Wpedantic -Werror`.
+- Configure and build succeeded. CTest passed 1/1; direct regression executable reported 26 checks passed. Demonstration output matched the example: original mean 3.125, trimmed mean 2.500, trimmed run indices 0,2.
+- The first local CTest attempt exposed an incorrect tie-case expected index in the test itself. Deterministic tie-breaking is by original run index; the expected upper-tail index was corrected and the complete build/test/demo sequence was rerun successfully.
+- Hosted GitHub Actions workflow `ByteWindowErrorRunMagnitudeTrimmedMean`, run ID `52050060309`, completed successfully on 2026-12-27. Checkout, Release configuration, strict-warning build, regression tests, demonstration and job completion all passed.
