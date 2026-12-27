@@ -1,3 +1,12 @@
+CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 121 active; local verification passed, hosted verification pending)
+
+- C++ Projects 1–120 are complete in strict sequence. C++ Project 121 — ByteWindowErrorRunMagnitudeHuberMean is active. Project 122 has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- Project 121 groups residuals into maximal consecutive negative/zero/positive sign runs, computes each run's mean absolute magnitude, and estimates a robust central magnitude using the Huber M-estimator. The Huber location solves sum(clamp(x_i - mu, -delta, delta)) = 0 using deterministic bisection; delta must be finite and positive. It includes a reusable C++20 API, demonstration, CMake/CTest, 24 always-active regression assertions, architecture, beginner-to-advanced explanation, complexity/limitations, click-by-click Windows/macOS/Linux guide, and dedicated GitHub Actions workflow.
+- Local verification on 2026-12-27: GNU C++ 14.2.0 Release CMake configure/build with -Wall -Wextra -Wpedantic -Werror succeeded; CTest passed 1/1, direct regression executable reported 24 checks passed, and demonstration printed observations=9, runs=4, delta=1.500, arithmetic_mean=3.125, huber_mean=2.667, iterations=128. These results were executed in the local workspace for this commit.
+- Hosted verification is pending because the workflow has only just been added; Project 121 remains active until its dedicated GitHub Actions run succeeds and is inspected. Project 122 has not started. No future placeholder directories were created.
+
+---
+
 CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 120 complete; local and hosted verification passed)
 
 - C++ Projects 1–120 are complete in strict sequence. C++ Project 121 is next and has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
