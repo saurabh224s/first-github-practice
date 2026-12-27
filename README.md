@@ -1,11 +1,13 @@
-CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 121 active; local verification passed, hosted verification pending)
+CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 121 complete; local and hosted verification passed)
 
-- C++ Projects 1–120 are complete in strict sequence. C++ Project 121 — ByteWindowErrorRunMagnitudeHuberMean is active. Project 122 has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
-- Project 121 groups residuals into maximal consecutive negative/zero/positive sign runs, computes each run's mean absolute magnitude, and estimates a robust central magnitude using the Huber M-estimator. The Huber location solves sum(clamp(x_i - mu, -delta, delta)) = 0 using deterministic bisection; delta must be finite and positive. It includes a reusable C++20 API, demonstration, CMake/CTest, 24 always-active regression assertions, architecture, beginner-to-advanced explanation, complexity/limitations, click-by-click Windows/macOS/Linux guide, and dedicated GitHub Actions workflow.
-- Local verification on 2026-12-27: GNU C++ 14.2.0 Release CMake configure/build with -Wall -Wextra -Wpedantic -Werror succeeded; CTest passed 1/1, direct regression executable reported 24 checks passed, and demonstration printed observations=9, runs=4, delta=1.500, arithmetic_mean=3.125, huber_mean=2.667, iterations=128. These results were executed in the local workspace for this commit.
-- Hosted verification is pending because the workflow has only just been added; Project 121 remains active until its dedicated GitHub Actions run succeeds and is inspected. Project 122 has not started. No future placeholder directories were created.
+- C++ Projects 1–121 are complete in strict sequence. C++ Project 122 is next and has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- Project 121 — ByteWindowErrorRunMagnitudeHuberMean groups integer residuals into maximal consecutive negative/zero/positive sign runs, computes each run's mean absolute magnitude, and estimates a robust central magnitude using the Huber M-estimator. The location solves sum(clamp(x_i - mu, -delta, delta)) = 0 by deterministic bisection. The reusable C++20 API validates finite positive delta, handles empty input and INT_MIN safely, and returns run boundaries, run means, arithmetic comparison mean, Huber estimate, and iteration count. Documentation includes architecture, beginner-to-advanced explanation, complexity/limitations, regression coverage, and click-by-click Windows/macOS/Linux build/run instructions.
+- Local verification record (2026-12-27): GNU C++ 14.2.0 Release CMake configure/build with -Wall -Wextra -Wpedantic -Werror succeeded; CTest passed 1/1 and direct regression executable reported 24 checks passed. Demonstration values: observations=9, runs=4, delta=1.500, arithmetic_mean=3.125, huber_mean=2.667, iterations=128. These local results were recorded in the project checkpoint before hosted completion.
+- Hosted verification: dedicated GitHub Actions run #2 (ID 52055686211, corrected source commit 308c4a7cb5ca6bb811766a79989dfeb22f862646) completed successfully on 2026-12-27. Checkout, Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed; the actual job and step summaries were inspected during this run.
+- Project 121 is complete. Project 122 has not started. No future placeholder directories were created.
 
 ---
+
 
 CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 120 complete; local and hosted verification passed)
 
