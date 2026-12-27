@@ -1,11 +1,11 @@
-CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 122 active; local verification passed; hosted demo command fixed, retry verification pending)
+CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 122 complete; local and hosted verification passed)
 
-- Hosted run #1 (ID 52068064649) built successfully and CTest passed 1/1, but the demonstration step failed because the executable path containing `project 122` was not shell-quoted; Bash attempted to execute `./cpp/project`. This was a workflow-command quoting defect, not a source or regression-test failure. Corrected the workflow in commit d69f8a67d34da5d32613b690cf1752963570e616 by quoting the complete executable path. A successful rerun is still required before Project 122 can be marked complete.
+- Hosted verification: first run #1 (ID 52068064649) built and passed CTest but exposed an unquoted executable path containing a space in the demonstration step. Fixed the workflow in commit d69f8a67d34da5d32613b690cf1752963570e616. Rerun #2 (ID 52073989110, head commit d69f8a67d34da5d32613b690cf1752963570e616) completed successfully on 2026-12-27: checkout, Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed; the actual run and job step summaries were inspected.
 
-- C++ Projects 1–121 are complete in strict sequence. C++ Project 122 — ByteWindowErrorRunMagnitudeMadScale is active. Project 123 has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- C++ Projects 1–122 are complete in strict sequence. C++ Project 123 is next and has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
 - Project 122 extracts maximal consecutive negative/zero/positive residual-sign runs, computes each run's mean absolute magnitude, and estimates robust scale using the median absolute deviation (MAD), with a 1.482602218505602 normal-consistency factor. It includes a reusable C++20 API, demonstration, CMake/CTest, 23 always-active regression assertions, architecture, beginner-to-advanced explanation, complexity/limitations, click-by-click Windows/macOS/Linux run guide, and dedicated GitHub Actions workflow.
 - Local verification on 2026-12-27: GNU C++ 14.2.0 Release CMake configure/build with -Wall -Wextra -Wpedantic -Werror succeeded; CTest passed 1/1, direct regression executable reported 23 checks passed, and demonstration printed observations=9, runs=4, median_magnitude=2.500, MAD=0.750, normal_consistent_scale=1.112. Initial test fixtures exposed two incorrect assumptions (same-sign residuals form one run); fixtures were corrected and the complete suite rerun successfully.
-- Hosted verification was triggered by the project commits and has not yet been inspected. Project 122 remains active until its dedicated workflow completes successfully and its job steps are checked. Project 123 has not started. No future placeholder directories were created.
+- Project 122 is complete after successful hosted rerun #2. Project 123 has not started. No future placeholder directories were created.
 
 ---
 
