@@ -1,4 +1,6 @@
-CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 122 active; local verification passed, hosted verification pending)
+CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 122 active; local verification passed; hosted demo command fixed, retry verification pending)
+
+- Hosted run #1 (ID 52068064649) built successfully and CTest passed 1/1, but the demonstration step failed because the executable path containing `project 122` was not shell-quoted; Bash attempted to execute `./cpp/project`. This was a workflow-command quoting defect, not a source or regression-test failure. Corrected the workflow in commit d69f8a67d34da5d32613b690cf1752963570e616 by quoting the complete executable path. A successful rerun is still required before Project 122 can be marked complete.
 
 - C++ Projects 1–121 are complete in strict sequence. C++ Project 122 — ByteWindowErrorRunMagnitudeMadScale is active. Project 123 has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
 - Project 122 extracts maximal consecutive negative/zero/positive residual-sign runs, computes each run's mean absolute magnitude, and estimates robust scale using the median absolute deviation (MAD), with a 1.482602218505602 normal-consistency factor. It includes a reusable C++20 API, demonstration, CMake/CTest, 23 always-active regression assertions, architecture, beginner-to-advanced explanation, complexity/limitations, click-by-click Windows/macOS/Linux run guide, and dedicated GitHub Actions workflow.
