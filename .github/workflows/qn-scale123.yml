@@ -8,13 +8,16 @@ on:
 jobs:
   build-test:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: cpp/project 123
     steps:
       - uses: actions/checkout@v4
       - name: Configure Release
-        run: cmake -S 'cpp/project 123' -B 'cpp/project 123/build' -DCMAKE_BUILD_TYPE=Release
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
       - name: Build with strict warnings
-        run: cmake --build 'cpp/project 123/build' --parallel
+        run: cmake --build build --parallel
       - name: Run regression tests
-        run: ctest --test-dir 'cpp/project 123/build' --output-on-failure
+        run: ctest --test-dir build --output-on-failure
       - name: Run demonstration
-        run: '"./cpp/project 123/build/byte_window_error_run_magnitude_qn_scale_demo"'
+        run: ./build/byte_window_error_run_magnitude_qn_scale_demo
