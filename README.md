@@ -1,11 +1,13 @@
-CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 123 active; draft scaffold committed; redesign and verification required)
+CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 123 active; redesigned as Qn robust scale; local verification passed, hosted CI pending)
 
-- C++ Projects 1–122 are the last completed sequence. C++ Project 123 is active; Project 124 has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
-- Project 123 currently has a committed C++20 scaffold (API, implementation, demonstration, CMake/CTest, regression test file, documentation, and dedicated GitHub Actions workflow). During review, the initial design was found to substantially duplicate Project 122's MAD scale estimator. This draft is not accepted as a distinct completed project and must be redesigned into a genuinely new project before completion.
-- GitHub Actions run #1 (ID 52081250033, head commit 7577f4499fef597027b35cd2061f40ae4a988fab) completed successfully on 2026-12-27. The inspected hosted job passed checkout, CMake Release configuration, strict-warning compilation, regression tests, demonstration, and job completion. This validates the current draft mechanically only; it does not resolve the duplicate-project design issue. No local compiler execution has been performed in this run.
-- Project 123 must remain active until the duplicate design is replaced, the revised implementation and tests are executed, and hosted CI is inspected to completion. No Project 124 work has started. No future placeholder directories were created.
+- C++ Projects 1–122 remain the last completed sequence. C++ Project 123 is active; Project 124 has not started. Python Projects 1–1000 begin only after C++ Project 1000.
+- The earlier Project 123 MAD scaffold duplicated Project 122 and has been replaced with ByteWindowErrorRunMagnitudeQnScale, a distinct robust scale estimator based on pairwise absolute differences of residual-sign-run mean magnitudes. It computes the Qn order statistic at one-based rank k = choose(floor(r/2)+1, 2), then applies the asymptotic Gaussian consistency factor 2.2219. Finite-sample correction is intentionally not applied.
+- The redesigned project has a C++20 API, implementation, demonstration, CMake/CTest, 18 always-active regression assertions, architecture, beginner-to-advanced explanation, complexity/limitations, click-by-click platform run guide, and a dedicated workflow. The duplicate MAD implementation and its obsolete workflow were removed.
+- Local verification on 2026-12-27: GNU C++ 14.2.0 Release configure/build with -Wall -Wextra -Wpedantic -Werror succeeded; CTest passed 1/1, direct regression executable reported 18 checks passed, and demo output was observations=9, runs=4, pairwise_distances=6, order_statistic_rank=3, raw_qn=1.500, robust_scale=3.333. The first test run caught an incorrect expected Qn order statistic; the expected value was corrected from 1.0 to 1.5 and the full clean build/test/demo sequence then passed.
+- Hosted GitHub Actions for the redesigned Qn implementation has been triggered by its commits and is pending inspection. Project 123 remains active until hosted CI completes successfully and its job steps are verified. No Project 124 work has started; no future placeholder directories were created.
 
 ---
+
 
 
 CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 122 complete; local and hosted verification passed)
