@@ -17,4 +17,4 @@ jobs:
       - name: Run regression tests
         run: ctest --test-dir 'cpp/project 122/build' --output-on-failure
       - name: Run demonstration
-        run: './cpp/project 122/build/byte_window_error_run_magnitude_mad_scale_demo'
+        run: '"./cpp/project 122/build/byte_window_error_run_magnitude_mad_scale_demo"'
