@@ -1,9 +1,10 @@
-CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 124 active; local verification passed, hosted verification pending)
+CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 124 complete; local and hosted verification passed)
 
-- C++ Projects 1–123 are complete in strict sequence. C++ Project 124 — ByteWindowErrorRunMagnitudeBiweightScale is active. Project 125 has not started. Python Projects 1–1000 begin only after C++ Project 1000.
-- Project 124 is a distinct Tukey biweight midvariance estimator over mean absolute magnitudes of maximal consecutive negative/zero/positive residual-sign runs. It includes a reusable C++20 API, implementation, deterministic demo, CMake/CTest, 14 always-active regression checks, architecture, beginner-to-advanced explanation, complexity/limitations, click-by-click Linux/macOS/Windows run guide, and a dedicated GitHub Actions workflow.
-- Local verification on 2026-12-27: GNU C++ 14.2.0, CMake Release, -Wall -Wextra -Wpedantic -Werror; configure/build succeeded, CTest passed 1/1, direct test executable reported 14 checks passed. Demo output: observations=9, runs=4, median_magnitude=2.500, mad=0.750, biweight_scale=1.735. During test development, two fixture assumptions were corrected (all-equal run magnitudes for zero MAD; alternating signs to exercise both integer extremes); the full suite then passed.
-- Hosted GitHub Actions workflow .github/workflows/biweight-scale124.yml has been committed and is awaiting execution/inspection. Project 124 remains active until hosted verification completes. No Project 125 work or future placeholder directories have been created.
+- C++ Projects 1–124 are complete in strict sequence. C++ Project 125 is next and has not started. Python Projects 1–1000 begin only after C++ Project 1000.
+- Project 124 — ByteWindowErrorRunMagnitudeBiweightScale implements Tukey's biweight midvariance over mean absolute magnitudes of maximal consecutive negative/zero/positive residual-sign runs. It includes a reusable C++20 API, implementation, deterministic demo, CMake/CTest, 14 always-active regression checks, architecture, beginner-to-advanced explanation, complexity/limitations, click-by-click Linux/macOS/Windows run guide, and a dedicated GitHub Actions workflow.
+- Fresh local verification on 2026-12-27 used the exact committed source files fetched from this branch: GNU C++ 14.2.0, CMake Release, -Wall -Wextra -Wpedantic -Werror; configure/build succeeded, CTest passed 1/1, the direct test executable reported 14 checks passed, and the demo printed observations=9, runs=4, median_magnitude=2.500, mad=0.750, biweight_scale=1.735.
+- Hosted GitHub Actions run 52100688571 (head commit 0f65f4a608a85ca93e085aac8ce0a0025766a2ac) completed successfully on 2026-12-27. Inspected job steps confirmed checkout, Release configuration, strict-warning build, regression tests, demonstration, and job completion all succeeded.
+- Project 124 is complete. Project 125 has not started. No future placeholder directories were created.
 
 ---
 
