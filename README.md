@@ -2,7 +2,7 @@ CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 123 active; draft scaffold co
 
 - C++ Projects 1–122 are the last completed sequence. C++ Project 123 is active; Project 124 has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
 - Project 123 currently has a committed C++20 scaffold (API, implementation, demonstration, CMake/CTest, regression test file, documentation, and dedicated GitHub Actions workflow). During review, the initial design was found to substantially duplicate Project 122's MAD scale estimator. This draft is not accepted as a distinct completed project and must be redesigned into a genuinely new project before completion.
-- GitHub Actions run #1 (ID 52081250033, head commit 7577f4499fef597027b35cd2061f40ae4a988fab) was observed queued, then in progress: checkout and CMake Release configuration passed; strict-warning compilation was still running at checkpoint time; tests and demonstration were pending. No local compiler execution has been performed in this run, and no test success is claimed.
+- GitHub Actions run #1 (ID 52081250033, head commit 7577f4499fef597027b35cd2061f40ae4a988fab) completed successfully on 2026-12-27. The inspected hosted job passed checkout, CMake Release configuration, strict-warning compilation, regression tests, demonstration, and job completion. This validates the current draft mechanically only; it does not resolve the duplicate-project design issue. No local compiler execution has been performed in this run.
 - Project 123 must remain active until the duplicate design is replaced, the revised implementation and tests are executed, and hosted CI is inspected to completion. No Project 124 work has started. No future placeholder directories were created.
 
 ---
