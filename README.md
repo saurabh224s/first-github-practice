@@ -1,3 +1,11 @@
+CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 120 complete; local and hosted verification passed)
+
+- C++ Projects 1–120 are complete in strict sequence. C++ Project 121 is next and has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- Project 120 — ByteWindowErrorRunMagnitudeTrimmedMean extracts maximal consecutive negative/zero/positive residual-sign runs, computes each run's mean absolute magnitude, and calculates a configurable symmetric trimmed mean by excluding k smallest and k largest run means from the aggregate. Original run records and original-order retained/trimmed indices are preserved. It includes a reusable C++20 API, demo, CMake/CTest, 26 always-active regression assertions, architecture, beginner-to-advanced explanation, complexity and limitations, click-by-click Windows/macOS/Linux guide, and dedicated GitHub Actions workflow.
+- Local verification on 2026-12-27: GNU C++ 14.2.0 Release CMake configure/build with -Wall -Wextra -Wpedantic -Werror succeeded; CTest passed 1/1, direct regression executable reported 26 checks passed, and demonstration printed observations=9, runs=4, trim_each_tail=1, original_mean=3.125, trimmed_mean=2.500, trimmed_run_indices=0,2. The first test run found an incorrect tie-case expectation; it was corrected for deterministic original-index tie-breaking and the full suite was rerun successfully.
+- Hosted verification: dedicated GitHub Actions run #1 (ID 52050060309, source commit e947cf5255c9e0fcae39a0243494b994439a9abb) completed successfully on 2026-12-27. Checkout, Release configuration, strict-warning build, regression tests, demonstration and job completion all passed; job and step summaries were inspected.
+- Project 120 is complete. Project 121 has not started. No future placeholder directories were created.
+
 CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 120 active; local verification passed, hosted verification pending)
 
 - C++ Projects 1–119 are complete in strict sequence. C++ Project 120 — ByteWindowErrorRunMagnitudeTrimmedMean is active. Project 121 has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
