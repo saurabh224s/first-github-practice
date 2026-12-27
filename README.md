@@ -1,3 +1,14 @@
+CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 125 complete; local and hosted verification passed)
+
+- C++ Projects 1–125 are complete in strict sequence. C++ Project 126 is next and has not started. Python Projects 1–1000 begin only after C++ Project 1000.
+- Project 125 — ByteWindowErrorRunMagnitudeSnScale implements the Sn robust scale estimator over mean absolute magnitudes from maximal consecutive negative/zero/positive residual-sign runs. For each run magnitude x_i it computes median_j(|x_i-x_j|), then the median of those inner medians, applying the 1.1926 asymptotic normal-consistency factor. This is distinct from Project 122 MAD, Project 123 Qn, and Project 124 Tukey biweight midvariance. Finite-sample correction is intentionally omitted.
+- Project 125 includes reusable C++20 API and implementation, deterministic demonstration, CMake/CTest, 19 always-active regression checks, architecture, beginner-to-advanced explanation, complexity and limitations, click-by-click Linux/macOS/Windows run guide, and dedicated GitHub Actions workflow.
+- Local verification on 2026-12-27: GNU C++ 14.2.0 Release configure/build with -Wall -Wextra -Wpedantic -Werror succeeded; CTest passed 1/1 and direct regression executable reported 19 checks passed. Demo output: observations=9, runs=4, raw_sn=1.125000, normal_consistent_sn=1.341675.
+- Hosted verification: corrected GitHub Actions run #4 (ID 52115475681; head commit b4c02135336f8dbfdfff1534a538e9c2517feab2) completed successfully on 2026-12-27. Inspected job build-test-demo: checkout, Release configuration, strict-warning build, regression tests, demonstration, and job completion all succeeded. Initial run #1 (52115340032) passed build/tests but failed the demonstration because of shell splitting on the project directory's space; workflow correction was committed in 28f589fbe2abe3b1105604d821afb2d6b7135758 and the corrected run succeeded.
+- Project 125 is complete. Project 126 has not started. No future placeholder directories were created.
+
+---
+
 CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 125 active; local verification passed, hosted verification pending)
 
 - C++ Projects 1–124 are complete in strict sequence. C++ Project 125 — ByteWindowErrorRunMagnitudeSnScale is active. Project 126 has not started. Python Projects 1–1000 begin only after C++ Project 1000.
