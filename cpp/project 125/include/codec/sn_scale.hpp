@@ -17,6 +17,7 @@ struct SnScaleProfile {
     long double normal_consistent_sn{};
 };
 
+// The inner medians are returned so learners can inspect each estimator stage.
 // Sn = 1.1926 * median_i(median_j(|x_i - x_j|)); no finite-sample correction.
 SnScaleProfile estimate_run_magnitude_sn(std::span<const int> residuals);
 } // namespace codec
