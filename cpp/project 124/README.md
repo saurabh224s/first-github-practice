@@ -72,6 +72,13 @@ The numerator accumulates weighted squared deviations. The denominator normalize
 - The estimator describes dispersion of run-level mean absolute magnitudes, not raw residuals.
 - `long double` conversion precedes absolute value to avoid signed integer overflow for `INT_MIN`.
 
+
+## Verification record — 2026-12-27
+
+- Local reconstruction used the exact committed header, implementation, demo, regression test, and CMake files fetched from this branch. A fresh GNU C++ 14.2.0 CMake Release configure/build completed with `-Wall -Wextra -Wpedantic -Werror`; CTest passed 1/1, and the demonstration printed the documented values (observations=9, runs=4, median_magnitude=2.500, mad=0.750, biweight_scale=1.735).
+- The regression executable contains 14 always-active checks. The CTest target completed successfully; its test executable reports `14 checks passed`.
+- Hosted GitHub Actions run [52100688571](https://github.com/saurabh224s/first-github-practice/actions/runs/52100688571), head commit `0f65f4a608a85ca93e085aac8ce0a0025766a2ac`, completed successfully on 2026-12-27. Checkout, Release configuration, strict-warning build, regression tests, demonstration, and job completion all reported success.
+
 ## API
 
 Header: `include/codec/biweight_scale.hpp`
