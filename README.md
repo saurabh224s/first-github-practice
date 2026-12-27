@@ -1,3 +1,12 @@
+CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 124 active; local verification passed, hosted verification pending)
+
+- C++ Projects 1–123 are complete in strict sequence. C++ Project 124 — ByteWindowErrorRunMagnitudeBiweightScale is active. Project 125 has not started. Python Projects 1–1000 begin only after C++ Project 1000.
+- Project 124 is a distinct Tukey biweight midvariance estimator over mean absolute magnitudes of maximal consecutive negative/zero/positive residual-sign runs. It includes a reusable C++20 API, implementation, deterministic demo, CMake/CTest, 14 always-active regression checks, architecture, beginner-to-advanced explanation, complexity/limitations, click-by-click Linux/macOS/Windows run guide, and a dedicated GitHub Actions workflow.
+- Local verification on 2026-12-27: GNU C++ 14.2.0, CMake Release, -Wall -Wextra -Wpedantic -Werror; configure/build succeeded, CTest passed 1/1, direct test executable reported 14 checks passed. Demo output: observations=9, runs=4, median_magnitude=2.500, mad=0.750, biweight_scale=1.735. During test development, two fixture assumptions were corrected (all-equal run magnitudes for zero MAD; alternating signs to exercise both integer extremes); the full suite then passed.
+- Hosted GitHub Actions workflow .github/workflows/biweight-scale124.yml has been committed and is awaiting execution/inspection. Project 124 remains active until hosted verification completes. No Project 125 work or future placeholder directories have been created.
+
+---
+
 CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 123 complete; local and hosted verification passed)
 
 - C++ Projects 1–123 are complete in strict sequence. C++ Project 124 is next and has not started. Python Projects 1–1000 begin only after C++ Project 1000.
