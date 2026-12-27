@@ -31,7 +31,7 @@ This program applies Sn to run-level summaries, not every raw residual: each con
 For each i, form d_ij=|x_i-x_j| for all j, including j=i. Let m_i=median_j(d_ij). Raw Sn is median_i(m_i). Multiplying by 1.1926 gives asymptotic consistency under a normal model. The median helper sorts a copy and averages the middle values for even cardinality using split halves to reduce overflow risk.
 
 ## Advanced details and limitations
-- Runtime O(n + r^2 log r), where n is residual count and r is number of sign runs. Peak working storage is O(r) beyond the returned profile because one distance row is built at a time.
+- Runtime O(n + r^2 log r), where n is residual count and r is the number of sign runs. Peak working storage is O(r) beyond the returned profile because one distance row is built at a time.
 - This implementation is straightforward and auditable, not the optimized O(r log r) selection algorithm.
 - No finite-sample correction is applied.
 - 1.1926 is an asymptotic normal-consistency factor, not a guarantee of normality.
@@ -69,7 +69,7 @@ Prerequisites: C++20 compiler and CMake 3.20+. No third-party packages.
 ## Local verification — 2026-12-27
 GNU C++ 14.2.0, CMake Release: configuration and compilation succeeded with -Wall -Wextra -Wpedantic -Werror. CTest passed 1/1; direct test executable reported 19 checks passed. Demo output: observations=9, runs=4, raw_sn=1.125000, normal_consistent_sn=1.341675.
 
+## Hosted verification — 2026-12-27
+Corrected GitHub Actions run #4 (ID 52115475681; head commit b4c02135336f8dbfdfff1534a538e9c2517feab2) completed successfully. Inspected job build-test-demo: checkout, Release configuration, strict-warning build, regression tests, demonstration, and job completion all reported success. The initial run #1 (52115340032) had passed build and tests but failed its demo command because the unquoted directory path contained a space; the workflow correction changes into the quoted project directory before running the demo.
 
-## CI workflow correction
-
-The initial hosted run exposed shell splitting of the demonstration path because the project directory name contains a space. The workflow now changes into the quoted `cpp/project 125` directory before invoking `./build/sn_scale_demo`. Hosted rerun is required to verify this correction.
+Project 125 is complete. Project 126 has not started.
