@@ -1,3 +1,13 @@
+CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 125 active; local verification passed, hosted verification pending)
+
+- C++ Projects 1–124 are complete in strict sequence. C++ Project 125 — ByteWindowErrorRunMagnitudeSnScale is active. Project 126 has not started. Python Projects 1–1000 begin only after C++ Project 1000.
+- Project 125 implements the Sn robust scale estimator over mean absolute magnitudes of maximal consecutive negative/zero/positive residual-sign runs. For each run magnitude x_i it computes median_j(|x_i-x_j|), then the median of those inner medians, with asymptotic normal consistency factor 1.1926. This is distinct from Project 122 MAD, Project 123 Qn, and Project 124 Tukey biweight midvariance. Finite-sample correction is intentionally omitted.
+- Project 125 includes a reusable C++20 API, implementation, deterministic demo, CMake/CTest, 19 always-active regression checks, architecture, beginner-to-advanced explanation, complexity/limitations, click-by-click Linux/macOS/Windows run guide, and dedicated GitHub Actions workflow.
+- Local verification on 2026-12-27: GNU C++ 14.2.0 Release configure/build with -Wall -Wextra -Wpedantic -Werror succeeded; CTest passed 1/1 and direct regression executable reported 19 checks passed. Demo output: observations=9, runs=4, raw_sn=1.125000, normal_consistent_sn=1.341675. An initial incorrect expected scaled value was corrected from 1.343175 to the computed 1.341675 before the successful full rerun.
+- Hosted GitHub Actions verification for Project 125 is pending; do not treat the project as complete until the dedicated workflow succeeds and its job steps are inspected. Project 126 has not started. No future placeholder directories were created.
+
+---
+
 CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 124 complete; local and hosted verification passed)
 
 - C++ Projects 1–124 are complete in strict sequence. C++ Project 125 is next and has not started. Python Projects 1–1000 begin only after C++ Project 1000.
