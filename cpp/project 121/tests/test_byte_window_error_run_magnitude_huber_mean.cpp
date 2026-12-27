@@ -8,7 +8,7 @@
 #include <stdexcept>
 namespace {
 int checks = 0;
-void check(bool ok, const char* message) { ++checks; if (!ok) { std::cerr << "FAIL: " << message << '\\n'; std::exit(1); } }
+void check(bool ok, const char* message) { ++checks; if (!ok) { std::cerr << "FAIL: " << message << '\n'; std::exit(1); } }
 bool near(long double a, long double b, long double eps=1e-8L) { return std::fabs(a-b) < eps; }
 }
 int main() {
@@ -51,5 +51,5 @@ int main() {
     check(nan_delta, "NaN delta rejected");
     const auto broad=codec::huber_mean_of_error_run_magnitudes(sample,1000.0L);
     check(near(broad.huber_mean_of_run_means,broad.arithmetic_mean_of_run_means), "large delta approaches arithmetic mean");
-    std::cout << checks << " checks passed\\n";
+    std::cout << checks << " checks passed\n";
 }
