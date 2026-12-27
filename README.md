@@ -1,3 +1,12 @@
+CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 123 active; implementation and docs committed; CI pending)
+
+- C++ Projects 1–122 remain complete in strict sequence. C++ Project 123 — ByteWindowErrorRunMagnitudeMadScale is active. Project 124 has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- Project 123 currently contains a reusable C++20 API, implementation, demonstration, CMake/CTest configuration, 23 regression assertions, architecture and beginner-to-advanced documentation, complexity notes, and click-by-click Windows/macOS/Linux run instructions. It extracts maximal consecutive negative/zero/positive residual runs and estimates the scale of their mean absolute magnitudes using MAD.
+- Hosted verification has not yet run to completion. No local test execution is claimed in this checkpoint; this run committed source through the GitHub API but did not execute a local compiler. Project 123 must remain active until build, tests and demonstration are verified, including hosted CI.
+- Files committed incrementally: public API, implementation, demonstration, regression tests, CMake, README, and dedicated workflow. No future placeholder directories were created.
+
+---
+
 CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 122 complete; local and hosted verification passed)
 
 - Hosted verification: first run #1 (ID 52068064649) built and passed CTest but exposed an unquoted executable path containing a space in the demonstration step. Fixed the workflow in commit d69f8a67d34da5d32613b690cf1752963570e616. Rerun #2 (ID 52073989110, head commit d69f8a67d34da5d32613b690cf1752963570e616) completed successfully on 2026-12-27: checkout, Release configuration, strict-warning build, regression tests, demonstration, and job completion all passed; the actual run and job step summaries were inspected.
