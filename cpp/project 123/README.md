@@ -39,3 +39,5 @@ Prerequisites: C++20 compiler (GCC 10+, Clang 12+, recent MSVC) and CMake 3.20+.
 6. Run `./build/Release/byte_window_error_run_magnitude_qn_scale_demo.exe`.
 
 Regression coverage includes run boundaries and means, pairwise count/rank, known Qn values, two-run input, zero dispersion, empty/single/zero input, and INT_MIN/INT_MAX.
+
+CI note: the workflow executes from this directory to avoid shell-path quoting ambiguity.
