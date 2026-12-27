@@ -68,3 +68,8 @@ Prerequisites: C++20 compiler and CMake 3.20+. No third-party packages.
 
 ## Local verification — 2026-12-27
 GNU C++ 14.2.0, CMake Release: configuration and compilation succeeded with -Wall -Wextra -Wpedantic -Werror. CTest passed 1/1; direct test executable reported 19 checks passed. Demo output: observations=9, runs=4, raw_sn=1.125000, normal_consistent_sn=1.341675.
+
+
+## CI workflow correction
+
+The initial hosted run exposed shell splitting of the demonstration path because the project directory name contains a space. The workflow now changes into the quoted `cpp/project 125` directory before invoking `./build/sn_scale_demo`. Hosted rerun is required to verify this correction.
