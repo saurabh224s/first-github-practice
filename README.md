@@ -1,3 +1,10 @@
+CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 119 active; implementation and docs committed, local verification passed; hosted CI pending)
+
+- C++ Projects 1–118 are complete in strict sequence. C++ Project 119 — ByteWindowErrorRunMagnitudeWinsorization is active. Project 120 has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- Project 119 winsorizes mean absolute residual magnitudes across maximal consecutive negative/zero/positive sign runs. It uses nearest-rank Q1/Q3 and Tukey 1.5×IQR fences, retains original and adjusted run means, marks clamped runs, and reports original/adjusted aggregate means. It includes a reusable C++20 API, deterministic demo, CMake/CTest, 24 always-active regression assertions, architecture, beginner-to-advanced explanation, complexity/limitations, click-by-click Windows/macOS/Linux run guide, and a dedicated GitHub Actions workflow.
+- Local verification on 2026-12-27: GNU C++ 14.2.0 Release CMake configure/build with -Wall -Wextra -Wpedantic -Werror succeeded. CTest passed 1/1; all 24 direct regression assertions passed. Demo reported observations=9, runs=4, Q1=1.500, Q3=3.000, fences=-0.750/5.250, original_mean=3.125, winsorized_mean=2.9375, and one upper-clamped run. An initial compile exposed an invalid zero-length std::array test fixture; it was corrected to use an empty std::span, then the full build and test sequence passed.
+- Hosted verification has not yet been confirmed. Project 119 remains active until its dedicated workflow completes and its job steps are inspected. Project 120 has not started. No future placeholder directories were created.
+
 CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 118 complete; local and hosted verification passed)
 
 - C++ Projects 1–118 are complete in strict sequence. C++ Project 119 is next and has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
