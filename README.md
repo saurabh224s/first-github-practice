@@ -1,3 +1,10 @@
+CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 120 active; local verification passed, hosted verification pending)
+
+- C++ Projects 1–119 are complete in strict sequence. C++ Project 120 — ByteWindowErrorRunMagnitudeTrimmedMean is active. Project 121 has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
+- Project 120 extracts maximal consecutive negative/zero/positive residual-sign runs, computes each run's mean absolute magnitude, and calculates a configurable symmetric trimmed mean by excluding k smallest and k largest run means from the aggregate. Original run records and original-order retained/trimmed indices are preserved. It includes a reusable C++20 API, demo, CMake/CTest, 26 always-active regression assertions, architecture, beginner-to-advanced explanation, complexity and limitations, click-by-click Windows/macOS/Linux guide, and a dedicated GitHub Actions workflow.
+- Local verification on 2026-12-27: GNU C++ 14.2.0 Release CMake configure/build with -Wall -Wextra -Wpedantic -Werror succeeded; CTest passed 1/1, direct regression executable reported 26 checks passed, and demonstration printed observations=9, runs=4, trim_each_tail=1, original_mean=3.125, trimmed_mean=2.500, trimmed_run_indices=0,2. An initial tie-case expectation was corrected to match deterministic original-index tie-breaking, then the complete suite was rerun successfully.
+- Hosted verification has been triggered by the project commit and is pending. Project 120 remains active until the dedicated workflow succeeds and is inspected. Project 121 has not started. No future placeholder directories were created.
+
 CURRENT ROADMAP CHECKPOINT — 2026-12-27 (Project 119 complete; local and hosted verification passed)
 
 - C++ Projects 1–119 are complete in strict sequence. C++ Project 120 is next and has not started. Python Projects 1–1000 remain not started and begin only after C++ Project 1000.
